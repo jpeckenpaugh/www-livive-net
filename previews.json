@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:45:03.639Z",
+  "generated_at": "2026-12-02T22:16:24.137Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -1944,7 +1944,7 @@
     "lokarta-classic": {
       "mode": "preview",
       "poster": "previews/lokarta-classic.webp",
-      "captured_at": "2026-12-02T20:45:03.565Z",
+      "captured_at": "2026-12-02T22:16:24.039Z",
       "source": "https://lok.livive.net/",
       "gallery": [
         {
@@ -1958,6 +1958,22 @@
         {
           "label": "First battle: Arin and Mushy versus Baby Crow",
           "src": "previews/lokarta-classic/03-combat.png"
+        },
+        {
+          "label": "Portuguese title menu (Menu Principal)",
+          "src": "previews/lokarta-classic/04-portuguese-title.png"
+        },
+        {
+          "label": "Spanish starting-gold screen (Elegir Fortuna)",
+          "src": "previews/lokarta-classic/05-spanish-fate.png"
+        },
+        {
+          "label": "Legacy mode title menu (Lokarta - World Maker)",
+          "src": "previews/lokarta-classic/06-legacy-title.png"
+        },
+        {
+          "label": "Legacy New Game: town options and party stats",
+          "src": "previews/lokarta-classic/07-legacy-new-game.png"
         }
       ]
     }
