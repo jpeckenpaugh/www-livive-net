@@ -19,7 +19,19 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.livive.net/p/lumentera/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.livive.net/p/pp-livive-net/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.livive.net/p/seekdepth-game/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -86,6 +98,12 @@
   </url>
   <url>
     <loc>https://www.livive.net/p/pri-livive-net/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.livive.net/p/rj-livive-net/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -380,6 +398,12 @@
   </url>
   <url>
     <loc>https://www.livive.net/p/herons-fountain/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.livive.net/p/kpi-livive-net/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

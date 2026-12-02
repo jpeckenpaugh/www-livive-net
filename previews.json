@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:21:02.672Z",
+  "generated_at": "2026-12-02T19:33:16.139Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -1798,6 +1798,146 @@
         {
           "label": "Read the response beside the neural monitor",
           "src": "previews/tiny-rs-livive-net/04-conversation.png"
+        }
+      ]
+    },
+    "lumentera": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 1579161,
+      "captured_at": "2026-12-02T19:28:36.221Z",
+      "video": "previews/lumentera.webm",
+      "poster": "previews/lumentera.webp",
+      "source": "https://lum.livive.net/",
+      "gallery": [
+        {
+          "label": "Lumentera title and four-world campaign",
+          "src": "previews/lumentera/01-title.png"
+        },
+        {
+          "label": "Water world: rain and rising platforms",
+          "src": "previews/lumentera/02-water.png"
+        },
+        {
+          "label": "Traverse the water stage",
+          "src": "previews/lumentera/03-traverse.png"
+        },
+        {
+          "label": "Air world: updrafts and floating platforms",
+          "src": "previews/lumentera/04-air.png"
+        },
+        {
+          "label": "Pause card and controls",
+          "src": "previews/lumentera/05-pause.png"
+        },
+        {
+          "label": "Fire world: hazards and fire ability",
+          "src": "previews/lumentera/06-fire.png"
+        }
+      ]
+    },
+    "seekdepth-game": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 3897693,
+      "captured_at": "2026-12-02T19:29:15.520Z",
+      "video": "previews/seekdepth-game.webm",
+      "poster": "previews/seekdepth-game.webp",
+      "source": "https://sd.livive.net/",
+      "gallery": [
+        {
+          "label": "SeekDepth title and game modes",
+          "src": "previews/seekdepth-game/01-title.png"
+        },
+        {
+          "label": "Board size, crumble rate and multiplier setup",
+          "src": "previews/seekdepth-game/02-setup.png"
+        },
+        {
+          "label": "AI demo match on the 3D cube",
+          "src": "previews/seekdepth-game/03-demo.png"
+        },
+        {
+          "label": "X-ray view through the glass cube",
+          "src": "previews/seekdepth-game/04-xray.png"
+        },
+        {
+          "label": "How to Play rules and multiplier legend",
+          "src": "previews/seekdepth-game/05-rules.png"
+        },
+        {
+          "label": "Live AI match with the solid cube",
+          "src": "previews/seekdepth-game/06-gameplay.png"
+        }
+      ]
+    },
+    "rj-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 3389947,
+      "captured_at": "2026-12-02T19:31:31.894Z",
+      "video": "previews/rj-livive-net.webm",
+      "poster": "previews/rj-livive-net.webp",
+      "source": "https://rj.livive.net/",
+      "gallery": [
+        {
+          "label": "Rooftop Rush title and controls",
+          "src": "previews/rj-livive-net/01-title.png"
+        },
+        {
+          "label": "First-run rooftop tutorial",
+          "src": "previews/rj-livive-net/02-tutorial.png"
+        },
+        {
+          "label": "Jump between rooftops",
+          "src": "previews/rj-livive-net/03-jump.png"
+        },
+        {
+          "label": "Power-up shop and coin wallet",
+          "src": "previews/rj-livive-net/04-shop.png"
+        },
+        {
+          "label": "Fresh rooftop run after the shop",
+          "src": "previews/rj-livive-net/05-resume.png"
+        },
+        {
+          "label": "Rooftop run and score HUD",
+          "src": "previews/rj-livive-net/06-gameplay.png"
+        }
+      ]
+    },
+    "kpi-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 719836,
+      "captured_at": "2026-12-02T19:33:16.110Z",
+      "video": "previews/kpi-livive-net.webm",
+      "poster": "previews/kpi-livive-net.webp",
+      "source": "https://kpi.livive.net/",
+      "gallery": [
+        {
+          "label": "First-time setup and demo workspace",
+          "src": "previews/kpi-livive-net/01-onboarding.png"
+        },
+        {
+          "label": "Requested KPIs and sample data validation",
+          "src": "previews/kpi-livive-net/02-kpis.png"
+        },
+        {
+          "label": "Company metadata and brand theme controls",
+          "src": "previews/kpi-livive-net/03-settings.png"
+        },
+        {
+          "label": "Timeline charts for MRR, customers and churn",
+          "src": "previews/kpi-livive-net/04-charts.png"
         }
       ]
     }

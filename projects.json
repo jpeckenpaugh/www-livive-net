@@ -1,8 +1,8 @@
 {
   "source_user": "jpeckenpaugh",
-  "count": 67,
-  "live_count": 55,
-  "featured_count": 15,
+  "count": 71,
+  "live_count": 59,
+  "featured_count": 17,
   "category_order": [
     "Games",
     "AI/ML Experiments",
@@ -68,7 +68,7 @@
       "updated_at": "2026-11-02T06:55:09Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_checked_at": "2026-12-02T14:45:36Z",
       "live_latency_ms": 219,
       "live_final_url": "https://chs.livive.net/",
       "live_error": null
@@ -126,9 +126,66 @@
       "updated_at": "2026-10-27T08:05:16Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 5156,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 175,
       "live_final_url": "https://gm.livive.net/",
+      "live_error": null
+    },
+    {
+      "key": "lumentera",
+      "repo": "lumentera",
+      "display_title": "Lumentera",
+      "tagline": "Restore the light to four elemental worlds in a deterministic Rust/WASM browser game.",
+      "short_description": "Play a four-world restoration platformer: Earth, Water, Air, and Fire each grant a native hero and an elemental ability, with tier progression, collectible spores, and an underground pipe route.",
+      "long_description": "Lumentera is a side-scrolling restoration platformer set in the land of Lume. Prince Pomelo broke his pledge to steward the four kingdoms, and MarrowWorks now strips the land for oil, metals, and sacred Lume. You play the native form of each world - Tree Sapling, Magic Mushroom, Winged Turtle, and Golden Wolf Pup - and restore one kingdom at a time. Earth grants a ground pound, Water summons a rain cloud, Air adds a double jump and glide, and Fire launches projectiles. Clear a world to advance the tier; after Fire Tier 3, the campaign restarts at Earth Tier 1. The browser build pairs the original Pygame design with a Rust guest compiled to WebAssembly and a JavaScript hypervisor for input, audio, canvas presentation, and the fixed-step loop.",
+      "tags": [
+        "browser-game",
+        "platformer",
+        "rust",
+        "wasm"
+      ],
+      "tech": [
+        "Rust",
+        "WebAssembly",
+        "JavaScript",
+        "HTML5 Canvas",
+        "Web Audio API"
+      ],
+      "category": "Games",
+      "live_url": "https://lum.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/lumentera",
+      "has_live_demo": true,
+      "featured": true,
+      "status": "prototype",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Play Lumentera",
+          "url": "https://lum.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Move and jump",
+          "body": "Use A/D or the arrow keys to move and Space/W to jump. Touch controls appear on narrow screens."
+        },
+        {
+          "title": "Use elemental abilities",
+          "body": "Press Down in the air after Earth for a ground pound, Up after Water to summon rain, Space again after Air to double jump or hold to glide, and Ctrl after Fire to launch a fireball."
+        },
+        {
+          "title": "Restore each world",
+          "body": "Reach the refinery at the far right to restore the level, collect spores and revive mushrooms, and press 1-4 to switch world themes. R restarts and Esc pauses."
+        }
+      ],
+      "notes": "Link-only listing: no submodule/gitlink/clone because the repo is about 490 MB; monitor uses the GitHub API for recency. CNAME lum.livive.net (HTTP 200). Pages deploys the rust/web build through .github/workflows/deploy.yml. The live title is still 'Lumentera - Rust/WASM Spike'; the browser build is the four-world Rust/WASM port, not the desktop Pygame prototype.",
+      "thumb": "thumbnails/lumentera.webp",
+      "updated_at": "2026-12-02T18:26:31Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T19:36:25Z",
+      "live_latency_ms": 211,
+      "live_final_url": "https://lum.livive.net/",
       "live_error": null
     },
     {
@@ -187,9 +244,70 @@
       "updated_at": "2026-11-03T02:39:35Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 208,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 221,
       "live_final_url": "https://pp.livive.net/",
+      "live_error": null
+    },
+    {
+      "key": "seekdepth-game",
+      "repo": "seekdepth-game",
+      "display_title": "SeekDepth",
+      "tagline": "Turn a glass cube, clear cascading runs, and out-score your rival before the cube crumbles.",
+      "short_description": "A turn-based 3D cascade puzzler for one player against AI or two players in local hotseat, with 2x/4x multipliers, x-ray planning, and a shrinking cube.",
+      "long_description": "SeekDepth brings Minesweeper-style cascade clearing into three dimensions. Pick a board size, crumble rate, and multiplier cells, then rotate the glass cube to find a face. Click a block to select it and click again to clear it plus every contiguous block behind it; the preview outlines the run. Multiplier blocks fire a cross-shaped bonus clear, while the outer corners crumble every few turns, turning the cube into a clock. Play solo against the AI, share the keyboard in local two-player hotseat, or watch the demo mode. The browser build is a Three.js port of the original Python/Kivy game, with a guided tutorial, x-ray view, and touch controls.",
+      "tags": [
+        "3d",
+        "browser-game",
+        "minesweeper",
+        "puzzle",
+        "turn-based",
+        "two-player"
+      ],
+      "tech": [
+        "TypeScript",
+        "Three.js",
+        "Vite",
+        "Python",
+        "Kivy",
+        "HTML5",
+        "CSS3"
+      ],
+      "category": "Games",
+      "live_url": "https://sd.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/seekdepth-game",
+      "has_live_demo": true,
+      "featured": true,
+      "status": "active",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Play SeekDepth",
+          "url": "https://sd.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Choose a mode",
+          "body": "Pick a board size, crumble rate, and multiplier setting, then start a one-player AI match, a local two-player hotseat, or the demo."
+        },
+        {
+          "title": "Select and clear",
+          "body": "Rotate the cube with the arrow keys or pad. Click a block to select it; click again to clear it and the run behind it. Hold Shift or press X for x-ray."
+        },
+        {
+          "title": "Use multipliers and beat the crumble",
+          "body": "Clear 2x/4x blocks for cross-shaped bonus clears, and keep scoring before the outer corners crumble away."
+        }
+      ],
+      "notes": "Submodule listing at seekdepth-game/ (about 146 KB). CNAME sd.livive.net (HTTP 200). The browser build lives in web/ and deploys web/dist through .github/workflows/deploy-gh.yml; web/public/CNAME carries the domain. The Python/Kivy app in the repo root remains the reference build. seekdepth.org is a separate essay site under the same brand, not this game.",
+      "thumb": "thumbnails/seekdepth-game.webp",
+      "updated_at": "2026-12-02T16:43:19Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T19:36:25Z",
+      "live_latency_ms": 235,
+      "live_final_url": "https://sd.livive.net/",
       "live_error": null
     },
     {
@@ -234,8 +352,13 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-11-25T17:36:20Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 163,
+      "live_final_url": "https://vt.livive.net/",
+      "live_error": null
     },
     {
       "key": "cupcake-livive-net",
@@ -269,8 +392,13 @@
       "status": "active",
       "confidence": "high",
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-11-11T17:24:11Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 86,
+      "live_final_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+      "live_error": null
     },
     {
       "key": "aom",
@@ -325,8 +453,8 @@
       "updated_at": "2026-10-18T11:17:40Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 379,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 170,
       "live_final_url": "https://aom.livive.net/",
       "live_error": null
     },
@@ -390,8 +518,8 @@
       "updated_at": "2026-10-18T11:17:41Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 220,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 239,
       "live_final_url": "https://chk.livive.net/",
       "live_error": null
     },
@@ -452,8 +580,8 @@
       "updated_at": "2026-10-18T11:17:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 208,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 169,
       "live_final_url": "https://euchre.livive.net/",
       "live_error": null
     },
@@ -511,8 +639,8 @@
       "updated_at": "2026-10-18T11:17:44Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 338,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 327,
       "live_final_url": "https://gp.livive.net/",
       "live_error": null
     },
@@ -584,8 +712,8 @@
       "updated_at": "2026-10-18T11:17:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 241,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 169,
       "live_final_url": "https://lk.livive.net/",
       "live_error": null
     },
@@ -649,8 +777,8 @@
       "updated_at": "2026-10-18T11:17:47Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 221,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 123,
       "live_final_url": "https://lunar.livive.net/",
       "live_error": null
     },
@@ -711,8 +839,8 @@
       "updated_at": "2026-10-18T11:17:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 296,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 151,
       "live_final_url": "https://mines.livive.net/",
       "live_error": null
     },
@@ -773,8 +901,8 @@
       "updated_at": "2026-10-18T11:17:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 149,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 263,
       "live_final_url": "https://p2p-ttt.livive.net/",
       "live_error": null
     },
@@ -809,8 +937,70 @@
       "status": "active",
       "confidence": "high",
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-11-30T07:43:43Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 424,
+      "live_final_url": "https://pri.livive.net/",
+      "live_error": null
+    },
+    {
+      "key": "rj-livive-net",
+      "repo": "rj-livive-net",
+      "display_title": "Rooftop Rush",
+      "tagline": "Hop across rooftops, duck under bars, and spend coins on power-ups in a one-file arcade runner.",
+      "short_description": "A single-file browser arcade game: switch roof lanes, jump gaps and vents, duck overhead bars, collect coins, and buy shields, coin magnets, and double points.",
+      "long_description": "Rooftop Rush is a compact Canvas arcade runner built into one index.html. Move left and right across roof lanes, jump before stepping onto a higher roof, and duck under overhead bars as the run speeds up. Coins buy temporary power-ups in the shop - a shield that blocks one crash, a coin magnet that pulls pickups from every lane, and double points for twelve seconds. Coins and tutorial state persist in localStorage, and a Secret Mode button appears alongside the standard run. Keyboard and touch swipe controls are both supported.",
+      "tags": [
+        "arcade",
+        "browser-game",
+        "canvas",
+        "runner",
+        "touch-controls"
+      ],
+      "tech": [
+        "HTML5 Canvas",
+        "CSS3",
+        "JavaScript",
+        "localStorage"
+      ],
+      "category": "Games",
+      "live_url": "https://rj.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/rj-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "status": "active",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Play Rooftop Rush",
+          "url": "https://rj.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Change roof lanes",
+          "body": "Press Left/Right or swipe to switch lanes; jump before moving to a higher roof."
+        },
+        {
+          "title": "Jump and duck",
+          "body": "Press Up or Space to jump over vents and gaps; hold Down to duck under overhead bars."
+        },
+        {
+          "title": "Collect and shop",
+          "body": "Grab coins and power-ups, then press P to open the shop for shields, a coin magnet, or double points."
+        }
+      ],
+      "notes": "Submodule listing at rj-livive-net/ (about 12 KB). CNAME rj.livive.net (HTTP 200). Single-file index.html served from the repo root; no build step and no README. Coins and tutorial state persist in localStorage. T32 decision (2026-12-02): listed as a standard Games entry; the play-test round-restart score reset is a project-side behavior noted for future polish.",
+      "thumb": "thumbnails/rj-livive-net.webp",
+      "updated_at": "2026-11-18T17:17:34Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T19:36:25Z",
+      "live_latency_ms": 301,
+      "live_final_url": "https://rj.livive.net/",
+      "live_error": null
     },
     {
       "key": "threat-sweep",
@@ -871,8 +1061,8 @@
       "updated_at": "2026-10-18T11:17:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 129,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 181,
       "live_final_url": "https://t-sweep.livive.net/",
       "live_error": null
     },
@@ -928,8 +1118,8 @@
       "updated_at": "2026-10-18T11:17:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 295,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 136,
       "live_final_url": "https://v-ttt.livive.net/",
       "live_error": null
     },
@@ -964,8 +1154,13 @@
       "status": "active",
       "confidence": "high",
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-11-30T07:50:02Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 174,
+      "live_final_url": "https://wwyd.livive.net/",
+      "live_error": null
     },
     {
       "key": "cc-livive-net",
@@ -1021,8 +1216,8 @@
       "updated_at": "2026-10-25T04:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 171,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 651,
       "live_final_url": "https://cc.livive.net/",
       "live_error": null
     },
@@ -1083,8 +1278,8 @@
       "updated_at": "2026-10-29T00:45:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 5134,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 154,
       "live_final_url": "https://rasp.livive.net/",
       "live_error": null
     },
@@ -1131,8 +1326,13 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-12-02T18:26:31Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 124,
+      "live_final_url": "https://tiny.livive.net/",
+      "live_error": null
     },
     {
       "key": "mines-sm",
@@ -1193,8 +1393,8 @@
       "updated_at": "2026-10-24T07:12:08Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 167,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 169,
       "live_final_url": "https://mines-sm.livive.net/",
       "live_error": null
     },
@@ -1255,8 +1455,8 @@
       "updated_at": "2026-10-29T02:48:52Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 5125,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 165,
       "live_final_url": "https://rag.livive.net/",
       "live_error": null
     },
@@ -1297,8 +1497,8 @@
       "updated_at": "2026-10-18T11:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 5162,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 518,
       "live_final_url": "https://seekdepth.org/",
       "live_error": null
     },
@@ -1356,8 +1556,8 @@
       "updated_at": "2026-10-18T11:24:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 165,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 148,
       "live_final_url": "https://seekdepth.net/",
       "live_error": null
     },
@@ -1422,8 +1622,8 @@
       "updated_at": "2026-10-20T21:54:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 147,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 207,
       "live_final_url": "https://trot.livive.net/",
       "live_error": null
     },
@@ -1651,8 +1851,8 @@
       "updated_at": "2026-10-23T07:01:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 167,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 204,
       "live_final_url": "https://ckpe.livive.net/",
       "live_error": null
     },
@@ -1717,8 +1917,8 @@
       "updated_at": "2026-10-25T11:28:37Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 5177,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 112,
       "live_final_url": "https://rigd.livive.net/",
       "live_error": null
     },
@@ -1785,8 +1985,8 @@
       "updated_at": "2026-10-20T21:54:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 279,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 357,
       "live_final_url": "https://fourcast.livive.net/",
       "live_error": null
     },
@@ -1853,8 +2053,8 @@
       "updated_at": "2026-10-20T21:54:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 377,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 179,
       "live_final_url": "https://ocr.livive.net/",
       "live_error": null
     },
@@ -1921,8 +2121,8 @@
       "updated_at": "2026-11-13T14:43:15Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 119,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 108,
       "live_final_url": "https://kor.livive.net/",
       "live_error": null
     },
@@ -1982,8 +2182,8 @@
       "updated_at": "2026-10-25T02:25:26Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 135,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 103,
       "live_final_url": "https://lexd.livive.net/",
       "live_error": null
     },
@@ -2051,8 +2251,8 @@
       "updated_at": "2026-12-01T01:26:02Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 142,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 133,
       "live_final_url": "https://chtbx.livive.net/",
       "live_error": null
     },
@@ -2113,8 +2313,8 @@
       "updated_at": "2026-10-18T11:37:21Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 191,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 176,
       "live_final_url": "https://hebrew.livive.net/",
       "live_error": null
     },
@@ -2177,8 +2377,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 136,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 189,
       "live_final_url": "https://hindi.livive.net/",
       "live_error": null
     },
@@ -2238,8 +2438,8 @@
       "updated_at": "2026-10-20T01:50:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 174,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 95,
       "live_final_url": "https://nexttext.livive.net/",
       "live_error": null
     },
@@ -2304,8 +2504,8 @@
       "updated_at": "2026-10-20T21:54:59Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 173,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 126,
       "live_final_url": "https://yds.livive.net/",
       "live_error": null
     },
@@ -2450,8 +2650,8 @@
       "updated_at": "2026-10-29T04:00:20Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 177,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 624,
       "live_final_url": "https://dg-pp.livive.net/",
       "live_error": null
     },
@@ -2500,8 +2700,8 @@
       "updated_at": "2026-10-24T16:35:12Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 172,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 123,
       "live_final_url": "https://mo-lab.livive.net/",
       "live_error": null
     },
@@ -2562,8 +2762,8 @@
       "updated_at": "2026-11-30T13:53:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 185,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 106,
       "live_final_url": "https://wasm-fb.livive.net/",
       "live_error": null
     },
@@ -2608,8 +2808,8 @@
       "updated_at": "2026-10-22T02:53:36Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 132,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 87,
       "live_final_url": "https://sc.livive.net/",
       "live_error": null
     },
@@ -2681,8 +2881,8 @@
       "updated_at": "2026-10-18T11:34:31Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 188,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 174,
       "live_final_url": "https://snow-cuad.livive.net/",
       "live_error": null
     },
@@ -2731,8 +2931,8 @@
       "updated_at": "2026-10-20T09:45:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 146,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 120,
       "live_final_url": "https://compliance.livive.net/",
       "live_error": null
     },
@@ -2797,8 +2997,8 @@
       "updated_at": "2026-10-23T13:15:10Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 164,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 179,
       "live_final_url": "https://sprites.livive.net/",
       "live_error": null
     },
@@ -2963,8 +3163,13 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-01T01:26:02Z",
-      "live_checked_at": null
+      "updated_at": "2026-12-02T12:28:12Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 154,
+      "live_final_url": "https://theseus.livive.net/",
+      "live_error": null
     },
     {
       "key": "tc-livive-org",
@@ -3023,8 +3228,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 188,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 162,
       "live_final_url": "https://tc.livive.net/",
       "live_error": null
     },
@@ -3084,8 +3289,8 @@
       "updated_at": "2026-10-18T13:36:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 138,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 177,
       "live_final_url": "https://wasm.livive.net/",
       "live_error": null
     },
@@ -3281,8 +3486,8 @@
       "updated_at": "2026-11-09T08:13:06Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 140,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 132,
       "live_final_url": "https://c3pa.livive.net/",
       "live_error": null
     },
@@ -3356,8 +3561,8 @@
       "updated_at": "2026-10-18T11:29:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 164,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 262,
       "live_final_url": "https://ch.livive.net/",
       "live_error": null
     },
@@ -3421,8 +3626,8 @@
       "updated_at": "2026-10-20T09:49:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 148,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 204,
       "live_final_url": "https://driver.livive.net/",
       "live_error": null
     },
@@ -3488,8 +3693,8 @@
       "updated_at": "2026-10-18T11:29:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 149,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 175,
       "live_final_url": "https://ea.livive.net/",
       "live_error": null
     },
@@ -3548,9 +3753,69 @@
       "updated_at": "2026-10-18T11:30:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 110,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 181,
       "live_final_url": "https://fountain.livive.net/",
+      "live_error": null
+    },
+    {
+      "key": "kpi-livive-net",
+      "repo": "kpi-livive-net",
+      "display_title": "KPI Dash",
+      "tagline": "Turn a CSV or spreadsheet into a stakeholder-ready KPI dashboard with timelines, themes, and company context.",
+      "short_description": "A static stakeholder dashboard: define KPIs, load sample data or upload CSV/Excel, map columns, and review metric timelines with a saved company profile and theme.",
+      "long_description": "KPI Dash is a client-side dashboard builder for stakeholder updates. First-time setup captures a manager profile, company name and summary, strategic goals, and brand colors. Define requested KPIs manually or load SaaS, e-commerce, or operations samples; then upload CSV/Excel data, map the timeline column, and check validation results before generating the dashboard. Each KPI gets a timeline chart, and the company metadata and theme can be edited later. Everything is stored locally in the browser, so the demo runs without a backend.",
+      "tags": [
+        "dashboard",
+        "data-visualization",
+        "kpi",
+        "localstorage",
+        "prototype"
+      ],
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap 5",
+        "Chart.js",
+        "SheetJS",
+        "localStorage"
+      ],
+      "category": "Web Apps & Prototypes",
+      "live_url": "https://kpi.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/kpi-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "status": "prototype",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Open KPI Dash",
+          "url": "https://kpi.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Set up the workspace",
+          "body": "Enter a manager profile and company details, choose brand colors, and continue to the KPI step."
+        },
+        {
+          "title": "Define and load data",
+          "body": "Add KPIs manually or load a sample set, then upload a CSV/Excel file or load sample data and map the timeline column."
+        },
+        {
+          "title": "Review the dashboard",
+          "body": "Check validation results and open the dashboard to see each KPI timeline; use Company & Theme to edit metadata later."
+        }
+      ],
+      "notes": "Submodule listing at kpi-livive-net/ (about 12 KB). CNAME kpi.livive.net (HTTP 200). Static index.html plus css/ and js/, served from the repo root; Bootstrap, Chart.js, and SheetJS load from jsDelivr. State persists in localStorage. No README; copy is from the live UI and source. T32 decision (2026-12-02): listed as a standard Web Apps & Prototypes entry.",
+      "thumb": "thumbnails/kpi-livive-net.webp",
+      "updated_at": "2026-11-25T05:48:13Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T19:36:25Z",
+      "live_latency_ms": 228,
+      "live_final_url": "https://kpi.livive.net/",
       "live_error": null
     },
     {
@@ -3625,8 +3890,8 @@
       "updated_at": "2026-10-20T17:46:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 113,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 24,
       "live_final_url": "https://oblique.livive.net/",
       "live_error": null
     },
@@ -3686,8 +3951,8 @@
       "updated_at": "2026-10-18T11:29:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 271,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 208,
       "live_final_url": "https://motion.livive.net/",
       "live_error": null
     },
@@ -3761,8 +4026,8 @@
       "updated_at": "2026-10-18T11:31:56Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 176,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 174,
       "live_final_url": "https://tech.livive.net/",
       "live_error": null
     },
@@ -3826,8 +4091,8 @@
       "updated_at": "2026-11-09T08:13:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-01T01:27:36Z",
-      "live_latency_ms": 166,
+      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_latency_ms": 138,
       "live_final_url": "https://vid.livive.net/",
       "live_error": null
     }
@@ -3891,7 +4156,7 @@
           "updated_at": "2026-11-02T06:55:09Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_checked_at": "2026-12-02T14:45:36Z",
           "live_latency_ms": 219,
           "live_final_url": "https://chs.livive.net/",
           "live_error": null
@@ -3949,9 +4214,66 @@
           "updated_at": "2026-10-27T08:05:16Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 5156,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 175,
           "live_final_url": "https://gm.livive.net/",
+          "live_error": null
+        },
+        {
+          "key": "lumentera",
+          "repo": "lumentera",
+          "display_title": "Lumentera",
+          "tagline": "Restore the light to four elemental worlds in a deterministic Rust/WASM browser game.",
+          "short_description": "Play a four-world restoration platformer: Earth, Water, Air, and Fire each grant a native hero and an elemental ability, with tier progression, collectible spores, and an underground pipe route.",
+          "long_description": "Lumentera is a side-scrolling restoration platformer set in the land of Lume. Prince Pomelo broke his pledge to steward the four kingdoms, and MarrowWorks now strips the land for oil, metals, and sacred Lume. You play the native form of each world - Tree Sapling, Magic Mushroom, Winged Turtle, and Golden Wolf Pup - and restore one kingdom at a time. Earth grants a ground pound, Water summons a rain cloud, Air adds a double jump and glide, and Fire launches projectiles. Clear a world to advance the tier; after Fire Tier 3, the campaign restarts at Earth Tier 1. The browser build pairs the original Pygame design with a Rust guest compiled to WebAssembly and a JavaScript hypervisor for input, audio, canvas presentation, and the fixed-step loop.",
+          "tags": [
+            "browser-game",
+            "platformer",
+            "rust",
+            "wasm"
+          ],
+          "tech": [
+            "Rust",
+            "WebAssembly",
+            "JavaScript",
+            "HTML5 Canvas",
+            "Web Audio API"
+          ],
+          "category": "Games",
+          "live_url": "https://lum.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/lumentera",
+          "has_live_demo": true,
+          "featured": true,
+          "status": "prototype",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Play Lumentera",
+              "url": "https://lum.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Move and jump",
+              "body": "Use A/D or the arrow keys to move and Space/W to jump. Touch controls appear on narrow screens."
+            },
+            {
+              "title": "Use elemental abilities",
+              "body": "Press Down in the air after Earth for a ground pound, Up after Water to summon rain, Space again after Air to double jump or hold to glide, and Ctrl after Fire to launch a fireball."
+            },
+            {
+              "title": "Restore each world",
+              "body": "Reach the refinery at the far right to restore the level, collect spores and revive mushrooms, and press 1-4 to switch world themes. R restarts and Esc pauses."
+            }
+          ],
+          "notes": "Link-only listing: no submodule/gitlink/clone because the repo is about 490 MB; monitor uses the GitHub API for recency. CNAME lum.livive.net (HTTP 200). Pages deploys the rust/web build through .github/workflows/deploy.yml. The live title is still 'Lumentera - Rust/WASM Spike'; the browser build is the four-world Rust/WASM port, not the desktop Pygame prototype.",
+          "thumb": "thumbnails/lumentera.webp",
+          "updated_at": "2026-12-02T18:26:31Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T19:36:25Z",
+          "live_latency_ms": 211,
+          "live_final_url": "https://lum.livive.net/",
           "live_error": null
         },
         {
@@ -4010,9 +4332,70 @@
           "updated_at": "2026-11-03T02:39:35Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 208,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 221,
           "live_final_url": "https://pp.livive.net/",
+          "live_error": null
+        },
+        {
+          "key": "seekdepth-game",
+          "repo": "seekdepth-game",
+          "display_title": "SeekDepth",
+          "tagline": "Turn a glass cube, clear cascading runs, and out-score your rival before the cube crumbles.",
+          "short_description": "A turn-based 3D cascade puzzler for one player against AI or two players in local hotseat, with 2x/4x multipliers, x-ray planning, and a shrinking cube.",
+          "long_description": "SeekDepth brings Minesweeper-style cascade clearing into three dimensions. Pick a board size, crumble rate, and multiplier cells, then rotate the glass cube to find a face. Click a block to select it and click again to clear it plus every contiguous block behind it; the preview outlines the run. Multiplier blocks fire a cross-shaped bonus clear, while the outer corners crumble every few turns, turning the cube into a clock. Play solo against the AI, share the keyboard in local two-player hotseat, or watch the demo mode. The browser build is a Three.js port of the original Python/Kivy game, with a guided tutorial, x-ray view, and touch controls.",
+          "tags": [
+            "3d",
+            "browser-game",
+            "minesweeper",
+            "puzzle",
+            "turn-based",
+            "two-player"
+          ],
+          "tech": [
+            "TypeScript",
+            "Three.js",
+            "Vite",
+            "Python",
+            "Kivy",
+            "HTML5",
+            "CSS3"
+          ],
+          "category": "Games",
+          "live_url": "https://sd.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/seekdepth-game",
+          "has_live_demo": true,
+          "featured": true,
+          "status": "active",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Play SeekDepth",
+              "url": "https://sd.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Choose a mode",
+              "body": "Pick a board size, crumble rate, and multiplier setting, then start a one-player AI match, a local two-player hotseat, or the demo."
+            },
+            {
+              "title": "Select and clear",
+              "body": "Rotate the cube with the arrow keys or pad. Click a block to select it; click again to clear it and the run behind it. Hold Shift or press X for x-ray."
+            },
+            {
+              "title": "Use multipliers and beat the crumble",
+              "body": "Clear 2x/4x blocks for cross-shaped bonus clears, and keep scoring before the outer corners crumble away."
+            }
+          ],
+          "notes": "Submodule listing at seekdepth-game/ (about 146 KB). CNAME sd.livive.net (HTTP 200). The browser build lives in web/ and deploys web/dist through .github/workflows/deploy-gh.yml; web/public/CNAME carries the domain. The Python/Kivy app in the repo root remains the reference build. seekdepth.org is a separate essay site under the same brand, not this game.",
+          "thumb": "thumbnails/seekdepth-game.webp",
+          "updated_at": "2026-12-02T16:43:19Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T19:36:25Z",
+          "live_latency_ms": 235,
+          "live_final_url": "https://sd.livive.net/",
           "live_error": null
         },
         {
@@ -4057,8 +4440,13 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-11-25T17:36:20Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 163,
+          "live_final_url": "https://vt.livive.net/",
+          "live_error": null
         },
         {
           "key": "cupcake-livive-net",
@@ -4092,8 +4480,13 @@
           "status": "active",
           "confidence": "high",
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-11-11T17:24:11Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 86,
+          "live_final_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+          "live_error": null
         },
         {
           "key": "aom",
@@ -4148,8 +4541,8 @@
           "updated_at": "2026-10-18T11:17:40Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 379,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 170,
           "live_final_url": "https://aom.livive.net/",
           "live_error": null
         },
@@ -4213,8 +4606,8 @@
           "updated_at": "2026-10-18T11:17:41Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 220,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 239,
           "live_final_url": "https://chk.livive.net/",
           "live_error": null
         },
@@ -4275,8 +4668,8 @@
           "updated_at": "2026-10-18T11:17:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 208,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 169,
           "live_final_url": "https://euchre.livive.net/",
           "live_error": null
         },
@@ -4334,8 +4727,8 @@
           "updated_at": "2026-10-18T11:17:44Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 338,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 327,
           "live_final_url": "https://gp.livive.net/",
           "live_error": null
         },
@@ -4407,8 +4800,8 @@
           "updated_at": "2026-10-18T11:17:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 241,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 169,
           "live_final_url": "https://lk.livive.net/",
           "live_error": null
         },
@@ -4472,8 +4865,8 @@
           "updated_at": "2026-10-18T11:17:47Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 221,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 123,
           "live_final_url": "https://lunar.livive.net/",
           "live_error": null
         },
@@ -4534,8 +4927,8 @@
           "updated_at": "2026-10-18T11:17:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 296,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 151,
           "live_final_url": "https://mines.livive.net/",
           "live_error": null
         },
@@ -4596,8 +4989,8 @@
           "updated_at": "2026-10-18T11:17:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 149,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 263,
           "live_final_url": "https://p2p-ttt.livive.net/",
           "live_error": null
         },
@@ -4632,8 +5025,70 @@
           "status": "active",
           "confidence": "high",
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-11-30T07:43:43Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 424,
+          "live_final_url": "https://pri.livive.net/",
+          "live_error": null
+        },
+        {
+          "key": "rj-livive-net",
+          "repo": "rj-livive-net",
+          "display_title": "Rooftop Rush",
+          "tagline": "Hop across rooftops, duck under bars, and spend coins on power-ups in a one-file arcade runner.",
+          "short_description": "A single-file browser arcade game: switch roof lanes, jump gaps and vents, duck overhead bars, collect coins, and buy shields, coin magnets, and double points.",
+          "long_description": "Rooftop Rush is a compact Canvas arcade runner built into one index.html. Move left and right across roof lanes, jump before stepping onto a higher roof, and duck under overhead bars as the run speeds up. Coins buy temporary power-ups in the shop - a shield that blocks one crash, a coin magnet that pulls pickups from every lane, and double points for twelve seconds. Coins and tutorial state persist in localStorage, and a Secret Mode button appears alongside the standard run. Keyboard and touch swipe controls are both supported.",
+          "tags": [
+            "arcade",
+            "browser-game",
+            "canvas",
+            "runner",
+            "touch-controls"
+          ],
+          "tech": [
+            "HTML5 Canvas",
+            "CSS3",
+            "JavaScript",
+            "localStorage"
+          ],
+          "category": "Games",
+          "live_url": "https://rj.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/rj-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "status": "active",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Play Rooftop Rush",
+              "url": "https://rj.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Change roof lanes",
+              "body": "Press Left/Right or swipe to switch lanes; jump before moving to a higher roof."
+            },
+            {
+              "title": "Jump and duck",
+              "body": "Press Up or Space to jump over vents and gaps; hold Down to duck under overhead bars."
+            },
+            {
+              "title": "Collect and shop",
+              "body": "Grab coins and power-ups, then press P to open the shop for shields, a coin magnet, or double points."
+            }
+          ],
+          "notes": "Submodule listing at rj-livive-net/ (about 12 KB). CNAME rj.livive.net (HTTP 200). Single-file index.html served from the repo root; no build step and no README. Coins and tutorial state persist in localStorage. T32 decision (2026-12-02): listed as a standard Games entry; the play-test round-restart score reset is a project-side behavior noted for future polish.",
+          "thumb": "thumbnails/rj-livive-net.webp",
+          "updated_at": "2026-11-18T17:17:34Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T19:36:25Z",
+          "live_latency_ms": 301,
+          "live_final_url": "https://rj.livive.net/",
+          "live_error": null
         },
         {
           "key": "threat-sweep",
@@ -4694,8 +5149,8 @@
           "updated_at": "2026-10-18T11:17:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 129,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 181,
           "live_final_url": "https://t-sweep.livive.net/",
           "live_error": null
         },
@@ -4751,8 +5206,8 @@
           "updated_at": "2026-10-18T11:17:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 295,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 136,
           "live_final_url": "https://v-ttt.livive.net/",
           "live_error": null
         },
@@ -4787,8 +5242,13 @@
           "status": "active",
           "confidence": "high",
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-11-30T07:50:02Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 174,
+          "live_final_url": "https://wwyd.livive.net/",
+          "live_error": null
         }
       ]
     },
@@ -4849,8 +5309,8 @@
           "updated_at": "2026-10-25T04:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 171,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 651,
           "live_final_url": "https://cc.livive.net/",
           "live_error": null
         },
@@ -4911,8 +5371,8 @@
           "updated_at": "2026-10-29T00:45:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 5134,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 154,
           "live_final_url": "https://rasp.livive.net/",
           "live_error": null
         },
@@ -4959,8 +5419,13 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-12-02T18:26:31Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 124,
+          "live_final_url": "https://tiny.livive.net/",
+          "live_error": null
         },
         {
           "key": "mines-sm",
@@ -5021,8 +5486,8 @@
           "updated_at": "2026-10-24T07:12:08Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 167,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 169,
           "live_final_url": "https://mines-sm.livive.net/",
           "live_error": null
         },
@@ -5083,8 +5548,8 @@
           "updated_at": "2026-10-29T02:48:52Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 5125,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 165,
           "live_final_url": "https://rag.livive.net/",
           "live_error": null
         },
@@ -5125,8 +5590,8 @@
           "updated_at": "2026-10-18T11:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 5162,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 518,
           "live_final_url": "https://seekdepth.org/",
           "live_error": null
         },
@@ -5184,8 +5649,8 @@
           "updated_at": "2026-10-18T11:24:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 165,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 148,
           "live_final_url": "https://seekdepth.net/",
           "live_error": null
         },
@@ -5250,8 +5715,8 @@
           "updated_at": "2026-10-20T21:54:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 147,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 207,
           "live_final_url": "https://trot.livive.net/",
           "live_error": null
         },
@@ -5484,8 +5949,8 @@
           "updated_at": "2026-10-23T07:01:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 167,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 204,
           "live_final_url": "https://ckpe.livive.net/",
           "live_error": null
         },
@@ -5550,8 +6015,8 @@
           "updated_at": "2026-10-25T11:28:37Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 5177,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 112,
           "live_final_url": "https://rigd.livive.net/",
           "live_error": null
         },
@@ -5618,8 +6083,8 @@
           "updated_at": "2026-10-20T21:54:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 279,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 357,
           "live_final_url": "https://fourcast.livive.net/",
           "live_error": null
         },
@@ -5686,8 +6151,8 @@
           "updated_at": "2026-10-20T21:54:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 377,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 179,
           "live_final_url": "https://ocr.livive.net/",
           "live_error": null
         }
@@ -5759,8 +6224,8 @@
           "updated_at": "2026-11-13T14:43:15Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 119,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 108,
           "live_final_url": "https://kor.livive.net/",
           "live_error": null
         },
@@ -5820,8 +6285,8 @@
           "updated_at": "2026-10-25T02:25:26Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 135,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 103,
           "live_final_url": "https://lexd.livive.net/",
           "live_error": null
         },
@@ -5889,8 +6354,8 @@
           "updated_at": "2026-12-01T01:26:02Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 142,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 133,
           "live_final_url": "https://chtbx.livive.net/",
           "live_error": null
         },
@@ -5951,8 +6416,8 @@
           "updated_at": "2026-10-18T11:37:21Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 191,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 176,
           "live_final_url": "https://hebrew.livive.net/",
           "live_error": null
         },
@@ -6015,8 +6480,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 136,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 189,
           "live_final_url": "https://hindi.livive.net/",
           "live_error": null
         },
@@ -6076,8 +6541,8 @@
           "updated_at": "2026-10-20T01:50:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 174,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 95,
           "live_final_url": "https://nexttext.livive.net/",
           "live_error": null
         },
@@ -6142,8 +6607,8 @@
           "updated_at": "2026-10-20T21:54:59Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 173,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 126,
           "live_final_url": "https://yds.livive.net/",
           "live_error": null
         },
@@ -6293,8 +6758,8 @@
           "updated_at": "2026-10-29T04:00:20Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 177,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 624,
           "live_final_url": "https://dg-pp.livive.net/",
           "live_error": null
         },
@@ -6343,8 +6808,8 @@
           "updated_at": "2026-10-24T16:35:12Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 172,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 123,
           "live_final_url": "https://mo-lab.livive.net/",
           "live_error": null
         },
@@ -6405,8 +6870,8 @@
           "updated_at": "2026-11-30T13:53:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 185,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 106,
           "live_final_url": "https://wasm-fb.livive.net/",
           "live_error": null
         },
@@ -6451,8 +6916,8 @@
           "updated_at": "2026-10-22T02:53:36Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 132,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 87,
           "live_final_url": "https://sc.livive.net/",
           "live_error": null
         },
@@ -6524,8 +6989,8 @@
           "updated_at": "2026-10-18T11:34:31Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 188,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 174,
           "live_final_url": "https://snow-cuad.livive.net/",
           "live_error": null
         },
@@ -6574,8 +7039,8 @@
           "updated_at": "2026-10-20T09:45:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 146,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 120,
           "live_final_url": "https://compliance.livive.net/",
           "live_error": null
         },
@@ -6640,8 +7105,8 @@
           "updated_at": "2026-10-23T13:15:10Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 164,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 179,
           "live_final_url": "https://sprites.livive.net/",
           "live_error": null
         },
@@ -6811,8 +7276,13 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-01T01:26:02Z",
-          "live_checked_at": null
+          "updated_at": "2026-12-02T12:28:12Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 154,
+          "live_final_url": "https://theseus.livive.net/",
+          "live_error": null
         },
         {
           "key": "tc-livive-org",
@@ -6871,8 +7341,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 188,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 162,
           "live_final_url": "https://tc.livive.net/",
           "live_error": null
         },
@@ -6932,8 +7402,8 @@
           "updated_at": "2026-10-18T13:36:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 138,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 177,
           "live_final_url": "https://wasm.livive.net/",
           "live_error": null
         },
@@ -7134,8 +7604,8 @@
           "updated_at": "2026-11-09T08:13:06Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 140,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 132,
           "live_final_url": "https://c3pa.livive.net/",
           "live_error": null
         },
@@ -7209,8 +7679,8 @@
           "updated_at": "2026-10-18T11:29:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 164,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 262,
           "live_final_url": "https://ch.livive.net/",
           "live_error": null
         },
@@ -7274,8 +7744,8 @@
           "updated_at": "2026-10-20T09:49:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 148,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 204,
           "live_final_url": "https://driver.livive.net/",
           "live_error": null
         },
@@ -7341,8 +7811,8 @@
           "updated_at": "2026-10-18T11:29:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 149,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 175,
           "live_final_url": "https://ea.livive.net/",
           "live_error": null
         },
@@ -7401,9 +7871,69 @@
           "updated_at": "2026-10-18T11:30:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 110,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 181,
           "live_final_url": "https://fountain.livive.net/",
+          "live_error": null
+        },
+        {
+          "key": "kpi-livive-net",
+          "repo": "kpi-livive-net",
+          "display_title": "KPI Dash",
+          "tagline": "Turn a CSV or spreadsheet into a stakeholder-ready KPI dashboard with timelines, themes, and company context.",
+          "short_description": "A static stakeholder dashboard: define KPIs, load sample data or upload CSV/Excel, map columns, and review metric timelines with a saved company profile and theme.",
+          "long_description": "KPI Dash is a client-side dashboard builder for stakeholder updates. First-time setup captures a manager profile, company name and summary, strategic goals, and brand colors. Define requested KPIs manually or load SaaS, e-commerce, or operations samples; then upload CSV/Excel data, map the timeline column, and check validation results before generating the dashboard. Each KPI gets a timeline chart, and the company metadata and theme can be edited later. Everything is stored locally in the browser, so the demo runs without a backend.",
+          "tags": [
+            "dashboard",
+            "data-visualization",
+            "kpi",
+            "localstorage",
+            "prototype"
+          ],
+          "tech": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Bootstrap 5",
+            "Chart.js",
+            "SheetJS",
+            "localStorage"
+          ],
+          "category": "Web Apps & Prototypes",
+          "live_url": "https://kpi.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/kpi-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "status": "prototype",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Open KPI Dash",
+              "url": "https://kpi.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Set up the workspace",
+              "body": "Enter a manager profile and company details, choose brand colors, and continue to the KPI step."
+            },
+            {
+              "title": "Define and load data",
+              "body": "Add KPIs manually or load a sample set, then upload a CSV/Excel file or load sample data and map the timeline column."
+            },
+            {
+              "title": "Review the dashboard",
+              "body": "Check validation results and open the dashboard to see each KPI timeline; use Company & Theme to edit metadata later."
+            }
+          ],
+          "notes": "Submodule listing at kpi-livive-net/ (about 12 KB). CNAME kpi.livive.net (HTTP 200). Static index.html plus css/ and js/, served from the repo root; Bootstrap, Chart.js, and SheetJS load from jsDelivr. State persists in localStorage. No README; copy is from the live UI and source. T32 decision (2026-12-02): listed as a standard Web Apps & Prototypes entry.",
+          "thumb": "thumbnails/kpi-livive-net.webp",
+          "updated_at": "2026-11-25T05:48:13Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T19:36:25Z",
+          "live_latency_ms": 228,
+          "live_final_url": "https://kpi.livive.net/",
           "live_error": null
         },
         {
@@ -7478,8 +8008,8 @@
           "updated_at": "2026-10-20T17:46:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 113,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 24,
           "live_final_url": "https://oblique.livive.net/",
           "live_error": null
         },
@@ -7539,8 +8069,8 @@
           "updated_at": "2026-10-18T11:29:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 271,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 208,
           "live_final_url": "https://motion.livive.net/",
           "live_error": null
         },
@@ -7614,8 +8144,8 @@
           "updated_at": "2026-10-18T11:31:56Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 176,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 174,
           "live_final_url": "https://tech.livive.net/",
           "live_error": null
         },
@@ -7679,8 +8209,8 @@
           "updated_at": "2026-11-09T08:13:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-01T01:27:36Z",
-          "live_latency_ms": 166,
+          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_latency_ms": 138,
           "live_final_url": "https://vid.livive.net/",
           "live_error": null
         }
@@ -7688,10 +8218,10 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-01T01:27:36Z",
+    "checked_at": "2026-12-02T19:36:25Z",
     "status": "ok",
-    "live_total": 49,
-    "live_ok": 49,
+    "live_total": 59,
+    "live_ok": 59,
     "live_down": 0,
     "down_keys": []
   }
