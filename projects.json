@@ -1,8 +1,8 @@
 {
   "source_user": "jpeckenpaugh",
-  "count": 61,
-  "live_count": 49,
-  "featured_count": 12,
+  "count": 67,
+  "live_count": 55,
+  "featured_count": 15,
   "category_order": [
     "Games",
     "AI/ML Experiments",
@@ -68,8 +68,8 @@
       "updated_at": "2026-11-02T06:55:09Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 250,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 219,
       "live_final_url": "https://chs.livive.net/",
       "live_error": null
     },
@@ -126,8 +126,8 @@
       "updated_at": "2026-10-27T08:05:16Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 355,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 5156,
       "live_final_url": "https://gm.livive.net/",
       "live_error": null
     },
@@ -187,10 +187,90 @@
       "updated_at": "2026-11-03T02:39:35Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 840,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 208,
       "live_final_url": "https://pp.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "vt-livive-net",
+      "repo": "vt-livive-net",
+      "display_title": "Vacuum Town",
+      "tagline": "Swallow a city in two minutes, starting with whatever fits.",
+      "short_description": "A Canvas browser game where each swallowed object helps your vortex grow from sidewalk-sized to building-sized.",
+      "long_description": "Steer a hungry vortex through shuffled city blocks as pedestrians and traffic scatter. Swallow small objects first, then work up to cars and buildings before the timer expires. Earned coins unlock maps, mouths, and cosmetic effects that carry over to later rounds in the same browser.",
+      "tags": [
+        "arcade",
+        "browser-game",
+        "canvas",
+        "touch-controls"
+      ],
+      "tech": [
+        "JavaScript",
+        "HTML5 Canvas",
+        "CSS"
+      ],
+      "category": "Games",
+      "live_url": "https://vt.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/vt-livive-net",
+      "has_live_demo": true,
+      "featured": true,
+      "status": "active",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Play Vacuum Town",
+          "url": "https://vt.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Move the vortex",
+          "body": "Steer with WASD, the arrow keys, or the mouse. On a touchscreen, drag toward your target."
+        },
+        {
+          "title": "Grow before time runs out",
+          "body": "Start with small objects. As the vortex grows, aim for larger targets to earn more points and coins."
+        }
+      ],
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
+    },
+    {
+      "key": "cupcake-livive-net",
+      "repo": "cupcake-livive-net",
+      "display_title": "2048 Cupcakes",
+      "tagline": "Slide and merge cupcakes to bake your way to White Chocolate Peppermint.",
+      "short_description": "An offline 2048 puzzle with cupcake tiles, calorie scoring and a choice of visual styles.",
+      "long_description": "Slide the board with the arrow keys or on-screen buttons. Two matching cupcakes merge into the next tier, adding calories to the score. Work toward the White Chocolate Peppermint tile, and try holiday or photorealistic cupcake art. The game runs locally by opening the downloaded index.html in a browser.",
+      "tags": [
+        "2048",
+        "browser-game",
+        "offline",
+        "puzzle"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "category": "Games",
+      "live_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+      "demos": [
+        {
+          "label": "Play",
+          "url": "https://jpeckenpaugh.github.io/cupcake-livive-net/"
+        }
+      ],
+      "repo_url": "https://github.com/jpeckenpaugh/cupcake-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "status": "active",
+      "confidence": "high",
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
     },
     {
       "key": "aom",
@@ -245,8 +325,8 @@
       "updated_at": "2026-10-18T11:17:40Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 261,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 379,
       "live_final_url": "https://aom.livive.net/",
       "live_error": null
     },
@@ -310,8 +390,8 @@
       "updated_at": "2026-10-18T11:17:41Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 353,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 220,
       "live_final_url": "https://chk.livive.net/",
       "live_error": null
     },
@@ -372,8 +452,8 @@
       "updated_at": "2026-10-18T11:17:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 256,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 208,
       "live_final_url": "https://euchre.livive.net/",
       "live_error": null
     },
@@ -431,8 +511,8 @@
       "updated_at": "2026-10-18T11:17:44Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 291,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 338,
       "live_final_url": "https://gp.livive.net/",
       "live_error": null
     },
@@ -504,8 +584,8 @@
       "updated_at": "2026-10-18T11:17:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 306,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 241,
       "live_final_url": "https://lk.livive.net/",
       "live_error": null
     },
@@ -569,8 +649,8 @@
       "updated_at": "2026-10-18T11:17:47Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 214,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 221,
       "live_final_url": "https://lunar.livive.net/",
       "live_error": null
     },
@@ -631,8 +711,8 @@
       "updated_at": "2026-10-18T11:17:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 182,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 296,
       "live_final_url": "https://mines.livive.net/",
       "live_error": null
     },
@@ -693,10 +773,44 @@
       "updated_at": "2026-10-18T11:17:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 209,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 149,
       "live_final_url": "https://p2p-ttt.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "pri-livive-net",
+      "repo": "pri-livive-net",
+      "display_title": "Princess Play Time",
+      "tagline": "Take a royal carriage ride and meet princess companions.",
+      "short_description": "Travel by carriage between illustrated backdrops, meet new pals and follow their episode quests.",
+      "long_description": "Princess Play Time pairs a royal carriage journey with a cast of collectible companions. Players can spend stars and meet characters such as Princess Crystal, whose episode quests give them a reason to return.",
+      "tags": [
+        "browser-game",
+        "companions",
+        "dress-up"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "category": "Games",
+      "live_url": "https://pri.livive.net/",
+      "demos": [
+        {
+          "label": "Play",
+          "url": "https://pri.livive.net/"
+        }
+      ],
+      "repo_url": "https://github.com/jpeckenpaugh/pri-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "status": "active",
+      "confidence": "high",
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
     },
     {
       "key": "threat-sweep",
@@ -757,8 +871,8 @@
       "updated_at": "2026-10-18T11:17:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 173,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 129,
       "live_final_url": "https://t-sweep.livive.net/",
       "live_error": null
     },
@@ -814,10 +928,44 @@
       "updated_at": "2026-10-18T11:17:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 499,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 295,
       "live_final_url": "https://v-ttt.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "wwyd-livive-net",
+      "repo": "wwyd-livive-net",
+      "display_title": "What Would You Do?",
+      "tagline": "Explore everyday routines one room at a time.",
+      "short_description": "Walk between rooms to try a toothbrushing mini-game, wash up for bedtime and choose a bedtime story.",
+      "long_description": "What Would You Do? turns familiar routines into scenes children can explore. In the bathroom they can take a bubble bath, wash their hands and brush their teeth. In the bedroom they can switch on a star projector and settle in with a story.",
+      "tags": [
+        "browser-game",
+        "daily-routines",
+        "kids"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "category": "Games",
+      "live_url": "https://wwyd.livive.net/",
+      "demos": [
+        {
+          "label": "Play",
+          "url": "https://wwyd.livive.net/"
+        }
+      ],
+      "repo_url": "https://github.com/jpeckenpaugh/wwyd-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "status": "active",
+      "confidence": "high",
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
     },
     {
       "key": "cc-livive-net",
@@ -873,8 +1021,8 @@
       "updated_at": "2026-10-25T04:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 206,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 171,
       "live_final_url": "https://cc.livive.net/",
       "live_error": null
     },
@@ -935,10 +1083,56 @@
       "updated_at": "2026-10-29T00:45:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 209,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 5134,
       "live_final_url": "https://rasp.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "tiny-rs-livive-net",
+      "repo": "tiny-rs-livive-net",
+      "display_title": "TINY 2.1",
+      "tagline": "Ask a floppy-sized transformer questions on a DOS PC in your browser.",
+      "short_description": "A character-level question-answering model runs under DOS with 367,000 parameters and 8-bit weights.",
+      "long_description": "TINY runs on a 486DX or Pentium with about 540 KB of free conventional memory. The browser demo boots the DOS executable in an emulator and shows a live neural monitor as the model answers. The training kit uses PyTorch to turn roughly 3,500 facts into question-and-answer examples and export weights for the Turbo C program.",
+      "tags": [
+        "dos",
+        "inference",
+        "retrocomputing",
+        "transformer"
+      ],
+      "tech": [
+        "Turbo C",
+        "DOS",
+        "PyTorch",
+        "v86"
+      ],
+      "category": "AI/ML Experiments",
+      "live_url": "https://tiny.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/tiny-rs-livive-net",
+      "has_live_demo": true,
+      "featured": true,
+      "status": "active",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Boot TINY",
+          "url": "https://tiny.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Start the emulator",
+          "body": "Open the demo and wait for TINY to start. Click inside the emulated screen to focus the keyboard."
+        },
+        {
+          "title": "Try a question",
+          "body": "Type a factual question and watch the neural monitor as the answer appears."
+        }
+      ],
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
     },
     {
       "key": "mines-sm",
@@ -999,8 +1193,8 @@
       "updated_at": "2026-10-24T07:12:08Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 184,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 167,
       "live_final_url": "https://mines-sm.livive.net/",
       "live_error": null
     },
@@ -1061,8 +1255,8 @@
       "updated_at": "2026-10-29T02:48:52Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 183,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 5125,
       "live_final_url": "https://rag.livive.net/",
       "live_error": null
     },
@@ -1103,8 +1297,8 @@
       "updated_at": "2026-10-18T11:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 174,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 5162,
       "live_final_url": "https://seekdepth.org/",
       "live_error": null
     },
@@ -1162,8 +1356,8 @@
       "updated_at": "2026-10-18T11:24:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 236,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 165,
       "live_final_url": "https://seekdepth.net/",
       "live_error": null
     },
@@ -1228,8 +1422,8 @@
       "updated_at": "2026-10-20T21:54:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 224,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 147,
       "live_final_url": "https://trot.livive.net/",
       "live_error": null
     },
@@ -1457,8 +1651,8 @@
       "updated_at": "2026-10-23T07:01:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 164,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 167,
       "live_final_url": "https://ckpe.livive.net/",
       "live_error": null
     },
@@ -1523,8 +1717,8 @@
       "updated_at": "2026-10-25T11:28:37Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 205,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 5177,
       "live_final_url": "https://rigd.livive.net/",
       "live_error": null
     },
@@ -1591,8 +1785,8 @@
       "updated_at": "2026-10-20T21:54:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 185,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 279,
       "live_final_url": "https://fourcast.livive.net/",
       "live_error": null
     },
@@ -1659,8 +1853,8 @@
       "updated_at": "2026-10-20T21:54:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 187,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 377,
       "live_final_url": "https://ocr.livive.net/",
       "live_error": null
     },
@@ -1669,8 +1863,8 @@
       "repo": "kor-livive-net",
       "display_title": "Korean Language Buddy",
       "tagline": "Calm, situational Korean practice with interactive dialogue scenarios, polite etiquette feedback, and audio pronunciation.",
-      "short_description": "A learner-profile Korean tutor with ten themed lessons, branching dialogue scenarios, flashcards, quizzes, a word bank, and browser speech playback.",
-      "long_description": "Korean Language Buddy is a zero-build browser tutor for situational Korean. Learners create a profile, work through ten themed lessons, and practice each scene as a short dialogue: read or hear the Korean line, reveal phonetics and English, choose a culturally appropriate reply, and get etiquette feedback. Every lesson links to flashcards, a five-question quiz, and a searchable word bank; stars and per-learner progress persist locally. Audio uses the browser speech APIs, and all content ships as static HTML/CSS/JS with no server or install.",
+      "short_description": "Practice Korean through themed dialogues, flashcards, and quizzes, or explore a teacher-led virtual home and learn color words from objects in its yard.",
+      "long_description": "Korean Language Buddy is a zero-build browser tutor for situational Korean. Learners create a profile, work through ten themed lessons, and practice each scene as a short dialogue: read or hear the Korean line, reveal phonetics and English, choose a culturally appropriate reply, and get etiquette feedback. Every lesson links to flashcards, a five-question quiz, and a searchable word bank; stars and per-learner progress persist locally. Audio uses the browser speech APIs, and all content ships as static HTML/CSS/JS with no server or install. The separate teacher experience offers a lesson selector with Greetings and Colors. In the yard, learners interact with objects to practice Korean color vocabulary.",
       "tags": [
         "education",
         "flashcards",
@@ -1699,6 +1893,10 @@
         {
           "label": "Start Learning",
           "url": "https://kor.livive.net/"
+        },
+        {
+          "label": "Explore the teacher’s home",
+          "url": "https://kor.livive.net/teacher/"
         }
       ],
       "how_to_play": [
@@ -1713,14 +1911,18 @@
         {
           "title": "Reinforce with cards and quiz",
           "body": "Open flashcards, take the five-question quiz, or browse the word bank; audio buttons replay pronunciation."
+        },
+        {
+          "title": "Practice colors in the yard",
+          "body": "Open the teacher’s home, select the Colors lesson, and explore the interactive objects in the yard."
         }
       ],
       "thumb": "thumbnails/kor-livive-net.webp",
-      "updated_at": "2026-11-09T10:28:21Z",
+      "updated_at": "2026-11-13T14:43:15Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 185,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 119,
       "live_final_url": "https://kor.livive.net/",
       "live_error": null
     },
@@ -1780,8 +1982,8 @@
       "updated_at": "2026-10-25T02:25:26Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 306,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 135,
       "live_final_url": "https://lexd.livive.net/",
       "live_error": null
     },
@@ -1790,8 +1992,8 @@
       "repo": "chtbx-livive-net",
       "display_title": "Chatterbox · Voice-Clone Studio",
       "tagline": "Zero-shot neural voice cloning workbench for speech synthesis and web audio deployment.",
-      "short_description": "A zero-shot voice-cloning pipeline built on Chatterbox TTS to clone voice prints from short reference audio and batch synthesize normalized web MP3s.",
-      "long_description": "Chatterbox Voice-Clone Studio (chtbx-livive-net) is a reproducible pipeline and workbench for zero-shot neural voice cloning powered by resemble-ai's Chatterbox TTS architecture. Taking a clean 10-second reference recording, the system conditions neural generative diffusion speech models on Apple Silicon MPS or CUDA to clone expressiveness, cadence, and timbre. A batch synthesis runner processes phrase manifests, applies active RMS speech-level normalization (-25 dBFS with a -1 dBFS limiter), and outputs universally decodable 24 kHz mono MP3s directly to audio/v1/ for instant web integration.",
+      "short_description": "Hear the same sentence in four synthetic voices, then explore the Chatterbox pipeline that turns short reference recordings into normalized web MP3s.",
+      "long_description": "Chatterbox Voice-Clone Studio (chtbx-livive-net) is a reproducible pipeline and workbench for zero-shot neural voice cloning powered by resemble-ai's Chatterbox TTS architecture. Taking a clean 10-second reference recording, the system conditions neural generative diffusion speech models on Apple Silicon MPS or CUDA to clone expressiveness, cadence, and timbre. A batch synthesis runner processes phrase manifests, applies active RMS speech-level normalization (-25 dBFS with a -1 dBFS limiter), and outputs universally decodable 24 kHz mono MP3s directly to audio/v1/ for instant web integration. The listening demo pairs four players so visitors can compare timbre and cadence across the same sentence.",
       "tags": [
         "audio-synthesis",
         "chatterbox",
@@ -1819,6 +2021,10 @@
       "notes": "Zero-shot voice cloning pipeline powering portfolio speech audio at chtbx.livive.net/audio/v1/. The v1 directory now has a browsable index page so the CDN URL resolves directly.",
       "demos": [
         {
+          "label": "Compare four voices",
+          "url": "https://chtbx.livive.net/"
+        },
+        {
           "label": "Live Audio CDN",
           "url": "https://chtbx.livive.net/audio/v1/index.html"
         },
@@ -1842,11 +2048,11 @@
         }
       ],
       "thumb": "thumbnails/chtbx-livive-net.webp",
-      "updated_at": "2026-10-21T05:24:03Z",
+      "updated_at": "2026-12-01T01:26:02Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 208,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 142,
       "live_final_url": "https://chtbx.livive.net/",
       "live_error": null
     },
@@ -1907,8 +2113,8 @@
       "updated_at": "2026-10-18T11:37:21Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 156,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 191,
       "live_final_url": "https://hebrew.livive.net/",
       "live_error": null
     },
@@ -1971,8 +2177,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 169,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 136,
       "live_final_url": "https://hindi.livive.net/",
       "live_error": null
     },
@@ -2032,8 +2238,8 @@
       "updated_at": "2026-10-20T01:50:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 196,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 174,
       "live_final_url": "https://nexttext.livive.net/",
       "live_error": null
     },
@@ -2098,8 +2304,8 @@
       "updated_at": "2026-10-20T21:54:59Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 357,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 173,
       "live_final_url": "https://yds.livive.net/",
       "live_error": null
     },
@@ -2244,8 +2450,8 @@
       "updated_at": "2026-10-29T04:00:20Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 269,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 177,
       "live_final_url": "https://dg-pp.livive.net/",
       "live_error": null
     },
@@ -2294,8 +2500,8 @@
       "updated_at": "2026-10-24T16:35:12Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 209,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 172,
       "live_final_url": "https://mo-lab.livive.net/",
       "live_error": null
     },
@@ -2304,8 +2510,8 @@
       "repo": "wasm-fb-livive-net",
       "display_title": "Test Appliance Orchestration Console",
       "tagline": "A WebAssembly hypervisor and deterministic framebuffer console: boot multiple guests, compare builds side-by-side, and drive chess, checkers, and mines through one host.",
-      "short_description": "A C/Rust/Wasm appliance shell where every guest paints an RGBA8888 framebuffer; the host manages multi-VM orchestration, A/B build provenance, match brokering, AutoPilot, and trajectory replay.",
-      "long_description": "Test Appliance Orchestration Console is the host/guest boundary made visible. Each WebAssembly guest owns an RGBA8888 framebuffer in linear memory and knows nothing about the DOM; the HTML/JS host forwards pointer and keyboard input, instantiates multiple VMs, and blits raw bytes into canvas viewports. The v3.1 console adds an immutable build registry, side-by-side split view and A/B build comparison, peer-to-peer/entangled hypervisor experiments, 2P chess/checkers/mines match brokering, an AutoPilot mission runner, and a trajectory recorder that turns sessions into reusable JSON flight plans. The frozen v2 baseline ships a roughly 210 KiB no_std Rust window manager with a software rasterizer, fonts, themes, and test patterns. It is a systems/orchestration project, not a browser app framework.",
+      "short_description": "Run C and Rust WebAssembly guests in the browser, compare versioned builds, and inspect a guest across seven viewport sizes in the Multi-Res Matrix.",
+      "long_description": "Test Appliance Orchestration Console is the host/guest boundary made visible. Each WebAssembly guest owns an RGBA8888 framebuffer in linear memory and knows nothing about the DOM; the HTML/JS host forwards pointer and keyboard input, instantiates multiple VMs, and blits raw bytes into canvas viewports. The console adds an immutable build registry, side-by-side split view and A/B build comparison, peer-to-peer/entangled hypervisor experiments, 2P chess/checkers/mines match brokering, an AutoPilot mission runner, and a trajectory recorder that turns sessions into reusable JSON flight plans. Version 0.3.3 adds the seven-viewport Multi-Res Matrix and aligns the registry with semantic versioning. The frozen baseline ships a roughly 210 KiB no_std Rust window manager with a software rasterizer, fonts, themes, and test patterns.",
       "tags": [
         "appliance",
         "emscripten",
@@ -2341,11 +2547,11 @@
       "how_to_play": [
         {
           "title": "Deploy a guest",
-          "body": "Choose a build (v3.1, v2 mines, or v1 baseline) and a resolution target, then click Deploy VM."
+          "body": "Choose a build in the registry and a resolution target, then deploy a guest VM."
         },
         {
           "title": "Compare or play",
-          "body": "Use split view and A/B builds to compare guests, or launch 2P chess, checkers, or mines and share the seats."
+          "body": "Open the Multi-Res Matrix to compare seven resolutions, or launch a two-player chess, checkers, or mines match."
         },
         {
           "title": "Automate",
@@ -2353,11 +2559,11 @@
         }
       ],
       "thumb": "thumbnails/wasm-fb-livive-net.webp",
-      "updated_at": "2026-11-04T06:32:05Z",
+      "updated_at": "2026-11-30T13:53:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 188,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 185,
       "live_final_url": "https://wasm-fb.livive.net/",
       "live_error": null
     },
@@ -2402,8 +2608,8 @@
       "updated_at": "2026-10-22T02:53:36Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 211,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 132,
       "live_final_url": "https://sc.livive.net/",
       "live_error": null
     },
@@ -2475,8 +2681,8 @@
       "updated_at": "2026-10-18T11:34:31Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 263,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 188,
       "live_final_url": "https://snow-cuad.livive.net/",
       "live_error": null
     },
@@ -2525,8 +2731,8 @@
       "updated_at": "2026-10-20T09:45:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 189,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 146,
       "live_final_url": "https://compliance.livive.net/",
       "live_error": null
     },
@@ -2591,8 +2797,8 @@
       "updated_at": "2026-10-23T13:15:10Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 249,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 164,
       "live_final_url": "https://sprites.livive.net/",
       "live_error": null
     },
@@ -2716,6 +2922,51 @@
       "live_error": null
     },
     {
+      "key": "theseus-livive-net",
+      "repo": "theseus-livive-net",
+      "display_title": "Theseus (Mighty Mouse)",
+      "tagline": "Watch Claude Shannon’s maze-solving mouse remember its way to the goal.",
+      "short_description": "Explore a 5×5 maze with a simulation of Shannon’s 1950 relay-based mouse and inspect the direction each cell remembers.",
+      "long_description": "A deterministic Rust state machine recreates the mouse’s exploration and goal-seeking behavior. The browser runs the same rules through WebAssembly and exposes the relay memory alongside the board. Change a partition, move the goal, or switch to a random baseline to compare the mouse’s behavior.",
+      "tags": [
+        "history-of-computing",
+        "maze",
+        "simulation",
+        "state-machine"
+      ],
+      "tech": [
+        "Rust",
+        "WebAssembly",
+        "JavaScript"
+      ],
+      "category": "Education & Teaching",
+      "live_url": "https://theseus.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/theseus-livive-net",
+      "has_live_demo": true,
+      "featured": true,
+      "status": "active",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Explore the maze",
+          "url": "https://theseus.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Set up the maze",
+          "body": "Click a cell to place the mouse. Right-click a cell to set the goal, or click a wall to move the partition."
+        },
+        {
+          "title": "Inspect the relay memory",
+          "body": "Follow the mouse in X-ray view and inspect the stored direction for each cell."
+        }
+      ],
+      "thumb": null,
+      "updated_at": "2026-12-01T01:26:02Z",
+      "live_checked_at": null
+    },
+    {
       "key": "tc-livive-org",
       "repo": "tc-livive-org",
       "display_title": "Training vs. Inference",
@@ -2772,8 +3023,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 168,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 188,
       "live_final_url": "https://tc.livive.net/",
       "live_error": null
     },
@@ -2833,8 +3084,8 @@
       "updated_at": "2026-10-18T13:36:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 171,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 138,
       "live_final_url": "https://wasm.livive.net/",
       "live_error": null
     },
@@ -3030,8 +3281,8 @@
       "updated_at": "2026-11-09T08:13:06Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 268,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 140,
       "live_final_url": "https://c3pa.livive.net/",
       "live_error": null
     },
@@ -3105,8 +3356,8 @@
       "updated_at": "2026-10-18T11:29:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 193,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 164,
       "live_final_url": "https://ch.livive.net/",
       "live_error": null
     },
@@ -3170,8 +3421,8 @@
       "updated_at": "2026-10-20T09:49:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 193,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 148,
       "live_final_url": "https://driver.livive.net/",
       "live_error": null
     },
@@ -3237,8 +3488,8 @@
       "updated_at": "2026-10-18T11:29:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 279,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 149,
       "live_final_url": "https://ea.livive.net/",
       "live_error": null
     },
@@ -3297,8 +3548,8 @@
       "updated_at": "2026-10-18T11:30:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 189,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 110,
       "live_final_url": "https://fountain.livive.net/",
       "live_error": null
     },
@@ -3374,8 +3625,8 @@
       "updated_at": "2026-10-20T17:46:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 136,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 113,
       "live_final_url": "https://oblique.livive.net/",
       "live_error": null
     },
@@ -3435,8 +3686,8 @@
       "updated_at": "2026-10-18T11:29:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 144,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 271,
       "live_final_url": "https://motion.livive.net/",
       "live_error": null
     },
@@ -3510,8 +3761,8 @@
       "updated_at": "2026-10-18T11:31:56Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 466,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 176,
       "live_final_url": "https://tech.livive.net/",
       "live_error": null
     },
@@ -3575,8 +3826,8 @@
       "updated_at": "2026-11-09T08:13:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-11-09T18:50:00Z",
-      "live_latency_ms": 133,
+      "live_checked_at": "2026-12-01T01:27:36Z",
+      "live_latency_ms": 166,
       "live_final_url": "https://vid.livive.net/",
       "live_error": null
     }
@@ -3640,8 +3891,8 @@
           "updated_at": "2026-11-02T06:55:09Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 250,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 219,
           "live_final_url": "https://chs.livive.net/",
           "live_error": null
         },
@@ -3698,8 +3949,8 @@
           "updated_at": "2026-10-27T08:05:16Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 355,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 5156,
           "live_final_url": "https://gm.livive.net/",
           "live_error": null
         },
@@ -3759,10 +4010,90 @@
           "updated_at": "2026-11-03T02:39:35Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 840,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 208,
           "live_final_url": "https://pp.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "vt-livive-net",
+          "repo": "vt-livive-net",
+          "display_title": "Vacuum Town",
+          "tagline": "Swallow a city in two minutes, starting with whatever fits.",
+          "short_description": "A Canvas browser game where each swallowed object helps your vortex grow from sidewalk-sized to building-sized.",
+          "long_description": "Steer a hungry vortex through shuffled city blocks as pedestrians and traffic scatter. Swallow small objects first, then work up to cars and buildings before the timer expires. Earned coins unlock maps, mouths, and cosmetic effects that carry over to later rounds in the same browser.",
+          "tags": [
+            "arcade",
+            "browser-game",
+            "canvas",
+            "touch-controls"
+          ],
+          "tech": [
+            "JavaScript",
+            "HTML5 Canvas",
+            "CSS"
+          ],
+          "category": "Games",
+          "live_url": "https://vt.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/vt-livive-net",
+          "has_live_demo": true,
+          "featured": true,
+          "status": "active",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Play Vacuum Town",
+              "url": "https://vt.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Move the vortex",
+              "body": "Steer with WASD, the arrow keys, or the mouse. On a touchscreen, drag toward your target."
+            },
+            {
+              "title": "Grow before time runs out",
+              "body": "Start with small objects. As the vortex grows, aim for larger targets to earn more points and coins."
+            }
+          ],
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
+        },
+        {
+          "key": "cupcake-livive-net",
+          "repo": "cupcake-livive-net",
+          "display_title": "2048 Cupcakes",
+          "tagline": "Slide and merge cupcakes to bake your way to White Chocolate Peppermint.",
+          "short_description": "An offline 2048 puzzle with cupcake tiles, calorie scoring and a choice of visual styles.",
+          "long_description": "Slide the board with the arrow keys or on-screen buttons. Two matching cupcakes merge into the next tier, adding calories to the score. Work toward the White Chocolate Peppermint tile, and try holiday or photorealistic cupcake art. The game runs locally by opening the downloaded index.html in a browser.",
+          "tags": [
+            "2048",
+            "browser-game",
+            "offline",
+            "puzzle"
+          ],
+          "tech": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "category": "Games",
+          "live_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+          "demos": [
+            {
+              "label": "Play",
+              "url": "https://jpeckenpaugh.github.io/cupcake-livive-net/"
+            }
+          ],
+          "repo_url": "https://github.com/jpeckenpaugh/cupcake-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "status": "active",
+          "confidence": "high",
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
         },
         {
           "key": "aom",
@@ -3817,8 +4148,8 @@
           "updated_at": "2026-10-18T11:17:40Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 261,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 379,
           "live_final_url": "https://aom.livive.net/",
           "live_error": null
         },
@@ -3882,8 +4213,8 @@
           "updated_at": "2026-10-18T11:17:41Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 353,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 220,
           "live_final_url": "https://chk.livive.net/",
           "live_error": null
         },
@@ -3944,8 +4275,8 @@
           "updated_at": "2026-10-18T11:17:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 256,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 208,
           "live_final_url": "https://euchre.livive.net/",
           "live_error": null
         },
@@ -4003,8 +4334,8 @@
           "updated_at": "2026-10-18T11:17:44Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 291,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 338,
           "live_final_url": "https://gp.livive.net/",
           "live_error": null
         },
@@ -4076,8 +4407,8 @@
           "updated_at": "2026-10-18T11:17:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 306,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 241,
           "live_final_url": "https://lk.livive.net/",
           "live_error": null
         },
@@ -4141,8 +4472,8 @@
           "updated_at": "2026-10-18T11:17:47Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 214,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 221,
           "live_final_url": "https://lunar.livive.net/",
           "live_error": null
         },
@@ -4203,8 +4534,8 @@
           "updated_at": "2026-10-18T11:17:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 182,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 296,
           "live_final_url": "https://mines.livive.net/",
           "live_error": null
         },
@@ -4265,10 +4596,44 @@
           "updated_at": "2026-10-18T11:17:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 209,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 149,
           "live_final_url": "https://p2p-ttt.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "pri-livive-net",
+          "repo": "pri-livive-net",
+          "display_title": "Princess Play Time",
+          "tagline": "Take a royal carriage ride and meet princess companions.",
+          "short_description": "Travel by carriage between illustrated backdrops, meet new pals and follow their episode quests.",
+          "long_description": "Princess Play Time pairs a royal carriage journey with a cast of collectible companions. Players can spend stars and meet characters such as Princess Crystal, whose episode quests give them a reason to return.",
+          "tags": [
+            "browser-game",
+            "companions",
+            "dress-up"
+          ],
+          "tech": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "category": "Games",
+          "live_url": "https://pri.livive.net/",
+          "demos": [
+            {
+              "label": "Play",
+              "url": "https://pri.livive.net/"
+            }
+          ],
+          "repo_url": "https://github.com/jpeckenpaugh/pri-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "status": "active",
+          "confidence": "high",
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
         },
         {
           "key": "threat-sweep",
@@ -4329,8 +4694,8 @@
           "updated_at": "2026-10-18T11:17:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 173,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 129,
           "live_final_url": "https://t-sweep.livive.net/",
           "live_error": null
         },
@@ -4386,10 +4751,44 @@
           "updated_at": "2026-10-18T11:17:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 499,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 295,
           "live_final_url": "https://v-ttt.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "wwyd-livive-net",
+          "repo": "wwyd-livive-net",
+          "display_title": "What Would You Do?",
+          "tagline": "Explore everyday routines one room at a time.",
+          "short_description": "Walk between rooms to try a toothbrushing mini-game, wash up for bedtime and choose a bedtime story.",
+          "long_description": "What Would You Do? turns familiar routines into scenes children can explore. In the bathroom they can take a bubble bath, wash their hands and brush their teeth. In the bedroom they can switch on a star projector and settle in with a story.",
+          "tags": [
+            "browser-game",
+            "daily-routines",
+            "kids"
+          ],
+          "tech": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "category": "Games",
+          "live_url": "https://wwyd.livive.net/",
+          "demos": [
+            {
+              "label": "Play",
+              "url": "https://wwyd.livive.net/"
+            }
+          ],
+          "repo_url": "https://github.com/jpeckenpaugh/wwyd-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "status": "active",
+          "confidence": "high",
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
         }
       ]
     },
@@ -4450,8 +4849,8 @@
           "updated_at": "2026-10-25T04:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 206,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 171,
           "live_final_url": "https://cc.livive.net/",
           "live_error": null
         },
@@ -4512,10 +4911,56 @@
           "updated_at": "2026-10-29T00:45:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 209,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 5134,
           "live_final_url": "https://rasp.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "tiny-rs-livive-net",
+          "repo": "tiny-rs-livive-net",
+          "display_title": "TINY 2.1",
+          "tagline": "Ask a floppy-sized transformer questions on a DOS PC in your browser.",
+          "short_description": "A character-level question-answering model runs under DOS with 367,000 parameters and 8-bit weights.",
+          "long_description": "TINY runs on a 486DX or Pentium with about 540 KB of free conventional memory. The browser demo boots the DOS executable in an emulator and shows a live neural monitor as the model answers. The training kit uses PyTorch to turn roughly 3,500 facts into question-and-answer examples and export weights for the Turbo C program.",
+          "tags": [
+            "dos",
+            "inference",
+            "retrocomputing",
+            "transformer"
+          ],
+          "tech": [
+            "Turbo C",
+            "DOS",
+            "PyTorch",
+            "v86"
+          ],
+          "category": "AI/ML Experiments",
+          "live_url": "https://tiny.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/tiny-rs-livive-net",
+          "has_live_demo": true,
+          "featured": true,
+          "status": "active",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Boot TINY",
+              "url": "https://tiny.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Start the emulator",
+              "body": "Open the demo and wait for TINY to start. Click inside the emulated screen to focus the keyboard."
+            },
+            {
+              "title": "Try a question",
+              "body": "Type a factual question and watch the neural monitor as the answer appears."
+            }
+          ],
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
         },
         {
           "key": "mines-sm",
@@ -4576,8 +5021,8 @@
           "updated_at": "2026-10-24T07:12:08Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 184,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 167,
           "live_final_url": "https://mines-sm.livive.net/",
           "live_error": null
         },
@@ -4638,8 +5083,8 @@
           "updated_at": "2026-10-29T02:48:52Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 183,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 5125,
           "live_final_url": "https://rag.livive.net/",
           "live_error": null
         },
@@ -4680,8 +5125,8 @@
           "updated_at": "2026-10-18T11:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 174,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 5162,
           "live_final_url": "https://seekdepth.org/",
           "live_error": null
         },
@@ -4739,8 +5184,8 @@
           "updated_at": "2026-10-18T11:24:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 236,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 165,
           "live_final_url": "https://seekdepth.net/",
           "live_error": null
         },
@@ -4805,8 +5250,8 @@
           "updated_at": "2026-10-20T21:54:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 224,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 147,
           "live_final_url": "https://trot.livive.net/",
           "live_error": null
         },
@@ -5039,8 +5484,8 @@
           "updated_at": "2026-10-23T07:01:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 164,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 167,
           "live_final_url": "https://ckpe.livive.net/",
           "live_error": null
         },
@@ -5105,8 +5550,8 @@
           "updated_at": "2026-10-25T11:28:37Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 205,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 5177,
           "live_final_url": "https://rigd.livive.net/",
           "live_error": null
         },
@@ -5173,8 +5618,8 @@
           "updated_at": "2026-10-20T21:54:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 185,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 279,
           "live_final_url": "https://fourcast.livive.net/",
           "live_error": null
         },
@@ -5241,8 +5686,8 @@
           "updated_at": "2026-10-20T21:54:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 187,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 377,
           "live_final_url": "https://ocr.livive.net/",
           "live_error": null
         }
@@ -5256,8 +5701,8 @@
           "repo": "kor-livive-net",
           "display_title": "Korean Language Buddy",
           "tagline": "Calm, situational Korean practice with interactive dialogue scenarios, polite etiquette feedback, and audio pronunciation.",
-          "short_description": "A learner-profile Korean tutor with ten themed lessons, branching dialogue scenarios, flashcards, quizzes, a word bank, and browser speech playback.",
-          "long_description": "Korean Language Buddy is a zero-build browser tutor for situational Korean. Learners create a profile, work through ten themed lessons, and practice each scene as a short dialogue: read or hear the Korean line, reveal phonetics and English, choose a culturally appropriate reply, and get etiquette feedback. Every lesson links to flashcards, a five-question quiz, and a searchable word bank; stars and per-learner progress persist locally. Audio uses the browser speech APIs, and all content ships as static HTML/CSS/JS with no server or install.",
+          "short_description": "Practice Korean through themed dialogues, flashcards, and quizzes, or explore a teacher-led virtual home and learn color words from objects in its yard.",
+          "long_description": "Korean Language Buddy is a zero-build browser tutor for situational Korean. Learners create a profile, work through ten themed lessons, and practice each scene as a short dialogue: read or hear the Korean line, reveal phonetics and English, choose a culturally appropriate reply, and get etiquette feedback. Every lesson links to flashcards, a five-question quiz, and a searchable word bank; stars and per-learner progress persist locally. Audio uses the browser speech APIs, and all content ships as static HTML/CSS/JS with no server or install. The separate teacher experience offers a lesson selector with Greetings and Colors. In the yard, learners interact with objects to practice Korean color vocabulary.",
           "tags": [
             "education",
             "flashcards",
@@ -5286,6 +5731,10 @@
             {
               "label": "Start Learning",
               "url": "https://kor.livive.net/"
+            },
+            {
+              "label": "Explore the teacher’s home",
+              "url": "https://kor.livive.net/teacher/"
             }
           ],
           "how_to_play": [
@@ -5300,14 +5749,18 @@
             {
               "title": "Reinforce with cards and quiz",
               "body": "Open flashcards, take the five-question quiz, or browse the word bank; audio buttons replay pronunciation."
+            },
+            {
+              "title": "Practice colors in the yard",
+              "body": "Open the teacher’s home, select the Colors lesson, and explore the interactive objects in the yard."
             }
           ],
           "thumb": "thumbnails/kor-livive-net.webp",
-          "updated_at": "2026-11-09T10:28:21Z",
+          "updated_at": "2026-11-13T14:43:15Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 185,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 119,
           "live_final_url": "https://kor.livive.net/",
           "live_error": null
         },
@@ -5367,8 +5820,8 @@
           "updated_at": "2026-10-25T02:25:26Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 306,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 135,
           "live_final_url": "https://lexd.livive.net/",
           "live_error": null
         },
@@ -5377,8 +5830,8 @@
           "repo": "chtbx-livive-net",
           "display_title": "Chatterbox · Voice-Clone Studio",
           "tagline": "Zero-shot neural voice cloning workbench for speech synthesis and web audio deployment.",
-          "short_description": "A zero-shot voice-cloning pipeline built on Chatterbox TTS to clone voice prints from short reference audio and batch synthesize normalized web MP3s.",
-          "long_description": "Chatterbox Voice-Clone Studio (chtbx-livive-net) is a reproducible pipeline and workbench for zero-shot neural voice cloning powered by resemble-ai's Chatterbox TTS architecture. Taking a clean 10-second reference recording, the system conditions neural generative diffusion speech models on Apple Silicon MPS or CUDA to clone expressiveness, cadence, and timbre. A batch synthesis runner processes phrase manifests, applies active RMS speech-level normalization (-25 dBFS with a -1 dBFS limiter), and outputs universally decodable 24 kHz mono MP3s directly to audio/v1/ for instant web integration.",
+          "short_description": "Hear the same sentence in four synthetic voices, then explore the Chatterbox pipeline that turns short reference recordings into normalized web MP3s.",
+          "long_description": "Chatterbox Voice-Clone Studio (chtbx-livive-net) is a reproducible pipeline and workbench for zero-shot neural voice cloning powered by resemble-ai's Chatterbox TTS architecture. Taking a clean 10-second reference recording, the system conditions neural generative diffusion speech models on Apple Silicon MPS or CUDA to clone expressiveness, cadence, and timbre. A batch synthesis runner processes phrase manifests, applies active RMS speech-level normalization (-25 dBFS with a -1 dBFS limiter), and outputs universally decodable 24 kHz mono MP3s directly to audio/v1/ for instant web integration. The listening demo pairs four players so visitors can compare timbre and cadence across the same sentence.",
           "tags": [
             "audio-synthesis",
             "chatterbox",
@@ -5406,6 +5859,10 @@
           "notes": "Zero-shot voice cloning pipeline powering portfolio speech audio at chtbx.livive.net/audio/v1/. The v1 directory now has a browsable index page so the CDN URL resolves directly.",
           "demos": [
             {
+              "label": "Compare four voices",
+              "url": "https://chtbx.livive.net/"
+            },
+            {
               "label": "Live Audio CDN",
               "url": "https://chtbx.livive.net/audio/v1/index.html"
             },
@@ -5429,11 +5886,11 @@
             }
           ],
           "thumb": "thumbnails/chtbx-livive-net.webp",
-          "updated_at": "2026-10-21T05:24:03Z",
+          "updated_at": "2026-12-01T01:26:02Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 208,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 142,
           "live_final_url": "https://chtbx.livive.net/",
           "live_error": null
         },
@@ -5494,8 +5951,8 @@
           "updated_at": "2026-10-18T11:37:21Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 156,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 191,
           "live_final_url": "https://hebrew.livive.net/",
           "live_error": null
         },
@@ -5558,8 +6015,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 169,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 136,
           "live_final_url": "https://hindi.livive.net/",
           "live_error": null
         },
@@ -5619,8 +6076,8 @@
           "updated_at": "2026-10-20T01:50:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 196,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 174,
           "live_final_url": "https://nexttext.livive.net/",
           "live_error": null
         },
@@ -5685,8 +6142,8 @@
           "updated_at": "2026-10-20T21:54:59Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 357,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 173,
           "live_final_url": "https://yds.livive.net/",
           "live_error": null
         },
@@ -5836,8 +6293,8 @@
           "updated_at": "2026-10-29T04:00:20Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 269,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 177,
           "live_final_url": "https://dg-pp.livive.net/",
           "live_error": null
         },
@@ -5886,8 +6343,8 @@
           "updated_at": "2026-10-24T16:35:12Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 209,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 172,
           "live_final_url": "https://mo-lab.livive.net/",
           "live_error": null
         },
@@ -5896,8 +6353,8 @@
           "repo": "wasm-fb-livive-net",
           "display_title": "Test Appliance Orchestration Console",
           "tagline": "A WebAssembly hypervisor and deterministic framebuffer console: boot multiple guests, compare builds side-by-side, and drive chess, checkers, and mines through one host.",
-          "short_description": "A C/Rust/Wasm appliance shell where every guest paints an RGBA8888 framebuffer; the host manages multi-VM orchestration, A/B build provenance, match brokering, AutoPilot, and trajectory replay.",
-          "long_description": "Test Appliance Orchestration Console is the host/guest boundary made visible. Each WebAssembly guest owns an RGBA8888 framebuffer in linear memory and knows nothing about the DOM; the HTML/JS host forwards pointer and keyboard input, instantiates multiple VMs, and blits raw bytes into canvas viewports. The v3.1 console adds an immutable build registry, side-by-side split view and A/B build comparison, peer-to-peer/entangled hypervisor experiments, 2P chess/checkers/mines match brokering, an AutoPilot mission runner, and a trajectory recorder that turns sessions into reusable JSON flight plans. The frozen v2 baseline ships a roughly 210 KiB no_std Rust window manager with a software rasterizer, fonts, themes, and test patterns. It is a systems/orchestration project, not a browser app framework.",
+          "short_description": "Run C and Rust WebAssembly guests in the browser, compare versioned builds, and inspect a guest across seven viewport sizes in the Multi-Res Matrix.",
+          "long_description": "Test Appliance Orchestration Console is the host/guest boundary made visible. Each WebAssembly guest owns an RGBA8888 framebuffer in linear memory and knows nothing about the DOM; the HTML/JS host forwards pointer and keyboard input, instantiates multiple VMs, and blits raw bytes into canvas viewports. The console adds an immutable build registry, side-by-side split view and A/B build comparison, peer-to-peer/entangled hypervisor experiments, 2P chess/checkers/mines match brokering, an AutoPilot mission runner, and a trajectory recorder that turns sessions into reusable JSON flight plans. Version 0.3.3 adds the seven-viewport Multi-Res Matrix and aligns the registry with semantic versioning. The frozen baseline ships a roughly 210 KiB no_std Rust window manager with a software rasterizer, fonts, themes, and test patterns.",
           "tags": [
             "appliance",
             "emscripten",
@@ -5933,11 +6390,11 @@
           "how_to_play": [
             {
               "title": "Deploy a guest",
-              "body": "Choose a build (v3.1, v2 mines, or v1 baseline) and a resolution target, then click Deploy VM."
+              "body": "Choose a build in the registry and a resolution target, then deploy a guest VM."
             },
             {
               "title": "Compare or play",
-              "body": "Use split view and A/B builds to compare guests, or launch 2P chess, checkers, or mines and share the seats."
+              "body": "Open the Multi-Res Matrix to compare seven resolutions, or launch a two-player chess, checkers, or mines match."
             },
             {
               "title": "Automate",
@@ -5945,11 +6402,11 @@
             }
           ],
           "thumb": "thumbnails/wasm-fb-livive-net.webp",
-          "updated_at": "2026-11-04T06:32:05Z",
+          "updated_at": "2026-11-30T13:53:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 188,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 185,
           "live_final_url": "https://wasm-fb.livive.net/",
           "live_error": null
         },
@@ -5994,8 +6451,8 @@
           "updated_at": "2026-10-22T02:53:36Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 211,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 132,
           "live_final_url": "https://sc.livive.net/",
           "live_error": null
         },
@@ -6067,8 +6524,8 @@
           "updated_at": "2026-10-18T11:34:31Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 263,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 188,
           "live_final_url": "https://snow-cuad.livive.net/",
           "live_error": null
         },
@@ -6117,8 +6574,8 @@
           "updated_at": "2026-10-20T09:45:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 189,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 146,
           "live_final_url": "https://compliance.livive.net/",
           "live_error": null
         },
@@ -6183,8 +6640,8 @@
           "updated_at": "2026-10-23T13:15:10Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 249,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 164,
           "live_final_url": "https://sprites.livive.net/",
           "live_error": null
         },
@@ -6313,6 +6770,51 @@
       "category": "Education & Teaching",
       "projects": [
         {
+          "key": "theseus-livive-net",
+          "repo": "theseus-livive-net",
+          "display_title": "Theseus (Mighty Mouse)",
+          "tagline": "Watch Claude Shannon’s maze-solving mouse remember its way to the goal.",
+          "short_description": "Explore a 5×5 maze with a simulation of Shannon’s 1950 relay-based mouse and inspect the direction each cell remembers.",
+          "long_description": "A deterministic Rust state machine recreates the mouse’s exploration and goal-seeking behavior. The browser runs the same rules through WebAssembly and exposes the relay memory alongside the board. Change a partition, move the goal, or switch to a random baseline to compare the mouse’s behavior.",
+          "tags": [
+            "history-of-computing",
+            "maze",
+            "simulation",
+            "state-machine"
+          ],
+          "tech": [
+            "Rust",
+            "WebAssembly",
+            "JavaScript"
+          ],
+          "category": "Education & Teaching",
+          "live_url": "https://theseus.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/theseus-livive-net",
+          "has_live_demo": true,
+          "featured": true,
+          "status": "active",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Explore the maze",
+              "url": "https://theseus.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Set up the maze",
+              "body": "Click a cell to place the mouse. Right-click a cell to set the goal, or click a wall to move the partition."
+            },
+            {
+              "title": "Inspect the relay memory",
+              "body": "Follow the mouse in X-ray view and inspect the stored direction for each cell."
+            }
+          ],
+          "thumb": null,
+          "updated_at": "2026-12-01T01:26:02Z",
+          "live_checked_at": null
+        },
+        {
           "key": "tc-livive-org",
           "repo": "tc-livive-org",
           "display_title": "Training vs. Inference",
@@ -6369,8 +6871,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 168,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 188,
           "live_final_url": "https://tc.livive.net/",
           "live_error": null
         },
@@ -6430,8 +6932,8 @@
           "updated_at": "2026-10-18T13:36:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 171,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 138,
           "live_final_url": "https://wasm.livive.net/",
           "live_error": null
         },
@@ -6632,8 +7134,8 @@
           "updated_at": "2026-11-09T08:13:06Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 268,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 140,
           "live_final_url": "https://c3pa.livive.net/",
           "live_error": null
         },
@@ -6707,8 +7209,8 @@
           "updated_at": "2026-10-18T11:29:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 193,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 164,
           "live_final_url": "https://ch.livive.net/",
           "live_error": null
         },
@@ -6772,8 +7274,8 @@
           "updated_at": "2026-10-20T09:49:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 193,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 148,
           "live_final_url": "https://driver.livive.net/",
           "live_error": null
         },
@@ -6839,8 +7341,8 @@
           "updated_at": "2026-10-18T11:29:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 279,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 149,
           "live_final_url": "https://ea.livive.net/",
           "live_error": null
         },
@@ -6899,8 +7401,8 @@
           "updated_at": "2026-10-18T11:30:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 189,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 110,
           "live_final_url": "https://fountain.livive.net/",
           "live_error": null
         },
@@ -6976,8 +7478,8 @@
           "updated_at": "2026-10-20T17:46:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 136,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 113,
           "live_final_url": "https://oblique.livive.net/",
           "live_error": null
         },
@@ -7037,8 +7539,8 @@
           "updated_at": "2026-10-18T11:29:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 144,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 271,
           "live_final_url": "https://motion.livive.net/",
           "live_error": null
         },
@@ -7112,8 +7614,8 @@
           "updated_at": "2026-10-18T11:31:56Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 466,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 176,
           "live_final_url": "https://tech.livive.net/",
           "live_error": null
         },
@@ -7177,8 +7679,8 @@
           "updated_at": "2026-11-09T08:13:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-11-09T18:50:00Z",
-          "live_latency_ms": 133,
+          "live_checked_at": "2026-12-01T01:27:36Z",
+          "live_latency_ms": 166,
           "live_final_url": "https://vid.livive.net/",
           "live_error": null
         }
@@ -7186,7 +7688,7 @@
     }
   ],
   "health": {
-    "checked_at": "2026-11-09T18:50:00Z",
+    "checked_at": "2026-12-01T01:27:36Z",
     "status": "ok",
     "live_total": 49,
     "live_ok": 49,

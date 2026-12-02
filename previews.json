@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T10:36:24.973Z",
+  "generated_at": "2026-12-02T11:21:02.672Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -1111,14 +1111,31 @@
       ]
     },
     "chtbx-livive-net": {
-      "mode": "preview",
-      "duration_ms": 10000,
-      "poster": "thumbnails/chtbx-livive-net.webp",
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 662275,
+      "captured_at": "2026-12-02T11:16:25.907Z",
+      "video": "previews/chtbx-livive-net.webm",
+      "poster": "previews/chtbx-livive-net.webp",
       "source": "https://chtbx.livive.net/",
       "gallery": [
         {
-          "label": "Zero-Shot Voice Cloning Workflow & Architecture",
-          "src": "thumbnails/chtbx-livive-net.webp"
+          "label": "Compare four readings of the same sentence",
+          "src": "previews/chtbx-livive-net/01-voices.png"
+        },
+        {
+          "label": "Voice references, watermark and attribution",
+          "src": "previews/chtbx-livive-net/02-attribution.png"
+        },
+        {
+          "label": "Explore the portfolio narration library",
+          "src": "previews/chtbx-livive-net/03-narration.png"
+        },
+        {
+          "label": "Narration clips for catalog categories and feedback",
+          "src": "previews/chtbx-livive-net/04-category-clips.png"
         }
       ]
     },
@@ -1288,31 +1305,27 @@
       "duration_ms": 30000,
       "width": 1280,
       "height": 800,
-      "bytes": 647283,
-      "captured_at": "2026-11-09T10:36:24.956Z",
+      "bytes": 1283169,
+      "captured_at": "2026-12-02T11:16:26.955Z",
       "video": "previews/kor-livive-net.webm",
       "poster": "previews/kor-livive-net.webp",
-      "source": "https://kor.livive.net/",
+      "source": "https://kor.livive.net/teacher/",
       "gallery": [
         {
-          "label": "Answer a polite school greeting",
-          "src": "previews/kor-livive-net/01-scenario-prompt.png"
+          "label": "Choose the Colors lesson",
+          "src": "previews/kor-livive-net/01-lesson.png"
         },
         {
-          "label": "Etiquette feedback and stars",
-          "src": "previews/kor-livive-net/02-etiquette-feedback.png"
+          "label": "Colors lesson in the teacher’s home",
+          "src": "previews/kor-livive-net/02-teacher.png"
         },
         {
-          "label": "Korean flashcards with audio and phonetics",
-          "src": "previews/kor-livive-net/03-flashcards.png"
+          "label": "Follow the color vocabulary dialogue",
+          "src": "previews/kor-livive-net/03-dialogue.png"
         },
         {
-          "label": "Vocabulary quiz",
-          "src": "previews/kor-livive-net/04-quiz.png"
-        },
-        {
-          "label": "Ten-lesson curriculum drawer",
-          "src": "previews/kor-livive-net/05-curriculum.png"
+          "label": "Practice saying red with the teacher’s apple example",
+          "src": "previews/kor-livive-net/04-apple.png"
         }
       ]
     },
@@ -1514,8 +1527,8 @@
       "duration_ms": 30000,
       "width": 1280,
       "height": 800,
-      "bytes": 1197271,
-      "captured_at": "2026-11-09T10:29:32.858Z",
+      "bytes": 697780,
+      "captured_at": "2026-12-02T11:21:01.907Z",
       "video": "previews/wasm-fb-livive-net.webm",
       "poster": "previews/wasm-fb-livive-net.webp",
       "source": "https://wasm-fb.livive.net/",
@@ -1529,20 +1542,12 @@
           "src": "previews/wasm-fb-livive-net/02-vm.png"
         },
         {
-          "label": "2-player checkers match",
-          "src": "previews/wasm-fb-livive-net/03-checkers.png"
+          "label": "Compare guest viewports side by side",
+          "src": "previews/wasm-fb-livive-net/03-split.png"
         },
         {
-          "label": "AutoPilot mission control",
-          "src": "previews/wasm-fb-livive-net/04-autopilot.png"
-        },
-        {
-          "label": "A/B build comparison",
-          "src": "previews/wasm-fb-livive-net/05-ab-builds.png"
-        },
-        {
-          "label": "Split view",
-          "src": "previews/wasm-fb-livive-net/06-split-view.png"
+          "label": "Multi-resolution viewport comparison",
+          "src": "previews/wasm-fb-livive-net/04-matrix.png"
         }
       ]
     },
@@ -1619,6 +1624,180 @@
         {
           "label": "Documentation and repository layout",
           "src": "previews/mo-lab-livive-net/03-docs.png"
+        }
+      ]
+    },
+    "wwyd-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 903604,
+      "captured_at": "2026-12-02T11:06:12.857Z",
+      "video": "previews/wwyd-livive-net.webm",
+      "poster": "previews/wwyd-livive-net.webp",
+      "source": "https://wwyd.livive.net/",
+      "gallery": [
+        {
+          "label": "Choose a character and play mode",
+          "src": "previews/wwyd-livive-net/01-customize.png"
+        },
+        {
+          "label": "Build a blanket fort in the living room",
+          "src": "previews/wwyd-livive-net/02-free-play.png"
+        },
+        {
+          "label": "Explore the bathroom",
+          "src": "previews/wwyd-livive-net/03-bath-time.png"
+        },
+        {
+          "label": "Visit the bedroom for bedtime",
+          "src": "previews/wwyd-livive-net/04-bedroom.png"
+        }
+      ]
+    },
+    "pri-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 1490844,
+      "captured_at": "2026-12-02T11:06:14.508Z",
+      "video": "previews/pri-livive-net.webm",
+      "poster": "previews/pri-livive-net.webp",
+      "source": "https://pri.livive.net/",
+      "gallery": [
+        {
+          "label": "Meet the princess in her dressing room",
+          "src": "previews/pri-livive-net/01-princess.png"
+        },
+        {
+          "label": "Visit the royal throne room",
+          "src": "previews/pri-livive-net/02-throne.png"
+        },
+        {
+          "label": "Start a companion’s episode",
+          "src": "previews/pri-livive-net/03-story.png"
+        },
+        {
+          "label": "Take a royal carriage ride",
+          "src": "previews/pri-livive-net/04-carriage.png"
+        }
+      ]
+    },
+    "cupcake-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 462571,
+      "captured_at": "2026-12-02T11:11:46.774Z",
+      "video": "previews/cupcake-livive-net.webm",
+      "poster": "previews/cupcake-livive-net.webp",
+      "source": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+      "gallery": [
+        {
+          "label": "Merging illustrated cupcake tiles",
+          "src": "previews/cupcake-livive-net/01-illustrated.png"
+        },
+        {
+          "label": "Bakery-style cupcakes",
+          "src": "previews/cupcake-livive-net/02-bakery.png"
+        },
+        {
+          "label": "Halloween cupcake board",
+          "src": "previews/cupcake-livive-net/03-halloween.png"
+        },
+        {
+          "label": "Christmas cupcakes and calorie score",
+          "src": "previews/cupcake-livive-net/04-christmas.png"
+        }
+      ]
+    },
+    "theseus-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 987446,
+      "captured_at": "2026-12-02T11:14:11.166Z",
+      "video": "previews/theseus-livive-net.webm",
+      "poster": "previews/theseus-livive-net.webp",
+      "source": "https://theseus.livive.net/",
+      "gallery": [
+        {
+          "label": "Explore the maze in X-ray view",
+          "src": "previews/theseus-livive-net/01-maze.png"
+        },
+        {
+          "label": "Follow the mouse from above",
+          "src": "previews/theseus-livive-net/02-top-view.png"
+        },
+        {
+          "label": "Inspect the mouse mechanism",
+          "src": "previews/theseus-livive-net/03-cutaway.png"
+        },
+        {
+          "label": "Compare the random policy with relay memory",
+          "src": "previews/theseus-livive-net/04-random.png"
+        }
+      ]
+    },
+    "vt-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 7535808,
+      "captured_at": "2026-12-02T11:14:12.774Z",
+      "video": "previews/vt-livive-net.webm",
+      "poster": "previews/vt-livive-net.webp",
+      "source": "https://vt.livive.net/",
+      "gallery": [
+        {
+          "label": "Choose your map and vortex",
+          "src": "previews/vt-livive-net/01-menu.png"
+        },
+        {
+          "label": "Explore the cosmetic shop",
+          "src": "previews/vt-livive-net/02-shop.png"
+        },
+        {
+          "label": "Swallow objects on the town streets",
+          "src": "previews/vt-livive-net/03-town.png"
+        },
+        {
+          "label": "Move the vortex through another city block",
+          "src": "previews/vt-livive-net/04-district.png"
+        }
+      ]
+    },
+    "tiny-rs-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 617340,
+      "captured_at": "2026-12-02T11:21:02.654Z",
+      "video": "previews/tiny-rs-livive-net.webm",
+      "poster": "previews/tiny-rs-livive-net.webp",
+      "source": "https://tiny.livive.net/",
+      "gallery": [
+        {
+          "label": "Load the TINY model from its DOS disk image",
+          "src": "previews/tiny-rs-livive-net/01-dos.png"
+        },
+        {
+          "label": "Model controls and sample questions",
+          "src": "previews/tiny-rs-livive-net/02-help.png"
+        },
+        {
+          "label": "Enter an arithmetic question",
+          "src": "previews/tiny-rs-livive-net/03-question.png"
+        },
+        {
+          "label": "Read the response beside the neural monitor",
+          "src": "previews/tiny-rs-livive-net/04-conversation.png"
         }
       ]
     }
