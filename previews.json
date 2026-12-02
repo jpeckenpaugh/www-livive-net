@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:33:16.139Z",
+  "generated_at": "2026-12-02T20:45:03.639Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -1938,6 +1938,26 @@
         {
           "label": "Timeline charts for MRR, customers and churn",
           "src": "previews/kpi-livive-net/04-charts.png"
+        }
+      ]
+    },
+    "lokarta-classic": {
+      "mode": "preview",
+      "poster": "previews/lokarta-classic.webp",
+      "captured_at": "2026-12-02T20:45:03.565Z",
+      "source": "https://lok.livive.net/",
+      "gallery": [
+        {
+          "label": "Lokarta Classic title menu in the browser terminal",
+          "src": "previews/lokarta-classic/01-title.png"
+        },
+        {
+          "label": "Mushy introduces the Magic Staff and Mycostaff companion",
+          "src": "previews/lokarta-classic/02-intro.png"
+        },
+        {
+          "label": "First battle: Arin and Mushy versus Baby Crow",
+          "src": "previews/lokarta-classic/03-combat.png"
         }
       ]
     }

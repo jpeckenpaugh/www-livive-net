@@ -1,8 +1,8 @@
 {
   "source_user": "jpeckenpaugh",
-  "count": 71,
-  "live_count": 59,
-  "featured_count": 17,
+  "count": 72,
+  "live_count": 60,
+  "featured_count": 18,
   "category_order": [
     "Games",
     "AI/ML Experiments",
@@ -68,8 +68,8 @@
       "updated_at": "2026-11-02T06:55:09Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 219,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 215,
       "live_final_url": "https://chs.livive.net/",
       "live_error": null
     },
@@ -126,9 +126,71 @@
       "updated_at": "2026-10-27T08:05:16Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 175,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 139,
       "live_final_url": "https://gm.livive.net/",
+      "live_error": null
+    },
+    {
+      "key": "lokarta-classic",
+      "repo": "lokarta",
+      "display_title": "Lokarta (Classic)",
+      "tagline": "Play the original BBS-style ASCII Lokarta RPG in a 100x30 browser terminal.",
+      "short_description": "The original Python terminal prototype: explore a town hub and elemental continents, shop and train, and fight multi-opponent battles in ANSI ASCII, running in the browser via Pyodide.",
+      "long_description": "Lokarta (Classic) is the original local-first terminal RPG that started the Lokarta lineage. It renders a fixed 100x30 ANSI screen with ASCII scene art and single-key controls. Start in a town hub with an inn, shop, hall, temple, alchemist, smithy, and portal; travel to elemental continents; fight up to three opponents with spells, equipment, and items; and allocate stat points on level-up. Saves live in JSON slots, and the browser build loads the same Python code through Pyodide and xterm.js with a virtual keyboard and English, Spanish, and Portuguese UI. The page also offers a Demo/Legacy toggle for an older build of the same Python demo.",
+      "tags": [
+        "ascii",
+        "bbs",
+        "pyodide",
+        "retro",
+        "roguelike",
+        "terminal"
+      ],
+      "tech": [
+        "Python",
+        "Pyodide",
+        "xterm.js",
+        "JavaScript",
+        "Web Audio API",
+        "IndexedDB",
+        "JSON"
+      ],
+      "category": "Games",
+      "live_url": "https://lok.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/lokarta",
+      "has_live_demo": true,
+      "featured": true,
+      "listed_at": "2026-12-02",
+      "status": "prototype",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Play Classic",
+          "url": "https://lok.livive.net/"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Start a run",
+          "body": "Click inside the terminal to capture the keyboard. On the title screen press N for a new game or C to continue; use Y/N to confirm overwriting a save."
+        },
+        {
+          "title": "Explore and fight",
+          "body": "Use the arrow keys to move and single-key commands for town services. In combat, cycle targets with Left/Right and confirm with Enter; spells and items are available from the action panel."
+        },
+        {
+          "title": "Mobile and saves",
+          "body": "On touch devices use the virtual keyboard below the terminal. Saves persist in browser storage; the Docs and Debug menus expose build info and a saved-game reset."
+        }
+      ],
+      "notes": "Classic edition of the Lokarta lineage: original Python terminal POC (repo lokarta, created 2026-01-26) with the browser build served from the docs/ folder of jpeckenpaugh/jpeckenpaugh.github.io at https://lok.livive.net/ (HTTP 200). Pyodide runs the Python game loop on the main thread; iOS/WebKit may freeze during play, as the page documents. The Demo/Legacy toggle switches between two builds of this Python demo, not the JS game. The modern JS edition is the separate lokarta listing at https://lk.livive.net/. Repo is about 412 KB; this submodule (path lokarta-classic) is source-only and does not contain the deployed web build.",
+      "thumb": "thumbnails/lokarta-classic.webp",
+      "updated_at": "2026-12-02",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-02T20:58:44Z",
+      "live_latency_ms": 82,
+      "live_final_url": "https://lok.livive.net/",
       "live_error": null
     },
     {
@@ -183,8 +245,8 @@
       "updated_at": "2026-12-02T18:26:31Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T19:36:25Z",
-      "live_latency_ms": 211,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 230,
       "live_final_url": "https://lum.livive.net/",
       "live_error": null
     },
@@ -244,8 +306,8 @@
       "updated_at": "2026-11-03T02:39:35Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 221,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 253,
       "live_final_url": "https://pp.livive.net/",
       "live_error": null
     },
@@ -305,8 +367,8 @@
       "updated_at": "2026-12-02T16:43:19Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T19:36:25Z",
-      "live_latency_ms": 235,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 212,
       "live_final_url": "https://sd.livive.net/",
       "live_error": null
     },
@@ -355,8 +417,8 @@
       "updated_at": "2026-11-25T17:36:20Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 163,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 143,
       "live_final_url": "https://vt.livive.net/",
       "live_error": null
     },
@@ -395,9 +457,9 @@
       "updated_at": "2026-11-11T17:24:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 86,
-      "live_final_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 279,
+      "live_final_url": "http://lok.livive.net/cupcake-livive-net/",
       "live_error": null
     },
     {
@@ -453,8 +515,8 @@
       "updated_at": "2026-10-18T11:17:40Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 170,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 334,
       "live_final_url": "https://aom.livive.net/",
       "live_error": null
     },
@@ -518,8 +580,8 @@
       "updated_at": "2026-10-18T11:17:41Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 239,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 100,
       "live_final_url": "https://chk.livive.net/",
       "live_error": null
     },
@@ -580,8 +642,8 @@
       "updated_at": "2026-10-18T11:17:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 169,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 115,
       "live_final_url": "https://euchre.livive.net/",
       "live_error": null
     },
@@ -639,8 +701,8 @@
       "updated_at": "2026-10-18T11:17:44Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 327,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 71,
       "live_final_url": "https://gp.livive.net/",
       "live_error": null
     },
@@ -693,7 +755,7 @@
       "featured": false,
       "status": "active development",
       "confidence": "high",
-      "notes": "Four-repo lineage of one game. lokarta (Python, created 2026-01-26) is the original local terminal/BBS-style ASCII RPG proof of concept, no GitHub Pages, no live demo. lokarta-v2 (TypeScript browser edition, created 2026-09-08) splits a Vite frontend from a FastAPI+SQLite backend and has a live GitHub Pages demo. lokarta-v3 (JavaScript, created 2026-09-27) drops the backend for a fully client-side edition using Web Workers/IndexedDB/Web Audio, adding vocations and a tower ascent. lokarta-v4 (JavaScript, created 2026-10-06, pushed 2026-10-11) is the primary repo: the largest and most complete (528 files, ~16.9 MB, most recent commits), with an overworld, quest chain, NPCs, and expanded sprite/data catalogs. All of v2/v3/v4 have Pages enabled and probed HTTP 200; v4's probe redirected to the custom domain https://lk.livive.net/, used as the best working live URL. Repos have no license and 0 stars.",
+      "notes": "Four-repo lineage of one game. lokarta (Python, created 2026-01-26) is the original local terminal/BBS-style ASCII RPG; its browser build is listed separately as lokarta-classic at https://lok.livive.net/. lokarta-v2 (TypeScript browser edition, created 2026-09-08) splits a Vite frontend from a FastAPI+SQLite backend and has a live GitHub Pages demo. lokarta-v3 (JavaScript, created 2026-09-27) drops the backend for a fully client-side edition using Web Workers/IndexedDB/Web Audio, adding vocations and a tower ascent. lokarta-v4 (JavaScript, created 2026-10-06, pushed 2026-10-11) is the primary repo: the largest and most complete (528 files, ~16.9 MB, most recent commits), with an overworld, quest chain, NPCs, and expanded sprite/data catalogs. All of v2/v3/v4 have Pages enabled and probed HTTP 200; v4's probe redirected to the custom domain https://lk.livive.net/, used as the best working live URL. Repos have no license and 0 stars.",
       "how_to_play": [
         {
           "title": "🕯️ 1. Choose Vocation & Draft Fate Grants",
@@ -712,8 +774,8 @@
       "updated_at": "2026-10-18T11:17:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 169,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 579,
       "live_final_url": "https://lk.livive.net/",
       "live_error": null
     },
@@ -777,8 +839,8 @@
       "updated_at": "2026-10-18T11:17:47Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 123,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 203,
       "live_final_url": "https://lunar.livive.net/",
       "live_error": null
     },
@@ -839,8 +901,8 @@
       "updated_at": "2026-10-18T11:17:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 151,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 114,
       "live_final_url": "https://mines.livive.net/",
       "live_error": null
     },
@@ -901,8 +963,8 @@
       "updated_at": "2026-10-18T11:17:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 263,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 132,
       "live_final_url": "https://p2p-ttt.livive.net/",
       "live_error": null
     },
@@ -940,8 +1002,8 @@
       "updated_at": "2026-11-30T07:43:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 424,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 137,
       "live_final_url": "https://pri.livive.net/",
       "live_error": null
     },
@@ -997,8 +1059,8 @@
       "updated_at": "2026-11-18T17:17:34Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T19:36:25Z",
-      "live_latency_ms": 301,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 95,
       "live_final_url": "https://rj.livive.net/",
       "live_error": null
     },
@@ -1061,8 +1123,8 @@
       "updated_at": "2026-10-18T11:17:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 181,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 216,
       "live_final_url": "https://t-sweep.livive.net/",
       "live_error": null
     },
@@ -1118,8 +1180,8 @@
       "updated_at": "2026-10-18T11:17:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 136,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 374,
       "live_final_url": "https://v-ttt.livive.net/",
       "live_error": null
     },
@@ -1157,8 +1219,8 @@
       "updated_at": "2026-11-30T07:50:02Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 174,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 173,
       "live_final_url": "https://wwyd.livive.net/",
       "live_error": null
     },
@@ -1216,8 +1278,8 @@
       "updated_at": "2026-10-25T04:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 651,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 219,
       "live_final_url": "https://cc.livive.net/",
       "live_error": null
     },
@@ -1278,8 +1340,8 @@
       "updated_at": "2026-10-29T00:45:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 154,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 124,
       "live_final_url": "https://rasp.livive.net/",
       "live_error": null
     },
@@ -1326,11 +1388,11 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-02T18:26:31Z",
+      "updated_at": "2026-12-02T19:36:37Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 124,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 140,
       "live_final_url": "https://tiny.livive.net/",
       "live_error": null
     },
@@ -1393,8 +1455,8 @@
       "updated_at": "2026-10-24T07:12:08Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 169,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 48,
       "live_final_url": "https://mines-sm.livive.net/",
       "live_error": null
     },
@@ -1455,8 +1517,8 @@
       "updated_at": "2026-10-29T02:48:52Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 165,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 169,
       "live_final_url": "https://rag.livive.net/",
       "live_error": null
     },
@@ -1497,8 +1559,8 @@
       "updated_at": "2026-10-18T11:25:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 518,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 272,
       "live_final_url": "https://seekdepth.org/",
       "live_error": null
     },
@@ -1556,8 +1618,8 @@
       "updated_at": "2026-10-18T11:24:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 148,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 128,
       "live_final_url": "https://seekdepth.net/",
       "live_error": null
     },
@@ -1622,8 +1684,8 @@
       "updated_at": "2026-10-20T21:54:51Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 207,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 216,
       "live_final_url": "https://trot.livive.net/",
       "live_error": null
     },
@@ -1851,8 +1913,8 @@
       "updated_at": "2026-10-23T07:01:46Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 204,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 166,
       "live_final_url": "https://ckpe.livive.net/",
       "live_error": null
     },
@@ -1917,8 +1979,8 @@
       "updated_at": "2026-10-25T11:28:37Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 112,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 162,
       "live_final_url": "https://rigd.livive.net/",
       "live_error": null
     },
@@ -1985,8 +2047,8 @@
       "updated_at": "2026-10-20T21:54:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 357,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 415,
       "live_final_url": "https://fourcast.livive.net/",
       "live_error": null
     },
@@ -2053,7 +2115,7 @@
       "updated_at": "2026-10-20T21:54:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
+      "live_checked_at": "2026-12-02T20:18:38Z",
       "live_latency_ms": 179,
       "live_final_url": "https://ocr.livive.net/",
       "live_error": null
@@ -2121,8 +2183,8 @@
       "updated_at": "2026-11-13T14:43:15Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 108,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 189,
       "live_final_url": "https://kor.livive.net/",
       "live_error": null
     },
@@ -2182,8 +2244,8 @@
       "updated_at": "2026-10-25T02:25:26Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 103,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 193,
       "live_final_url": "https://lexd.livive.net/",
       "live_error": null
     },
@@ -2251,8 +2313,8 @@
       "updated_at": "2026-12-01T01:26:02Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 133,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 162,
       "live_final_url": "https://chtbx.livive.net/",
       "live_error": null
     },
@@ -2313,8 +2375,8 @@
       "updated_at": "2026-10-18T11:37:21Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 176,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 170,
       "live_final_url": "https://hebrew.livive.net/",
       "live_error": null
     },
@@ -2377,8 +2439,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 189,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 118,
       "live_final_url": "https://hindi.livive.net/",
       "live_error": null
     },
@@ -2438,8 +2500,8 @@
       "updated_at": "2026-10-20T01:50:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 95,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 99,
       "live_final_url": "https://nexttext.livive.net/",
       "live_error": null
     },
@@ -2504,8 +2566,8 @@
       "updated_at": "2026-10-20T21:54:59Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 126,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 63,
       "live_final_url": "https://yds.livive.net/",
       "live_error": null
     },
@@ -2650,8 +2712,8 @@
       "updated_at": "2026-10-29T04:00:20Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 624,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 144,
       "live_final_url": "https://dg-pp.livive.net/",
       "live_error": null
     },
@@ -2700,8 +2762,8 @@
       "updated_at": "2026-10-24T16:35:12Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 123,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 205,
       "live_final_url": "https://mo-lab.livive.net/",
       "live_error": null
     },
@@ -2762,8 +2824,8 @@
       "updated_at": "2026-11-30T13:53:11Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 106,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 252,
       "live_final_url": "https://wasm-fb.livive.net/",
       "live_error": null
     },
@@ -2808,8 +2870,8 @@
       "updated_at": "2026-10-22T02:53:36Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 87,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 85,
       "live_final_url": "https://sc.livive.net/",
       "live_error": null
     },
@@ -2881,8 +2943,8 @@
       "updated_at": "2026-10-18T11:34:31Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 174,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 98,
       "live_final_url": "https://snow-cuad.livive.net/",
       "live_error": null
     },
@@ -2931,8 +2993,8 @@
       "updated_at": "2026-10-20T09:45:55Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 120,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 90,
       "live_final_url": "https://compliance.livive.net/",
       "live_error": null
     },
@@ -2997,8 +3059,8 @@
       "updated_at": "2026-10-23T13:15:10Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 179,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 247,
       "live_final_url": "https://sprites.livive.net/",
       "live_error": null
     },
@@ -3163,11 +3225,11 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-02T12:28:12Z",
+      "updated_at": "2026-12-02T19:36:37Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 154,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 167,
       "live_final_url": "https://theseus.livive.net/",
       "live_error": null
     },
@@ -3228,8 +3290,8 @@
       "updated_at": "2026-11-09T08:07:14Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 162,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 243,
       "live_final_url": "https://tc.livive.net/",
       "live_error": null
     },
@@ -3289,8 +3351,8 @@
       "updated_at": "2026-10-18T13:36:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 177,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 178,
       "live_final_url": "https://wasm.livive.net/",
       "live_error": null
     },
@@ -3486,8 +3548,8 @@
       "updated_at": "2026-11-09T08:13:06Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 132,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 78,
       "live_final_url": "https://c3pa.livive.net/",
       "live_error": null
     },
@@ -3561,8 +3623,8 @@
       "updated_at": "2026-10-18T11:29:48Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 262,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 149,
       "live_final_url": "https://ch.livive.net/",
       "live_error": null
     },
@@ -3626,8 +3688,8 @@
       "updated_at": "2026-10-20T09:49:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 204,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 192,
       "live_final_url": "https://driver.livive.net/",
       "live_error": null
     },
@@ -3693,8 +3755,8 @@
       "updated_at": "2026-10-18T11:29:50Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 175,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 172,
       "live_final_url": "https://ea.livive.net/",
       "live_error": null
     },
@@ -3753,8 +3815,8 @@
       "updated_at": "2026-10-18T11:30:03Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 181,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 104,
       "live_final_url": "https://fountain.livive.net/",
       "live_error": null
     },
@@ -3813,8 +3875,8 @@
       "updated_at": "2026-11-25T05:48:13Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T19:36:25Z",
-      "live_latency_ms": 228,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 98,
       "live_final_url": "https://kpi.livive.net/",
       "live_error": null
     },
@@ -3890,8 +3952,8 @@
       "updated_at": "2026-10-20T17:46:43Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 24,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 92,
       "live_final_url": "https://oblique.livive.net/",
       "live_error": null
     },
@@ -3951,8 +4013,8 @@
       "updated_at": "2026-10-18T11:29:53Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 208,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 732,
       "live_final_url": "https://motion.livive.net/",
       "live_error": null
     },
@@ -4026,8 +4088,8 @@
       "updated_at": "2026-10-18T11:31:56Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 174,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 80,
       "live_final_url": "https://tech.livive.net/",
       "live_error": null
     },
@@ -4091,8 +4153,8 @@
       "updated_at": "2026-11-09T08:13:01Z",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T14:45:36Z",
-      "live_latency_ms": 138,
+      "live_checked_at": "2026-12-02T20:18:38Z",
+      "live_latency_ms": 133,
       "live_final_url": "https://vid.livive.net/",
       "live_error": null
     }
@@ -4156,8 +4218,8 @@
           "updated_at": "2026-11-02T06:55:09Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 219,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 215,
           "live_final_url": "https://chs.livive.net/",
           "live_error": null
         },
@@ -4214,9 +4276,71 @@
           "updated_at": "2026-10-27T08:05:16Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 175,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 139,
           "live_final_url": "https://gm.livive.net/",
+          "live_error": null
+        },
+        {
+          "key": "lokarta-classic",
+          "repo": "lokarta",
+          "display_title": "Lokarta (Classic)",
+          "tagline": "Play the original BBS-style ASCII Lokarta RPG in a 100x30 browser terminal.",
+          "short_description": "The original Python terminal prototype: explore a town hub and elemental continents, shop and train, and fight multi-opponent battles in ANSI ASCII, running in the browser via Pyodide.",
+          "long_description": "Lokarta (Classic) is the original local-first terminal RPG that started the Lokarta lineage. It renders a fixed 100x30 ANSI screen with ASCII scene art and single-key controls. Start in a town hub with an inn, shop, hall, temple, alchemist, smithy, and portal; travel to elemental continents; fight up to three opponents with spells, equipment, and items; and allocate stat points on level-up. Saves live in JSON slots, and the browser build loads the same Python code through Pyodide and xterm.js with a virtual keyboard and English, Spanish, and Portuguese UI. The page also offers a Demo/Legacy toggle for an older build of the same Python demo.",
+          "tags": [
+            "ascii",
+            "bbs",
+            "pyodide",
+            "retro",
+            "roguelike",
+            "terminal"
+          ],
+          "tech": [
+            "Python",
+            "Pyodide",
+            "xterm.js",
+            "JavaScript",
+            "Web Audio API",
+            "IndexedDB",
+            "JSON"
+          ],
+          "category": "Games",
+          "live_url": "https://lok.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/lokarta",
+          "has_live_demo": true,
+          "featured": true,
+          "listed_at": "2026-12-02",
+          "status": "prototype",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Play Classic",
+              "url": "https://lok.livive.net/"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Start a run",
+              "body": "Click inside the terminal to capture the keyboard. On the title screen press N for a new game or C to continue; use Y/N to confirm overwriting a save."
+            },
+            {
+              "title": "Explore and fight",
+              "body": "Use the arrow keys to move and single-key commands for town services. In combat, cycle targets with Left/Right and confirm with Enter; spells and items are available from the action panel."
+            },
+            {
+              "title": "Mobile and saves",
+              "body": "On touch devices use the virtual keyboard below the terminal. Saves persist in browser storage; the Docs and Debug menus expose build info and a saved-game reset."
+            }
+          ],
+          "notes": "Classic edition of the Lokarta lineage: original Python terminal POC (repo lokarta, created 2026-01-26) with the browser build served from the docs/ folder of jpeckenpaugh/jpeckenpaugh.github.io at https://lok.livive.net/ (HTTP 200). Pyodide runs the Python game loop on the main thread; iOS/WebKit may freeze during play, as the page documents. The Demo/Legacy toggle switches between two builds of this Python demo, not the JS game. The modern JS edition is the separate lokarta listing at https://lk.livive.net/. Repo is about 412 KB; this submodule (path lokarta-classic) is source-only and does not contain the deployed web build.",
+          "thumb": "thumbnails/lokarta-classic.webp",
+          "updated_at": "2026-12-02",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-02T20:58:44Z",
+          "live_latency_ms": 82,
+          "live_final_url": "https://lok.livive.net/",
           "live_error": null
         },
         {
@@ -4271,8 +4395,8 @@
           "updated_at": "2026-12-02T18:26:31Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T19:36:25Z",
-          "live_latency_ms": 211,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 230,
           "live_final_url": "https://lum.livive.net/",
           "live_error": null
         },
@@ -4332,8 +4456,8 @@
           "updated_at": "2026-11-03T02:39:35Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 221,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 253,
           "live_final_url": "https://pp.livive.net/",
           "live_error": null
         },
@@ -4393,8 +4517,8 @@
           "updated_at": "2026-12-02T16:43:19Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T19:36:25Z",
-          "live_latency_ms": 235,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 212,
           "live_final_url": "https://sd.livive.net/",
           "live_error": null
         },
@@ -4443,8 +4567,8 @@
           "updated_at": "2026-11-25T17:36:20Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 163,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 143,
           "live_final_url": "https://vt.livive.net/",
           "live_error": null
         },
@@ -4483,9 +4607,9 @@
           "updated_at": "2026-11-11T17:24:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 86,
-          "live_final_url": "https://jpeckenpaugh.github.io/cupcake-livive-net/",
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 279,
+          "live_final_url": "http://lok.livive.net/cupcake-livive-net/",
           "live_error": null
         },
         {
@@ -4541,8 +4665,8 @@
           "updated_at": "2026-10-18T11:17:40Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 170,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 334,
           "live_final_url": "https://aom.livive.net/",
           "live_error": null
         },
@@ -4606,8 +4730,8 @@
           "updated_at": "2026-10-18T11:17:41Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 239,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 100,
           "live_final_url": "https://chk.livive.net/",
           "live_error": null
         },
@@ -4668,8 +4792,8 @@
           "updated_at": "2026-10-18T11:17:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 169,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 115,
           "live_final_url": "https://euchre.livive.net/",
           "live_error": null
         },
@@ -4727,8 +4851,8 @@
           "updated_at": "2026-10-18T11:17:44Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 327,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 71,
           "live_final_url": "https://gp.livive.net/",
           "live_error": null
         },
@@ -4781,7 +4905,7 @@
           "featured": false,
           "status": "active development",
           "confidence": "high",
-          "notes": "Four-repo lineage of one game. lokarta (Python, created 2026-01-26) is the original local terminal/BBS-style ASCII RPG proof of concept, no GitHub Pages, no live demo. lokarta-v2 (TypeScript browser edition, created 2026-09-08) splits a Vite frontend from a FastAPI+SQLite backend and has a live GitHub Pages demo. lokarta-v3 (JavaScript, created 2026-09-27) drops the backend for a fully client-side edition using Web Workers/IndexedDB/Web Audio, adding vocations and a tower ascent. lokarta-v4 (JavaScript, created 2026-10-06, pushed 2026-10-11) is the primary repo: the largest and most complete (528 files, ~16.9 MB, most recent commits), with an overworld, quest chain, NPCs, and expanded sprite/data catalogs. All of v2/v3/v4 have Pages enabled and probed HTTP 200; v4's probe redirected to the custom domain https://lk.livive.net/, used as the best working live URL. Repos have no license and 0 stars.",
+          "notes": "Four-repo lineage of one game. lokarta (Python, created 2026-01-26) is the original local terminal/BBS-style ASCII RPG; its browser build is listed separately as lokarta-classic at https://lok.livive.net/. lokarta-v2 (TypeScript browser edition, created 2026-09-08) splits a Vite frontend from a FastAPI+SQLite backend and has a live GitHub Pages demo. lokarta-v3 (JavaScript, created 2026-09-27) drops the backend for a fully client-side edition using Web Workers/IndexedDB/Web Audio, adding vocations and a tower ascent. lokarta-v4 (JavaScript, created 2026-10-06, pushed 2026-10-11) is the primary repo: the largest and most complete (528 files, ~16.9 MB, most recent commits), with an overworld, quest chain, NPCs, and expanded sprite/data catalogs. All of v2/v3/v4 have Pages enabled and probed HTTP 200; v4's probe redirected to the custom domain https://lk.livive.net/, used as the best working live URL. Repos have no license and 0 stars.",
           "how_to_play": [
             {
               "title": "🕯️ 1. Choose Vocation & Draft Fate Grants",
@@ -4800,8 +4924,8 @@
           "updated_at": "2026-10-18T11:17:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 169,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 579,
           "live_final_url": "https://lk.livive.net/",
           "live_error": null
         },
@@ -4865,8 +4989,8 @@
           "updated_at": "2026-10-18T11:17:47Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 123,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 203,
           "live_final_url": "https://lunar.livive.net/",
           "live_error": null
         },
@@ -4927,8 +5051,8 @@
           "updated_at": "2026-10-18T11:17:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 151,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 114,
           "live_final_url": "https://mines.livive.net/",
           "live_error": null
         },
@@ -4989,8 +5113,8 @@
           "updated_at": "2026-10-18T11:17:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 263,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 132,
           "live_final_url": "https://p2p-ttt.livive.net/",
           "live_error": null
         },
@@ -5028,8 +5152,8 @@
           "updated_at": "2026-11-30T07:43:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 424,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 137,
           "live_final_url": "https://pri.livive.net/",
           "live_error": null
         },
@@ -5085,8 +5209,8 @@
           "updated_at": "2026-11-18T17:17:34Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T19:36:25Z",
-          "live_latency_ms": 301,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 95,
           "live_final_url": "https://rj.livive.net/",
           "live_error": null
         },
@@ -5149,8 +5273,8 @@
           "updated_at": "2026-10-18T11:17:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 181,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 216,
           "live_final_url": "https://t-sweep.livive.net/",
           "live_error": null
         },
@@ -5206,8 +5330,8 @@
           "updated_at": "2026-10-18T11:17:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 136,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 374,
           "live_final_url": "https://v-ttt.livive.net/",
           "live_error": null
         },
@@ -5245,8 +5369,8 @@
           "updated_at": "2026-11-30T07:50:02Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 174,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 173,
           "live_final_url": "https://wwyd.livive.net/",
           "live_error": null
         }
@@ -5309,8 +5433,8 @@
           "updated_at": "2026-10-25T04:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 651,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 219,
           "live_final_url": "https://cc.livive.net/",
           "live_error": null
         },
@@ -5371,8 +5495,8 @@
           "updated_at": "2026-10-29T00:45:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 154,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 124,
           "live_final_url": "https://rasp.livive.net/",
           "live_error": null
         },
@@ -5419,11 +5543,11 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-02T18:26:31Z",
+          "updated_at": "2026-12-02T19:36:37Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 124,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 140,
           "live_final_url": "https://tiny.livive.net/",
           "live_error": null
         },
@@ -5486,8 +5610,8 @@
           "updated_at": "2026-10-24T07:12:08Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 169,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 48,
           "live_final_url": "https://mines-sm.livive.net/",
           "live_error": null
         },
@@ -5548,8 +5672,8 @@
           "updated_at": "2026-10-29T02:48:52Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 165,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 169,
           "live_final_url": "https://rag.livive.net/",
           "live_error": null
         },
@@ -5590,8 +5714,8 @@
           "updated_at": "2026-10-18T11:25:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 518,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 272,
           "live_final_url": "https://seekdepth.org/",
           "live_error": null
         },
@@ -5649,8 +5773,8 @@
           "updated_at": "2026-10-18T11:24:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 148,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 128,
           "live_final_url": "https://seekdepth.net/",
           "live_error": null
         },
@@ -5715,8 +5839,8 @@
           "updated_at": "2026-10-20T21:54:51Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 207,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 216,
           "live_final_url": "https://trot.livive.net/",
           "live_error": null
         },
@@ -5949,8 +6073,8 @@
           "updated_at": "2026-10-23T07:01:46Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 204,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 166,
           "live_final_url": "https://ckpe.livive.net/",
           "live_error": null
         },
@@ -6015,8 +6139,8 @@
           "updated_at": "2026-10-25T11:28:37Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 112,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 162,
           "live_final_url": "https://rigd.livive.net/",
           "live_error": null
         },
@@ -6083,8 +6207,8 @@
           "updated_at": "2026-10-20T21:54:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 357,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 415,
           "live_final_url": "https://fourcast.livive.net/",
           "live_error": null
         },
@@ -6151,7 +6275,7 @@
           "updated_at": "2026-10-20T21:54:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
+          "live_checked_at": "2026-12-02T20:18:38Z",
           "live_latency_ms": 179,
           "live_final_url": "https://ocr.livive.net/",
           "live_error": null
@@ -6224,8 +6348,8 @@
           "updated_at": "2026-11-13T14:43:15Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 108,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 189,
           "live_final_url": "https://kor.livive.net/",
           "live_error": null
         },
@@ -6285,8 +6409,8 @@
           "updated_at": "2026-10-25T02:25:26Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 103,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 193,
           "live_final_url": "https://lexd.livive.net/",
           "live_error": null
         },
@@ -6354,8 +6478,8 @@
           "updated_at": "2026-12-01T01:26:02Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 133,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 162,
           "live_final_url": "https://chtbx.livive.net/",
           "live_error": null
         },
@@ -6416,8 +6540,8 @@
           "updated_at": "2026-10-18T11:37:21Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 176,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 170,
           "live_final_url": "https://hebrew.livive.net/",
           "live_error": null
         },
@@ -6480,8 +6604,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 189,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 118,
           "live_final_url": "https://hindi.livive.net/",
           "live_error": null
         },
@@ -6541,8 +6665,8 @@
           "updated_at": "2026-10-20T01:50:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 95,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 99,
           "live_final_url": "https://nexttext.livive.net/",
           "live_error": null
         },
@@ -6607,8 +6731,8 @@
           "updated_at": "2026-10-20T21:54:59Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 126,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 63,
           "live_final_url": "https://yds.livive.net/",
           "live_error": null
         },
@@ -6758,8 +6882,8 @@
           "updated_at": "2026-10-29T04:00:20Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 624,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 144,
           "live_final_url": "https://dg-pp.livive.net/",
           "live_error": null
         },
@@ -6808,8 +6932,8 @@
           "updated_at": "2026-10-24T16:35:12Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 123,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 205,
           "live_final_url": "https://mo-lab.livive.net/",
           "live_error": null
         },
@@ -6870,8 +6994,8 @@
           "updated_at": "2026-11-30T13:53:11Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 106,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 252,
           "live_final_url": "https://wasm-fb.livive.net/",
           "live_error": null
         },
@@ -6916,8 +7040,8 @@
           "updated_at": "2026-10-22T02:53:36Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 87,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 85,
           "live_final_url": "https://sc.livive.net/",
           "live_error": null
         },
@@ -6989,8 +7113,8 @@
           "updated_at": "2026-10-18T11:34:31Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 174,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 98,
           "live_final_url": "https://snow-cuad.livive.net/",
           "live_error": null
         },
@@ -7039,8 +7163,8 @@
           "updated_at": "2026-10-20T09:45:55Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 120,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 90,
           "live_final_url": "https://compliance.livive.net/",
           "live_error": null
         },
@@ -7105,8 +7229,8 @@
           "updated_at": "2026-10-23T13:15:10Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 179,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 247,
           "live_final_url": "https://sprites.livive.net/",
           "live_error": null
         },
@@ -7276,11 +7400,11 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-02T12:28:12Z",
+          "updated_at": "2026-12-02T19:36:37Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 154,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 167,
           "live_final_url": "https://theseus.livive.net/",
           "live_error": null
         },
@@ -7341,8 +7465,8 @@
           "updated_at": "2026-11-09T08:07:14Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 162,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 243,
           "live_final_url": "https://tc.livive.net/",
           "live_error": null
         },
@@ -7402,8 +7526,8 @@
           "updated_at": "2026-10-18T13:36:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 177,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 178,
           "live_final_url": "https://wasm.livive.net/",
           "live_error": null
         },
@@ -7604,8 +7728,8 @@
           "updated_at": "2026-11-09T08:13:06Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 132,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 78,
           "live_final_url": "https://c3pa.livive.net/",
           "live_error": null
         },
@@ -7679,8 +7803,8 @@
           "updated_at": "2026-10-18T11:29:48Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 262,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 149,
           "live_final_url": "https://ch.livive.net/",
           "live_error": null
         },
@@ -7744,8 +7868,8 @@
           "updated_at": "2026-10-20T09:49:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 204,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 192,
           "live_final_url": "https://driver.livive.net/",
           "live_error": null
         },
@@ -7811,8 +7935,8 @@
           "updated_at": "2026-10-18T11:29:50Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 175,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 172,
           "live_final_url": "https://ea.livive.net/",
           "live_error": null
         },
@@ -7871,8 +7995,8 @@
           "updated_at": "2026-10-18T11:30:03Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 181,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 104,
           "live_final_url": "https://fountain.livive.net/",
           "live_error": null
         },
@@ -7931,8 +8055,8 @@
           "updated_at": "2026-11-25T05:48:13Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T19:36:25Z",
-          "live_latency_ms": 228,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 98,
           "live_final_url": "https://kpi.livive.net/",
           "live_error": null
         },
@@ -8008,8 +8132,8 @@
           "updated_at": "2026-10-20T17:46:43Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 24,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 92,
           "live_final_url": "https://oblique.livive.net/",
           "live_error": null
         },
@@ -8069,8 +8193,8 @@
           "updated_at": "2026-10-18T11:29:53Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 208,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 732,
           "live_final_url": "https://motion.livive.net/",
           "live_error": null
         },
@@ -8144,8 +8268,8 @@
           "updated_at": "2026-10-18T11:31:56Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 174,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 80,
           "live_final_url": "https://tech.livive.net/",
           "live_error": null
         },
@@ -8209,8 +8333,8 @@
           "updated_at": "2026-11-09T08:13:01Z",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T14:45:36Z",
-          "live_latency_ms": 138,
+          "live_checked_at": "2026-12-02T20:18:38Z",
+          "live_latency_ms": 133,
           "live_final_url": "https://vid.livive.net/",
           "live_error": null
         }
@@ -8218,10 +8342,10 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-02T19:36:25Z",
+    "checked_at": "2026-12-02T20:58:44Z",
     "status": "ok",
-    "live_total": 59,
-    "live_ok": 59,
+    "live_total": 60,
+    "live_ok": 60,
     "live_down": 0,
     "down_keys": []
   }
