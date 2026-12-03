@@ -1,7 +1,7 @@
 {
   "source_user": "jpeckenpaugh",
-  "count": 72,
-  "live_count": 60,
+  "count": 73,
+  "live_count": 61,
   "featured_count": 18,
   "category_order": [
     "Games",
@@ -451,14 +451,15 @@
       "repo_url": "https://github.com/jpeckenpaugh/cupcake-livive-net",
       "has_live_demo": true,
       "featured": false,
+      "listed_at": "2026-12-02",
       "status": "active",
       "confidence": "high",
       "thumb": null,
-      "updated_at": "2026-11-11T17:24:11Z",
+      "updated_at": "2026-12-02",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T21:02:06Z",
-      "live_latency_ms": 353,
+      "live_checked_at": "2026-12-03T02:20:29Z",
+      "live_latency_ms": 477,
       "live_final_url": "http://lok.livive.net/cupcake-livive-net/",
       "live_error": null
     },
@@ -1369,6 +1370,7 @@
       "repo_url": "https://github.com/jpeckenpaugh/tiny-rs-livive-net",
       "has_live_demo": true,
       "featured": true,
+      "listed_at": "2026-12-02",
       "status": "active",
       "confidence": "high",
       "demos": [
@@ -1388,11 +1390,11 @@
         }
       ],
       "thumb": null,
-      "updated_at": "2026-12-02T21:01:17Z",
+      "updated_at": "2026-12-02",
       "live_ok": true,
       "live_status": 200,
-      "live_checked_at": "2026-12-02T21:02:06Z",
-      "live_latency_ms": 131,
+      "live_checked_at": "2026-12-03T02:20:29Z",
+      "live_latency_ms": 1289,
       "live_final_url": "https://tiny.livive.net/",
       "live_error": null
     },
@@ -3065,6 +3067,72 @@
       "live_error": null
     },
     {
+      "key": "tool-ops-livive-net",
+      "repo": "tool-ops-livive-net",
+      "display_title": "Tool Ops",
+      "tagline": "A proposed governance layer for registering, evaluating, approving, and rolling back company tools.",
+      "short_description": "Read the concept and design specification for a self-hosted control plane that gates company-built tools before agents can invoke them through hosted MCP servers and CLI adapters.",
+      "long_description": "Tool Ops proposes a self-hosted control plane for company-built tools. A team registers a version, evaluates it, approves it for use, and exposes it to agents through a common gateway; hosted Model Context Protocol servers and CLI programs perform the underlying work. The site publishes the 14-page concept and the 13-page MVP design specification, covering the registry, promotion gate, invocation log, deprecation, and rollback. This is a design-stage project: the registry, evaluation runner, and gateway are planned, and there is no runnable build yet.",
+      "tags": [
+        "agents",
+        "design-spec",
+        "devtools",
+        "mcp",
+        "tool-governance"
+      ],
+      "tech": [
+        "Markdown",
+        "GitHub Pages",
+        "PDF",
+        "MCP"
+      ],
+      "category": "Dev Tools",
+      "live_url": "https://tool-ops.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/tool-ops-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "listed_at": "2026-12-02",
+      "status": "prototype",
+      "confidence": "high",
+      "demos": [
+        {
+          "label": "Read the concept",
+          "url": "https://tool-ops.livive.net/"
+        },
+        {
+          "label": "Concept PDF",
+          "url": "https://tool-ops.livive.net/concept.pdf"
+        },
+        {
+          "label": "Design specification",
+          "url": "https://tool-ops.livive.net/tool-ops-mvp-design-specification-v0.0.1.pdf"
+        }
+      ],
+      "how_to_play": [
+        {
+          "title": "Start with the concept",
+          "body": "Open the landing page or the 14-page concept PDF for the problem Tool Ops addresses and how a tool version moves from registration to approval."
+        },
+        {
+          "title": "Review the design spec",
+          "body": "Read the 13-page MVP specification for the proposed architecture, acceptance scenarios, and six decisions awaiting review."
+        },
+        {
+          "title": "Inspect the references",
+          "body": "The reference projects preserve provenance for the MCP servers, retrieval, and review workflows the design builds on."
+        }
+      ],
+      "notes": "Docs-only design listing: there is no runnable build yet; the registry, evaluation runner, and gateway are planned. Link-only: no submodule because the repo is about 19.5 MB and carries six nested reference submodules. CNAME tool-ops.livive.net (HTTP 200); GitHub Pages renders the README, and the page H1 is the repo name, so the catalog supplies the display title. Created 2026-12-02.",
+      "thumb": "thumbnails/tool-ops-livive-net.webp",
+      "updated_at": "2026-12-03T02:01:33Z",
+      "live_ok": true,
+      "live_status": 200,
+      "live_checked_at": "2026-12-03T02:20:29Z",
+      "live_latency_ms": 84,
+      "live_final_url": "https://tool-ops.livive.net/",
+      "live_error": null
+    },
+    {
       "key": "gemini_bootstrap",
       "repo": "gemini_bootstrap",
       "display_title": "Gemini CLI Agent Bootstrap",
@@ -4601,14 +4669,15 @@
           "repo_url": "https://github.com/jpeckenpaugh/cupcake-livive-net",
           "has_live_demo": true,
           "featured": false,
+          "listed_at": "2026-12-02",
           "status": "active",
           "confidence": "high",
           "thumb": null,
-          "updated_at": "2026-11-11T17:24:11Z",
+          "updated_at": "2026-12-02",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T21:02:06Z",
-          "live_latency_ms": 353,
+          "live_checked_at": "2026-12-03T02:20:29Z",
+          "live_latency_ms": 477,
           "live_final_url": "http://lok.livive.net/cupcake-livive-net/",
           "live_error": null
         },
@@ -5524,6 +5593,7 @@
           "repo_url": "https://github.com/jpeckenpaugh/tiny-rs-livive-net",
           "has_live_demo": true,
           "featured": true,
+          "listed_at": "2026-12-02",
           "status": "active",
           "confidence": "high",
           "demos": [
@@ -5543,11 +5613,11 @@
             }
           ],
           "thumb": null,
-          "updated_at": "2026-12-02T21:01:17Z",
+          "updated_at": "2026-12-02",
           "live_ok": true,
           "live_status": 200,
-          "live_checked_at": "2026-12-02T21:02:06Z",
-          "live_latency_ms": 131,
+          "live_checked_at": "2026-12-03T02:20:29Z",
+          "live_latency_ms": 1289,
           "live_final_url": "https://tiny.livive.net/",
           "live_error": null
         },
@@ -7235,6 +7305,72 @@
           "live_error": null
         },
         {
+          "key": "tool-ops-livive-net",
+          "repo": "tool-ops-livive-net",
+          "display_title": "Tool Ops",
+          "tagline": "A proposed governance layer for registering, evaluating, approving, and rolling back company tools.",
+          "short_description": "Read the concept and design specification for a self-hosted control plane that gates company-built tools before agents can invoke them through hosted MCP servers and CLI adapters.",
+          "long_description": "Tool Ops proposes a self-hosted control plane for company-built tools. A team registers a version, evaluates it, approves it for use, and exposes it to agents through a common gateway; hosted Model Context Protocol servers and CLI programs perform the underlying work. The site publishes the 14-page concept and the 13-page MVP design specification, covering the registry, promotion gate, invocation log, deprecation, and rollback. This is a design-stage project: the registry, evaluation runner, and gateway are planned, and there is no runnable build yet.",
+          "tags": [
+            "agents",
+            "design-spec",
+            "devtools",
+            "mcp",
+            "tool-governance"
+          ],
+          "tech": [
+            "Markdown",
+            "GitHub Pages",
+            "PDF",
+            "MCP"
+          ],
+          "category": "Dev Tools",
+          "live_url": "https://tool-ops.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/tool-ops-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "listed_at": "2026-12-02",
+          "status": "prototype",
+          "confidence": "high",
+          "demos": [
+            {
+              "label": "Read the concept",
+              "url": "https://tool-ops.livive.net/"
+            },
+            {
+              "label": "Concept PDF",
+              "url": "https://tool-ops.livive.net/concept.pdf"
+            },
+            {
+              "label": "Design specification",
+              "url": "https://tool-ops.livive.net/tool-ops-mvp-design-specification-v0.0.1.pdf"
+            }
+          ],
+          "how_to_play": [
+            {
+              "title": "Start with the concept",
+              "body": "Open the landing page or the 14-page concept PDF for the problem Tool Ops addresses and how a tool version moves from registration to approval."
+            },
+            {
+              "title": "Review the design spec",
+              "body": "Read the 13-page MVP specification for the proposed architecture, acceptance scenarios, and six decisions awaiting review."
+            },
+            {
+              "title": "Inspect the references",
+              "body": "The reference projects preserve provenance for the MCP servers, retrieval, and review workflows the design builds on."
+            }
+          ],
+          "notes": "Docs-only design listing: there is no runnable build yet; the registry, evaluation runner, and gateway are planned. Link-only: no submodule because the repo is about 19.5 MB and carries six nested reference submodules. CNAME tool-ops.livive.net (HTTP 200); GitHub Pages renders the README, and the page H1 is the repo name, so the catalog supplies the display title. Created 2026-12-02.",
+          "thumb": "thumbnails/tool-ops-livive-net.webp",
+          "updated_at": "2026-12-03T02:01:33Z",
+          "live_ok": true,
+          "live_status": 200,
+          "live_checked_at": "2026-12-03T02:20:29Z",
+          "live_latency_ms": 84,
+          "live_final_url": "https://tool-ops.livive.net/",
+          "live_error": null
+        },
+        {
           "key": "gemini_bootstrap",
           "repo": "gemini_bootstrap",
           "display_title": "Gemini CLI Agent Bootstrap",
@@ -8342,10 +8478,10 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-02T21:02:06Z",
+    "checked_at": "2026-12-03T02:20:29Z",
     "status": "ok",
-    "live_total": 60,
-    "live_ok": 60,
+    "live_total": 61,
+    "live_ok": 61,
     "live_down": 0,
     "down_keys": []
   }

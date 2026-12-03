@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:16:24.137Z",
+  "generated_at": "2026-12-03T02:24:45.550Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -1974,6 +1974,26 @@
         {
           "label": "Legacy New Game: town options and party stats",
           "src": "previews/lokarta-classic/07-legacy-new-game.png"
+        }
+      ]
+    },
+    "tool-ops-livive-net": {
+      "mode": "preview",
+      "poster": "previews/tool-ops-livive-net.webp",
+      "captured_at": "2026-12-03T02:24:45.486Z",
+      "source": "https://tool-ops.livive.net/",
+      "gallery": [
+        {
+          "label": "Tool Ops README introduction and PDF links",
+          "src": "previews/tool-ops-livive-net/01-hero.png"
+        },
+        {
+          "label": "Repository guide and reference projects",
+          "src": "previews/tool-ops-livive-net/02-references.png"
+        },
+        {
+          "label": "Tool lifecycle and promotion-gate diagram",
+          "src": "previews/tool-ops-livive-net/03-lifecycle.png"
         }
       ]
     }
