@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:49:23.476Z",
+  "generated_at": "2026-12-08T12:41:33.819Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -2131,6 +2131,39 @@
         {
           "label": "Engine manual and capability metadata",
           "src": "previews/lodalite-sql-livive-net/05-manual.png"
+        }
+      ]
+    },
+    "cp-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 393014,
+      "captured_at": "2026-12-08T12:41:33.772Z",
+      "video": "previews/cp-livive-net.webm",
+      "poster": "previews/cp-livive-net.webp",
+      "source": "https://cp.livive.net/",
+      "gallery": [
+        {
+          "label": "Admin dashboard with jobs grouped by status",
+          "src": "previews/cp-livive-net/01-dashboard.png"
+        },
+        {
+          "label": "Job detail: line items, customer, technician and status",
+          "src": "previews/cp-livive-net/02-job.png"
+        },
+        {
+          "label": "Quote tab with priced line items",
+          "src": "previews/cp-livive-net/03-quote.png"
+        },
+        {
+          "label": "Invoice tab with totals in dollars",
+          "src": "previews/cp-livive-net/04-invoice.png"
+        },
+        {
+          "label": "Shared job messaging between owner, installer and client",
+          "src": "previews/cp-livive-net/05-messages.png"
         }
       ]
     }

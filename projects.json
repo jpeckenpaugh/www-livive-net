@@ -1,7 +1,7 @@
 {
   "source_user": "jpeckenpaugh",
-  "count": 87,
-  "live_count": 67,
+  "count": 90,
+  "live_count": 70,
   "featured_count": 17,
   "category_order": [
     "Games",
@@ -657,6 +657,55 @@
       "live_latency_ms": 191,
       "live_final_url": "https://gm.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "gemini-chess",
+      "repo": "gemini-chess",
+      "display_title": "Gemini Chess",
+      "tagline": "A Gemini AI Studio chess applet staged in a Gothic cathedral, with sculpted stone pieces and cinematic captures.",
+      "short_description": "Gemini Chess is a Gemini AI Studio starter chess app with a 3D Gothic Cathedral board, sculpted stone pieces, cinematic melee captures, stone-shatter physics, single-player AI, and a built-in audio engine.",
+      "long_description": "Gemini Chess (branded in-app as Wizard Chess 3D) is an AI Studio applet built with React, Three.js, and Vite, served through an Express host. The chessboard is a 3D Gothic Cathedral scene with sculpted stone pieces; captures play out as cinematic melee animations with stone-shatter physics. It includes a single-player AI opponent, an audio engine for sound effects and dialogue, and a WebAssembly helper. The project metadata declares the server-side Gemini API as its major capability, and the package includes @google/genai plus kokoro-js for speech synthesis. The repository carries no README or license file; descriptions here come from package.json, metadata.json, the source tree, and the live page metadata.",
+      "tags": [
+        "3d",
+        "ai",
+        "audio",
+        "chess",
+        "game",
+        "gemini",
+        "react",
+        "threejs",
+        "vite"
+      ],
+      "tech": [
+        "React",
+        "Three.js",
+        "TypeScript",
+        "Vite",
+        "Express",
+        "Node.js",
+        "Google Gemini API",
+        "@google/genai",
+        "kokoro-js",
+        "WebAssembly"
+      ],
+      "category": "Games",
+      "live_url": "https://lok.livive.net/gemini-chess/",
+      "repo_url": "https://github.com/jpeckenpaugh/gemini-chess",
+      "has_live_demo": true,
+      "featured": false,
+      "listed_at": "2026-12-08",
+      "status": "prototype",
+      "confidence": "medium",
+      "notes": "No README and no license declared. metadata.json names the app \"Remix Wizard Chess 3D\" and declares MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API; the live page title/OG metadata is \"Wizard Chess 3D\" / \"Wizard Chess — 3D Sanctum Edition\". The Pages deployment at lok.livive.net/gemini-chess/ serves the AI Studio source index, which references /src/main.tsx (returned as application/octet-stream), so the interactive build may not boot from that path even though the page itself returns HTTP 200. Repo contains the audio engine, dialogue manifest, and a ~197 KB wizardChessEngine.js.",
+      "demos": [
+        {
+          "label": "Play Wizard Chess 3D",
+          "url": "https://lok.livive.net/gemini-chess/"
+        }
+      ],
+      "thumb": "thumbnails/gemini-chess.webp",
+      "updated_at": "2026-12-08T10:12:29Z",
+      "live_checked_at": null
     },
     {
       "key": "lokarta",
@@ -3719,6 +3768,47 @@
       "live_error": null
     },
     {
+      "key": "app-livive-net",
+      "repo": "app-livive-net",
+      "display_title": "WEFT & LOOM",
+      "tagline": "Deterministic no_std Rust/Wasm framebuffer appliances orchestrated by a lockstep multi-instance browser host.",
+      "short_description": "WEFT & LOOM pairs deterministic #![no_std] Rust/Wasm framebuffer appliances (WEFT) with a lockstep multi-instance browser host and event log (LOOM) for A/B build comparison, causal replay, and symmetric two-perspective multiplayer.",
+      "long_description": "WEFT & LOOM (app.livive.net) is a deterministic framebuffer appliance architecture. WEFT appliances are #![no_std] Rust programs compiled to WebAssembly that render directly to a framebuffer; LOOM is the browser host that runs multiple instances in lockstep and records their event log. The design targets reproducible execution: A/B build comparison, causal replay from the event log, and symmetric two-perspective multiplayer where each side observes the same deterministic stream. The public repository currently contains the project README and MIT license.",
+      "tags": [
+        "deterministic",
+        "framebuffer",
+        "multiplayer",
+        "no-std",
+        "replay",
+        "rust",
+        "wasm",
+        "webassembly"
+      ],
+      "tech": [
+        "Rust",
+        "WebAssembly",
+        "HTML"
+      ],
+      "category": "Dev Tools",
+      "live_url": "https://lok.livive.net/app-livive-net/",
+      "repo_url": "https://github.com/jpeckenpaugh/app-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "listed_at": "2026-12-08",
+      "status": "prototype",
+      "confidence": "medium",
+      "notes": "MIT licensed, 0 stars. The repo contains only README.md and LICENSE, and the GitHub Pages URL (lok.livive.net/app-livive-net/) serves that README rather than an interactive build. The intended canonical host app.livive.net currently fails TLS with a certificate-name mismatch (no such host), so no live appliance runtime is reachable. Technical claims are limited to the repository description and README: no_std Rust/Wasm framebuffer appliances, a lockstep multi-instance browser host, event log, A/B build comparison, causal replay, and symmetric two-perspective multiplayer.",
+      "demos": [
+        {
+          "label": "Project page (README)",
+          "url": "https://lok.livive.net/app-livive-net/"
+        }
+      ],
+      "thumb": "thumbnails/app-livive-net.webp",
+      "updated_at": "2026-12-08T10:12:29Z",
+      "live_checked_at": null
+    },
+    {
       "key": "ll-pact-livive-net",
       "repo": "ll-pact-livive-net",
       "display_title": "LodaLite PACT",
@@ -4428,6 +4518,57 @@
       "live_latency_ms": 135,
       "live_final_url": "https://c3pa.livive.net/",
       "live_error": null
+    },
+    {
+      "key": "cp-livive-net",
+      "repo": "cp-livive-net",
+      "display_title": "Client Portal + Field Service Manager (FSM)",
+      "tagline": "One shared job record connecting customers, field installers, and the business owner.",
+      "short_description": "A React/Vite client portal and field service manager MVP for a carpet sales and installation business, with role-based views for Admin, Technician, and Customer plus shared job messaging, quotes, and invoices.",
+      "long_description": "Client Portal + Field Service Manager (FSM) is a lightweight MVP built around a single Job record. Three roles — Admin (owner), Technician (installer), and Customer (client) — collaborate through shared job messaging, quotes, and invoices. The repository splits into an Express + better-sqlite3 backend that stores money as integer cents and authenticates with HttpOnly session cookies and CSRF headers, and a React + Vite + TypeScript SPA with /admin, /technician, and /customer routes. A CI workflow runs the pytest suite, captures Playwright screenshots of key views, and publishes a build report to GitHub Pages. The app runs containerized behind nginx on a GCP host, with the production SQLite database at /data/app.db.",
+      "tags": [
+        "better-sqlite3",
+        "client-portal",
+        "express",
+        "field-service",
+        "fsm",
+        "invoicing",
+        "quoting",
+        "react",
+        "spa",
+        "typescript"
+      ],
+      "tech": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Express",
+        "Node.js",
+        "better-sqlite3",
+        "SQLite",
+        "nginx",
+        "Docker",
+        "pytest",
+        "Playwright"
+      ],
+      "category": "Web Apps & Prototypes",
+      "live_url": "https://cp.livive.net/",
+      "repo_url": "https://github.com/jpeckenpaugh/cp-livive-net",
+      "has_live_demo": true,
+      "featured": false,
+      "listed_at": "2026-12-08",
+      "status": "active",
+      "confidence": "high",
+      "notes": "MIT licensed, 0 stars, pushed 2026-12-05. Live deployment requires login; the README documents separate Admin, Technician, and Customer demo accounts, which are intentionally not reproduced here. The server README covers environment variables and endpoints, docs/PLANNING.md holds the frozen API contract and data model, and deployment/infra lives in a separate local-only repo at ~/app. This repo was previously held as an excluded client demo; it is listed here per the current catalog request.",
+      "demos": [
+        {
+          "label": "Open the client portal",
+          "url": "https://cp.livive.net/"
+        }
+      ],
+      "thumb": "thumbnails/cp-livive-net.webp",
+      "updated_at": "2026-12-08T10:12:29Z",
+      "live_checked_at": null
     },
     {
       "key": "company-hub",
@@ -5683,6 +5824,55 @@
           "live_latency_ms": 191,
           "live_final_url": "https://gm.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "gemini-chess",
+          "repo": "gemini-chess",
+          "display_title": "Gemini Chess",
+          "tagline": "A Gemini AI Studio chess applet staged in a Gothic cathedral, with sculpted stone pieces and cinematic captures.",
+          "short_description": "Gemini Chess is a Gemini AI Studio starter chess app with a 3D Gothic Cathedral board, sculpted stone pieces, cinematic melee captures, stone-shatter physics, single-player AI, and a built-in audio engine.",
+          "long_description": "Gemini Chess (branded in-app as Wizard Chess 3D) is an AI Studio applet built with React, Three.js, and Vite, served through an Express host. The chessboard is a 3D Gothic Cathedral scene with sculpted stone pieces; captures play out as cinematic melee animations with stone-shatter physics. It includes a single-player AI opponent, an audio engine for sound effects and dialogue, and a WebAssembly helper. The project metadata declares the server-side Gemini API as its major capability, and the package includes @google/genai plus kokoro-js for speech synthesis. The repository carries no README or license file; descriptions here come from package.json, metadata.json, the source tree, and the live page metadata.",
+          "tags": [
+            "3d",
+            "ai",
+            "audio",
+            "chess",
+            "game",
+            "gemini",
+            "react",
+            "threejs",
+            "vite"
+          ],
+          "tech": [
+            "React",
+            "Three.js",
+            "TypeScript",
+            "Vite",
+            "Express",
+            "Node.js",
+            "Google Gemini API",
+            "@google/genai",
+            "kokoro-js",
+            "WebAssembly"
+          ],
+          "category": "Games",
+          "live_url": "https://lok.livive.net/gemini-chess/",
+          "repo_url": "https://github.com/jpeckenpaugh/gemini-chess",
+          "has_live_demo": true,
+          "featured": false,
+          "listed_at": "2026-12-08",
+          "status": "prototype",
+          "confidence": "medium",
+          "notes": "No README and no license declared. metadata.json names the app \"Remix Wizard Chess 3D\" and declares MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API; the live page title/OG metadata is \"Wizard Chess 3D\" / \"Wizard Chess — 3D Sanctum Edition\". The Pages deployment at lok.livive.net/gemini-chess/ serves the AI Studio source index, which references /src/main.tsx (returned as application/octet-stream), so the interactive build may not boot from that path even though the page itself returns HTTP 200. Repo contains the audio engine, dialogue manifest, and a ~197 KB wizardChessEngine.js.",
+          "demos": [
+            {
+              "label": "Play Wizard Chess 3D",
+              "url": "https://lok.livive.net/gemini-chess/"
+            }
+          ],
+          "thumb": "thumbnails/gemini-chess.webp",
+          "updated_at": "2026-12-08T10:12:29Z",
+          "live_checked_at": null
         },
         {
           "key": "lokarta",
@@ -8765,6 +8955,47 @@
           "live_error": null
         },
         {
+          "key": "app-livive-net",
+          "repo": "app-livive-net",
+          "display_title": "WEFT & LOOM",
+          "tagline": "Deterministic no_std Rust/Wasm framebuffer appliances orchestrated by a lockstep multi-instance browser host.",
+          "short_description": "WEFT & LOOM pairs deterministic #![no_std] Rust/Wasm framebuffer appliances (WEFT) with a lockstep multi-instance browser host and event log (LOOM) for A/B build comparison, causal replay, and symmetric two-perspective multiplayer.",
+          "long_description": "WEFT & LOOM (app.livive.net) is a deterministic framebuffer appliance architecture. WEFT appliances are #![no_std] Rust programs compiled to WebAssembly that render directly to a framebuffer; LOOM is the browser host that runs multiple instances in lockstep and records their event log. The design targets reproducible execution: A/B build comparison, causal replay from the event log, and symmetric two-perspective multiplayer where each side observes the same deterministic stream. The public repository currently contains the project README and MIT license.",
+          "tags": [
+            "deterministic",
+            "framebuffer",
+            "multiplayer",
+            "no-std",
+            "replay",
+            "rust",
+            "wasm",
+            "webassembly"
+          ],
+          "tech": [
+            "Rust",
+            "WebAssembly",
+            "HTML"
+          ],
+          "category": "Dev Tools",
+          "live_url": "https://lok.livive.net/app-livive-net/",
+          "repo_url": "https://github.com/jpeckenpaugh/app-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "listed_at": "2026-12-08",
+          "status": "prototype",
+          "confidence": "medium",
+          "notes": "MIT licensed, 0 stars. The repo contains only README.md and LICENSE, and the GitHub Pages URL (lok.livive.net/app-livive-net/) serves that README rather than an interactive build. The intended canonical host app.livive.net currently fails TLS with a certificate-name mismatch (no such host), so no live appliance runtime is reachable. Technical claims are limited to the repository description and README: no_std Rust/Wasm framebuffer appliances, a lockstep multi-instance browser host, event log, A/B build comparison, causal replay, and symmetric two-perspective multiplayer.",
+          "demos": [
+            {
+              "label": "Project page (README)",
+              "url": "https://lok.livive.net/app-livive-net/"
+            }
+          ],
+          "thumb": "thumbnails/app-livive-net.webp",
+          "updated_at": "2026-12-08T10:12:29Z",
+          "live_checked_at": null
+        },
+        {
           "key": "ll-pact-livive-net",
           "repo": "ll-pact-livive-net",
           "display_title": "LodaLite PACT",
@@ -9484,6 +9715,57 @@
           "live_latency_ms": 135,
           "live_final_url": "https://c3pa.livive.net/",
           "live_error": null
+        },
+        {
+          "key": "cp-livive-net",
+          "repo": "cp-livive-net",
+          "display_title": "Client Portal + Field Service Manager (FSM)",
+          "tagline": "One shared job record connecting customers, field installers, and the business owner.",
+          "short_description": "A React/Vite client portal and field service manager MVP for a carpet sales and installation business, with role-based views for Admin, Technician, and Customer plus shared job messaging, quotes, and invoices.",
+          "long_description": "Client Portal + Field Service Manager (FSM) is a lightweight MVP built around a single Job record. Three roles — Admin (owner), Technician (installer), and Customer (client) — collaborate through shared job messaging, quotes, and invoices. The repository splits into an Express + better-sqlite3 backend that stores money as integer cents and authenticates with HttpOnly session cookies and CSRF headers, and a React + Vite + TypeScript SPA with /admin, /technician, and /customer routes. A CI workflow runs the pytest suite, captures Playwright screenshots of key views, and publishes a build report to GitHub Pages. The app runs containerized behind nginx on a GCP host, with the production SQLite database at /data/app.db.",
+          "tags": [
+            "better-sqlite3",
+            "client-portal",
+            "express",
+            "field-service",
+            "fsm",
+            "invoicing",
+            "quoting",
+            "react",
+            "spa",
+            "typescript"
+          ],
+          "tech": [
+            "React",
+            "Vite",
+            "TypeScript",
+            "Express",
+            "Node.js",
+            "better-sqlite3",
+            "SQLite",
+            "nginx",
+            "Docker",
+            "pytest",
+            "Playwright"
+          ],
+          "category": "Web Apps & Prototypes",
+          "live_url": "https://cp.livive.net/",
+          "repo_url": "https://github.com/jpeckenpaugh/cp-livive-net",
+          "has_live_demo": true,
+          "featured": false,
+          "listed_at": "2026-12-08",
+          "status": "active",
+          "confidence": "high",
+          "notes": "MIT licensed, 0 stars, pushed 2026-12-05. Live deployment requires login; the README documents separate Admin, Technician, and Customer demo accounts, which are intentionally not reproduced here. The server README covers environment variables and endpoints, docs/PLANNING.md holds the frozen API contract and data model, and deployment/infra lives in a separate local-only repo at ~/app. This repo was previously held as an excluded client demo; it is listed here per the current catalog request.",
+          "demos": [
+            {
+              "label": "Open the client portal",
+              "url": "https://cp.livive.net/"
+            }
+          ],
+          "thumb": "thumbnails/cp-livive-net.webp",
+          "updated_at": "2026-12-08T10:12:29Z",
+          "live_checked_at": null
         },
         {
           "key": "company-hub",
