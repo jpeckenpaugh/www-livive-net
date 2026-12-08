@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T10:15:15Z",
+  "checked_at": "2026-12-08T12:39:47Z",
   "status": "ok",
   "live_total": 67,
   "live_ok": 67,
@@ -12,7 +12,7 @@
       "url": "https://arm-rs.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 210,
+      "latency_ms": 238,
       "final_url": "https://arm-rs.livive.net/",
       "error": null,
       "demos": [
@@ -21,7 +21,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://bym.livive.net/",
-          "latency_ms": 162,
+          "latency_ms": 382,
           "error": null,
           "role": "demo"
         }
@@ -32,7 +32,7 @@
       "url": "https://lok.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 195,
+      "latency_ms": 244,
       "final_url": "https://lok.livive.net/",
       "error": null,
       "demos": []
@@ -42,7 +42,7 @@
       "url": "https://lum.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 198,
+      "latency_ms": 391,
       "final_url": "https://lum.livive.net/",
       "error": null,
       "demos": []
@@ -52,7 +52,7 @@
       "url": "https://sd.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 402,
+      "latency_ms": 215,
       "final_url": "https://sd.livive.net/",
       "error": null,
       "demos": []
@@ -62,7 +62,7 @@
       "url": "https://cupcake.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 204,
+      "latency_ms": 195,
       "final_url": "https://cupcake.livive.net/",
       "error": null,
       "demos": []
@@ -72,7 +72,7 @@
       "url": "https://aom.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 216,
+      "latency_ms": 209,
       "final_url": "https://aom.livive.net/",
       "error": null,
       "demos": [
@@ -81,7 +81,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://aom.livive.net/?fb=high",
-          "latency_ms": 75,
+          "latency_ms": 32,
           "error": null,
           "role": "demo"
         }
@@ -92,7 +92,7 @@
       "url": "https://chk.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 213,
+      "latency_ms": 253,
       "final_url": "https://chk.livive.net/",
       "error": null,
       "demos": [
@@ -101,7 +101,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://chk.livive.net/godot/",
-          "latency_ms": 125,
+          "latency_ms": 141,
           "error": null,
           "role": "demo"
         }
@@ -112,7 +112,7 @@
       "url": "https://chs.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 220,
+      "latency_ms": 233,
       "final_url": "https://chs.livive.net/",
       "error": null,
       "demos": []
@@ -122,7 +122,7 @@
       "url": "https://euchre.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 183,
+      "latency_ms": 256,
       "final_url": "https://euchre.livive.net/",
       "error": null,
       "demos": []
@@ -132,7 +132,7 @@
       "url": "https://gp.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 162,
+      "latency_ms": 156,
       "final_url": "https://gp.livive.net/",
       "error": null,
       "demos": []
@@ -142,7 +142,7 @@
       "url": "https://gm.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 191,
+      "latency_ms": 175,
       "final_url": "https://gm.livive.net/",
       "error": null,
       "demos": []
@@ -152,7 +152,7 @@
       "url": "https://lk.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 186,
+      "latency_ms": 168,
       "final_url": "https://lk.livive.net/",
       "error": null,
       "demos": []
@@ -162,7 +162,7 @@
       "url": "https://lunar.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 201,
+      "latency_ms": 182,
       "final_url": "https://lunar.livive.net/",
       "error": null,
       "demos": []
@@ -172,7 +172,7 @@
       "url": "https://mines.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 168,
+      "latency_ms": 226,
       "final_url": "https://mines.livive.net/",
       "error": null,
       "demos": []
@@ -182,7 +182,7 @@
       "url": "https://p2p-ttt.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 191,
+      "latency_ms": 146,
       "final_url": "https://p2p-ttt.livive.net/",
       "error": null,
       "demos": []
@@ -192,7 +192,7 @@
       "url": "https://pp.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 201,
+      "latency_ms": 187,
       "final_url": "https://pp.livive.net/",
       "error": null,
       "demos": []
@@ -202,7 +202,7 @@
       "url": "https://pri.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 437,
+      "latency_ms": 193,
       "final_url": "https://pri.livive.net/",
       "error": null,
       "demos": []
@@ -212,7 +212,7 @@
       "url": "https://rj.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 246,
+      "latency_ms": 150,
       "final_url": "https://rj.livive.net/",
       "error": null,
       "demos": []
@@ -222,7 +222,7 @@
       "url": "https://t-sweep.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 183,
+      "latency_ms": 117,
       "final_url": "https://t-sweep.livive.net/",
       "error": null,
       "demos": []
@@ -232,7 +232,7 @@
       "url": "https://vt.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 195,
+      "latency_ms": 151,
       "final_url": "https://vt.livive.net/",
       "error": null,
       "demos": []
@@ -242,7 +242,7 @@
       "url": "https://v-ttt.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 182,
+      "latency_ms": 212,
       "final_url": "https://v-ttt.livive.net/",
       "error": null,
       "demos": []
@@ -252,7 +252,7 @@
       "url": "https://wwyd.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 195,
+      "latency_ms": 197,
       "final_url": "https://wwyd.livive.net/",
       "error": null,
       "demos": []
@@ -262,7 +262,7 @@
       "url": "https://lodolite.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 358,
+      "latency_ms": 202,
       "final_url": "https://lodolite.livive.net/",
       "error": null,
       "demos": []
@@ -272,7 +272,7 @@
       "url": "https://tiny.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 290,
+      "latency_ms": 151,
       "final_url": "https://tiny.livive.net/",
       "error": null,
       "demos": []
@@ -282,7 +282,7 @@
       "url": "https://cc.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 176,
+      "latency_ms": 151,
       "final_url": "https://cc.livive.net/",
       "error": null,
       "demos": []
@@ -292,7 +292,7 @@
       "url": "https://mines-sm.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 168,
+      "latency_ms": 218,
       "final_url": "https://mines-sm.livive.net/",
       "error": null,
       "demos": [
@@ -301,7 +301,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/mines-sm",
-          "latency_ms": 767,
+          "latency_ms": 806,
           "error": null,
           "role": "demo"
         }
@@ -312,7 +312,7 @@
       "url": "https://rag.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 189,
+      "latency_ms": 159,
       "final_url": "https://rag.livive.net/",
       "error": null,
       "demos": []
@@ -322,7 +322,7 @@
       "url": "https://rasp.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 177,
+      "latency_ms": 173,
       "final_url": "https://rasp.livive.net/",
       "error": null,
       "demos": []
@@ -332,7 +332,7 @@
       "url": "https://seekdepth.org/",
       "ok": true,
       "status": 200,
-      "latency_ms": 294,
+      "latency_ms": 520,
       "final_url": "https://seekdepth.org/",
       "error": null,
       "demos": []
@@ -342,7 +342,7 @@
       "url": "https://seekdepth.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 190,
+      "latency_ms": 484,
       "final_url": "https://seekdepth.net/",
       "error": null,
       "demos": []
@@ -352,7 +352,7 @@
       "url": "https://trot.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 187,
+      "latency_ms": 210,
       "final_url": "https://trot.livive.net/",
       "error": null,
       "demos": [
@@ -361,7 +361,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/trot-livive-net",
-          "latency_ms": 737,
+          "latency_ms": 674,
           "error": null,
           "role": "demo"
         }
@@ -372,7 +372,7 @@
       "url": "https://ckpe.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 203,
+      "latency_ms": 192,
       "final_url": "https://ckpe.livive.net/",
       "error": null,
       "demos": []
@@ -382,7 +382,7 @@
       "url": "https://fourcast.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 195,
+      "latency_ms": 153,
       "final_url": "https://fourcast.livive.net/",
       "error": null,
       "demos": [
@@ -391,7 +391,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/fourcast-livive-net",
-          "latency_ms": 811,
+          "latency_ms": 784,
           "error": null,
           "role": "demo"
         }
@@ -402,7 +402,7 @@
       "url": "https://ocr.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 170,
+      "latency_ms": 443,
       "final_url": "https://ocr.livive.net/",
       "error": null,
       "demos": [
@@ -411,7 +411,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/ocr-livive-net",
-          "latency_ms": 790,
+          "latency_ms": 625,
           "error": null,
           "role": "demo"
         }
@@ -422,7 +422,7 @@
       "url": "https://rigd.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 184,
+      "latency_ms": 387,
       "final_url": "https://rigd.livive.net/",
       "error": null,
       "demos": [
@@ -431,7 +431,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://rigd.livive.net/3d/",
-          "latency_ms": 155,
+          "latency_ms": 297,
           "error": null,
           "role": "demo"
         }
@@ -442,7 +442,7 @@
       "url": "https://kor.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 181,
+      "latency_ms": 160,
       "final_url": "https://kor.livive.net/",
       "error": null,
       "demos": [
@@ -451,7 +451,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://kor.livive.net/teacher/",
-          "latency_ms": 135,
+          "latency_ms": 141,
           "error": null,
           "role": "demo"
         }
@@ -462,7 +462,7 @@
       "url": "https://lexd.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 259,
+      "latency_ms": 334,
       "final_url": "https://lexd.livive.net/",
       "error": null,
       "demos": [
@@ -471,7 +471,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://lexd-sl-src.livive.net/",
-          "latency_ms": 184,
+          "latency_ms": 146,
           "error": null,
           "role": "demo"
         }
@@ -482,7 +482,7 @@
       "url": "https://chtbx.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 164,
+      "latency_ms": 211,
       "final_url": "https://chtbx.livive.net/",
       "error": null,
       "demos": [
@@ -491,7 +491,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://chtbx.livive.net/audio/v1/index.html",
-          "latency_ms": 116,
+          "latency_ms": 145,
           "error": null,
           "role": "demo"
         },
@@ -500,7 +500,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/chtbx-livive-net",
-          "latency_ms": 829,
+          "latency_ms": 748,
           "error": null,
           "role": "demo"
         }
@@ -511,7 +511,7 @@
       "url": "https://hebrew.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 179,
+      "latency_ms": 367,
       "final_url": "https://hebrew.livive.net/",
       "error": null,
       "demos": []
@@ -521,7 +521,7 @@
       "url": "https://hindi.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 240,
+      "latency_ms": 357,
       "final_url": "https://hindi.livive.net/",
       "error": null,
       "demos": []
@@ -531,7 +531,7 @@
       "url": "https://nexttext.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 183,
+      "latency_ms": 160,
       "final_url": "https://nexttext.livive.net/",
       "error": null,
       "demos": []
@@ -541,7 +541,7 @@
       "url": "https://yds.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 188,
+      "latency_ms": 155,
       "final_url": "https://yds.livive.net/",
       "error": null,
       "demos": [
@@ -550,7 +550,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/yds-livive-net",
-          "latency_ms": 884,
+          "latency_ms": 692,
           "error": null,
           "role": "demo"
         }
@@ -561,7 +561,7 @@
       "url": "https://arm-rs.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 75,
+      "latency_ms": 201,
       "final_url": "https://arm-rs.livive.net/",
       "error": null,
       "demos": []
@@ -571,7 +571,7 @@
       "url": "https://grail.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 195,
+      "latency_ms": 218,
       "final_url": "https://grail.livive.net/",
       "error": null,
       "demos": []
@@ -581,7 +581,7 @@
       "url": "https://lodalite-sql.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 232,
+      "latency_ms": 205,
       "final_url": "https://lodalite-sql.livive.net/",
       "error": null,
       "demos": []
@@ -591,7 +591,7 @@
       "url": "https://llw.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 189,
+      "latency_ms": 154,
       "final_url": "https://llw.livive.net/",
       "error": null,
       "demos": []
@@ -601,7 +601,7 @@
       "url": "https://wasm-fb.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 176,
+      "latency_ms": 156,
       "final_url": "https://wasm-fb.livive.net/",
       "error": null,
       "demos": []
@@ -611,7 +611,7 @@
       "url": "https://dg-pp.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 212,
+      "latency_ms": 637,
       "final_url": "https://dg-pp.livive.net/",
       "error": null,
       "demos": []
@@ -621,7 +621,7 @@
       "url": "https://mo-lab.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 190,
+      "latency_ms": 171,
       "final_url": "https://mo-lab.livive.net/",
       "error": null,
       "demos": []
@@ -631,7 +631,7 @@
       "url": "https://sc.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 185,
+      "latency_ms": 157,
       "final_url": "https://sc.livive.net/",
       "error": null,
       "demos": []
@@ -641,7 +641,7 @@
       "url": "https://snow-cuad.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 268,
+      "latency_ms": 191,
       "final_url": "https://snow-cuad.livive.net/",
       "error": null,
       "demos": [
@@ -650,7 +650,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://snow-cuad.livive.net/docs/assets/demo-720p.mp4",
-          "latency_ms": 274,
+          "latency_ms": 858,
           "error": null,
           "role": "demo"
         },
@@ -659,7 +659,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://github.com/jpeckenpaugh/snow-cuad/blob/main/docs/architecture.md",
-          "latency_ms": 750,
+          "latency_ms": 1143,
           "error": null,
           "role": "demo"
         }
@@ -670,7 +670,7 @@
       "url": "https://compliance.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 189,
+      "latency_ms": 147,
       "final_url": "https://compliance.livive.net/",
       "error": null,
       "demos": []
@@ -680,7 +680,7 @@
       "url": "https://sprites.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 292,
+      "latency_ms": 156,
       "final_url": "https://sprites.livive.net/",
       "error": null,
       "demos": [
@@ -689,7 +689,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://oblique.livive.net/",
-          "latency_ms": 183,
+          "latency_ms": 390,
           "error": null,
           "role": "demo"
         }
@@ -700,7 +700,7 @@
       "url": "https://tool-ops.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 215,
+      "latency_ms": 143,
       "final_url": "https://tool-ops.livive.net/",
       "error": null,
       "demos": [
@@ -709,7 +709,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://tool-ops.livive.net/concept.pdf",
-          "latency_ms": 255,
+          "latency_ms": 491,
           "error": null,
           "role": "demo"
         },
@@ -718,7 +718,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://tool-ops.livive.net/tool-ops-mvp-design-specification-v0.0.1.pdf",
-          "latency_ms": 265,
+          "latency_ms": 1032,
           "error": null,
           "role": "demo"
         }
@@ -729,7 +729,7 @@
       "url": "https://theseus.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 200,
+      "latency_ms": 168,
       "final_url": "https://theseus.livive.net/",
       "error": null,
       "demos": []
@@ -739,7 +739,7 @@
       "url": "https://tc.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 208,
+      "latency_ms": 455,
       "final_url": "https://tc.livive.net/",
       "error": null,
       "demos": []
@@ -749,7 +749,7 @@
       "url": "https://wasm.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 191,
+      "latency_ms": 174,
       "final_url": "https://wasm.livive.net/",
       "error": null,
       "demos": []
@@ -759,7 +759,7 @@
       "url": "https://c3pa.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 135,
+      "latency_ms": 147,
       "final_url": "https://c3pa.livive.net/",
       "error": null,
       "demos": []
@@ -769,7 +769,7 @@
       "url": "https://ch.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 297,
+      "latency_ms": 172,
       "final_url": "https://ch.livive.net/",
       "error": null,
       "demos": []
@@ -779,7 +779,7 @@
       "url": "https://driver.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 168,
+      "latency_ms": 176,
       "final_url": "https://driver.livive.net/",
       "error": null,
       "demos": []
@@ -789,7 +789,7 @@
       "url": "https://ea.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 171,
+      "latency_ms": 187,
       "final_url": "https://ea.livive.net/",
       "error": null,
       "demos": []
@@ -799,7 +799,7 @@
       "url": "https://fountain.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 198,
+      "latency_ms": 136,
       "final_url": "https://fountain.livive.net/",
       "error": null,
       "demos": []
@@ -809,7 +809,7 @@
       "url": "https://kpi.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 183,
+      "latency_ms": 146,
       "final_url": "https://kpi.livive.net/",
       "error": null,
       "demos": []
@@ -819,7 +819,7 @@
       "url": "https://oblique.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 85,
+      "latency_ms": 127,
       "final_url": "https://oblique.livive.net/",
       "error": null,
       "demos": [
@@ -828,7 +828,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://oblique.livive.net/sandbox.html",
-          "latency_ms": 116,
+          "latency_ms": 118,
           "error": null,
           "role": "demo"
         },
@@ -837,7 +837,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://oblique.livive.net/playground.html",
-          "latency_ms": 109,
+          "latency_ms": 116,
           "error": null,
           "role": "demo"
         },
@@ -846,7 +846,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://oblique.livive.net/terrain-layers.html",
-          "latency_ms": 119,
+          "latency_ms": 123,
           "error": null,
           "role": "demo"
         },
@@ -855,7 +855,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://oblique.livive.net/beach-camp.html",
-          "latency_ms": 122,
+          "latency_ms": 128,
           "error": null,
           "role": "demo"
         }
@@ -866,7 +866,7 @@
       "url": "https://motion.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 259,
+      "latency_ms": 182,
       "final_url": "https://motion.livive.net/",
       "error": null,
       "demos": []
@@ -876,7 +876,7 @@
       "url": "https://tech.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 186,
+      "latency_ms": 410,
       "final_url": "https://tech.livive.net/",
       "error": null,
       "demos": [
@@ -885,7 +885,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://tech.livive.net/#/authors",
-          "latency_ms": 83,
+          "latency_ms": 133,
           "error": null,
           "role": "demo"
         },
@@ -894,7 +894,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://tech.livive.net/#/post/inside-the-hackberry-pi-cm5-how-open-pcb-design-is-reviving",
-          "latency_ms": 75,
+          "latency_ms": 30,
           "error": null,
           "role": "demo"
         },
@@ -903,7 +903,7 @@
           "status": 200,
           "ok": true,
           "final_url": "https://tech.livive.net/#/about",
-          "latency_ms": 75,
+          "latency_ms": 30,
           "error": null,
           "role": "demo"
         }
@@ -914,7 +914,7 @@
       "url": "https://vid.livive.net/",
       "ok": true,
       "status": 200,
-      "latency_ms": 176,
+      "latency_ms": 146,
       "final_url": "https://vid.livive.net/",
       "error": null,
       "demos": []
