@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:24:45.550Z",
+  "generated_at": "2026-12-08T11:23:36.468Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -461,15 +461,16 @@
       ]
     },
     "seekdepth.org": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 20535284,
+      "captured_at": "2026-12-08T11:22:23.876Z",
       "video": "previews/seekdepth.org.webm",
-      "poster": "thumbnails/seekdepth.org.webp",
-      "mode": "motion",
-      "duration_ms": 4400,
-      "width": 640,
-      "height": 400,
-      "bytes": 145341,
-      "captured_at": "2026-10-16T02:02:04.837Z",
-      "source": "https://seekdepth.org/"
+      "poster": "previews/seekdepth.org.webp",
+      "source": "https://seekdepth.org/",
+      "gallery": []
     },
     "hebrew-language-tutor": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/hebrew-language-tutor/main/demos/latest/demo.webm",
@@ -583,15 +584,16 @@
       ]
     },
     "snow-compliance-demo": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 1770276,
+      "captured_at": "2026-12-08T11:23:36.445Z",
       "video": "previews/snow-compliance-demo.webm",
-      "poster": "thumbnails/snow-compliance-demo.webp",
-      "mode": "motion",
-      "duration_ms": 4400,
-      "width": 640,
-      "height": 400,
-      "bytes": 139351,
-      "captured_at": "2026-10-16T02:02:13.320Z",
-      "source": "https://jpeckenpaugh.github.io/snow-compliance-demo/"
+      "poster": "previews/snow-compliance-demo.webp",
+      "source": "https://compliance.livive.net/",
+      "gallery": []
     },
     "sprites-livive-net": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/sprites-livive-net/main/demos/latest/demo.webm",
@@ -1332,7 +1334,7 @@
     "lexd-livive-net": {
       "mode": "preview",
       "poster": "previews/lexd-livive-net.webp",
-      "captured_at": "2026-11-09T10:11:45.516Z",
+      "captured_at": "2026-12-08T11:22:00.686Z",
       "source": "https://lexd.livive.net/",
       "gallery": [
         {
@@ -1476,7 +1478,7 @@
     "gm-livive-net": {
       "mode": "preview",
       "poster": "previews/gm-livive-net.webp",
-      "captured_at": "2026-11-09T10:28:48.705Z",
+      "captured_at": "2026-12-08T11:21:02.709Z",
       "source": "https://gm.livive.net/",
       "gallery": [
         {
@@ -1554,7 +1556,7 @@
     "dgen-livive-net": {
       "mode": "preview",
       "poster": "previews/dgen-livive-net.webp",
-      "captured_at": "2026-11-09T10:30:10.237Z",
+      "captured_at": "2026-12-08T11:22:55.118Z",
       "source": "https://dg-pp.livive.net/",
       "gallery": [
         {
@@ -1574,7 +1576,7 @@
     "rasp-livive-net": {
       "mode": "preview",
       "poster": "previews/rasp-livive-net.webp",
-      "captured_at": "2026-11-09T10:30:10.262Z",
+      "captured_at": "2026-12-08T11:21:34.170Z",
       "source": "https://rasp.livive.net/",
       "gallery": [
         {
@@ -1594,7 +1596,7 @@
     "snap-cite-livive-net": {
       "mode": "preview",
       "poster": "previews/snap-cite-livive-net.webp",
-      "captured_at": "2026-11-09T10:30:40.991Z",
+      "captured_at": "2026-12-08T11:23:13.239Z",
       "source": "https://sc.livive.net/",
       "gallery": [
         {
@@ -1610,7 +1612,7 @@
     "mo-lab-livive-net": {
       "mode": "preview",
       "poster": "previews/mo-lab-livive-net.webp",
-      "captured_at": "2026-11-09T10:30:41.023Z",
+      "captured_at": "2026-12-08T11:23:02.148Z",
       "source": "https://mo-lab.livive.net/",
       "gallery": [
         {
@@ -1944,7 +1946,7 @@
     "lokarta-classic": {
       "mode": "preview",
       "poster": "previews/lokarta-classic.webp",
-      "captured_at": "2026-12-02T22:16:24.039Z",
+      "captured_at": "2026-12-08T11:21:27.518Z",
       "source": "https://lok.livive.net/",
       "gallery": [
         {
@@ -1980,7 +1982,7 @@
     "tool-ops-livive-net": {
       "mode": "preview",
       "poster": "previews/tool-ops-livive-net.webp",
-      "captured_at": "2026-12-03T02:24:45.486Z",
+      "captured_at": "2026-12-08T11:23:33.189Z",
       "source": "https://tool-ops.livive.net/",
       "gallery": [
         {
@@ -1996,6 +1998,42 @@
           "src": "previews/tool-ops-livive-net/03-lifecycle.png"
         }
       ]
+    },
+    "lodolite-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 887186,
+      "captured_at": "2026-12-08T11:21:19.401Z",
+      "video": "previews/lodolite-livive-net.webm",
+      "poster": "previews/lodolite-livive-net.webp",
+      "source": "https://lodolite.livive.net/",
+      "gallery": []
+    },
+    "grail-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 2227334,
+      "captured_at": "2026-12-08T11:22:31.252Z",
+      "video": "previews/grail-livive-net.webm",
+      "poster": "previews/grail-livive-net.webp",
+      "source": "https://grail.livive.net/",
+      "gallery": []
+    },
+    "llw-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 329187,
+      "captured_at": "2026-12-08T11:22:42.452Z",
+      "video": "previews/llw-livive-net.webm",
+      "poster": "previews/llw-livive-net.webp",
+      "source": "https://llw.livive.net/",
+      "gallery": []
     }
   }
 }
