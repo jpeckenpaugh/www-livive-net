@@ -32,7 +32,12 @@
   "description": "A deterministic Pac-Man-style maze chase starring a crumb-eating mouse and a very opinionated cast of cats.",
   "url": "https://www.livive.net/p/bym-livive-net/",
   "image": [
-    "https://www.livive.net/thumbnails/bym-livive-net.webp"
+    "https://www.livive.net/thumbnails/bym-livive-net.webp",
+    "https://www.livive.net/previews/bym-livive-net/01-menu.png",
+    "https://www.livive.net/previews/bym-livive-net/02-modes.png",
+    "https://www.livive.net/previews/bym-livive-net/03-maze.png",
+    "https://www.livive.net/previews/bym-livive-net/04-midgame.png",
+    "https://www.livive.net/previews/bym-livive-net/05-score.png"
   ],
   "genre": "Games",
   "keywords": "Rust, WebAssembly",
@@ -50,7 +55,13 @@
   "sameAs": [
     "https://arm-rs.livive.net/",
     "https://github.com/jpeckenpaugh/bym-livive-net"
-  ]
+  ],
+  "video": {
+    "@type": "VideoObject",
+    "contentUrl": "https://www.livive.net/previews/bym-livive-net.webm",
+    "thumbnailUrl": "https://www.livive.net/previews/bym-livive-net.webp",
+    "duration": "PT30S"
+  }
 }
 </script>
 <style>
@@ -137,7 +148,33 @@
   </div></header>
   <main id="main">
     <a class="back" href="/">&larr; Browse all</a>
-    <div class="hero"><div class="media"><img src="/thumbnails/bym-livive-net.webp" alt="Byte-Y-Mice — A deterministic Pac-Man-style maze chase starring a crumb-eating mouse and a very opinionated cast of cats."></div></div>
+    <div class="hero"><div class="carousel is-video" data-carousel style="aspect-ratio:1280 / 800">
+      <div class="slides"><figure class="slide is-active" data-kind="video">
+      <img src="/previews/bym-livive-net.webp" alt="Byte-Y-Mice — A deterministic Pac-Man-style maze chase starring a crumb-eating mouse and a very opinionated cast of cats.">
+      <video muted playsinline preload="metadata" aria-hidden="true" tabindex="-1" data-src="/previews/bym-livive-net.webm" poster="/previews/bym-livive-net.webp"></video>
+      <button class="video-replay" type="button" aria-label="Replay the live-play demo"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></button>
+      <figcaption class="slide-cap"><span class="cap-index">Demo</span><span class="cap-text">Live-play demo · 30s</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/bym-livive-net/01-menu.png" alt="Byte-Y-Mice in the arm-rs game appliance menu" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">01 / 05</span><span class="cap-text">Byte-Y-Mice in the arm-rs game appliance menu</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/bym-livive-net/02-modes.png" alt="Choose 1P maze chase or demo auto-play" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">02 / 05</span><span class="cap-text">Choose 1P maze chase or demo auto-play</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/bym-livive-net/03-maze.png" alt="Demo auto-play maze chase with score, crumbs and effects" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">03 / 05</span><span class="cap-text">Demo auto-play maze chase with score, crumbs and effects</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/bym-livive-net/04-midgame.png" alt="Maze chase progressing through cats and pickups" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">04 / 05</span><span class="cap-text">Maze chase progressing through cats and pickups</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/bym-livive-net/05-score.png" alt="Score, seed and deterministic state hash" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">05 / 05</span><span class="cap-text">Score, seed and deterministic state hash</span></figcaption>
+    </figure></div>
+      <button class="nav-arrow prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="nav-arrow next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="video-toggle" type="button" aria-label="Pause demo"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></span><span class="lbl">Pause</span></button>
+      <div class="dots" role="group" aria-label="Slide navigation"><button type="button" aria-label="Slide 1 (demo)" class="is-active" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button></div>
+    </div></div>
     <h1 class="title">Byte-Y-Mice</h1>
     <div class="meta">
       <span class="badge new">New this week</span>
@@ -160,7 +197,22 @@
       <span class="ep-body"><strong>Read the engine docs</strong><span>https://bym.livive.net/</span></span>
       <span class="ep-go"><a class="btn btn-ghost" href="https://bym.livive.net/" target="_blank" rel="noopener noreferrer">&#9658; Watch<span class="sr-only"> (opens in a new tab)</span></a></span>
     </li></ul></div>
-    
+    <div class="section"><h3>Screenshots</h3><div class="shots"><figure class="shot">
+      <img loading="lazy" src="/previews/bym-livive-net/01-menu.png" alt="Byte-Y-Mice in the arm-rs game appliance menu" width="960" height="720">
+      <figcaption>Byte-Y-Mice in the arm-rs game appliance menu</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/bym-livive-net/02-modes.png" alt="Choose 1P maze chase or demo auto-play" width="960" height="720">
+      <figcaption>Choose 1P maze chase or demo auto-play</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/bym-livive-net/03-maze.png" alt="Demo auto-play maze chase with score, crumbs and effects" width="960" height="720">
+      <figcaption>Demo auto-play maze chase with score, crumbs and effects</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/bym-livive-net/04-midgame.png" alt="Maze chase progressing through cats and pickups" width="960" height="720">
+      <figcaption>Maze chase progressing through cats and pickups</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/bym-livive-net/05-score.png" alt="Score, seed and deterministic state hash" width="960" height="720">
+      <figcaption>Score, seed and deterministic state hash</figcaption>
+    </figure></div></div>
     <div class="section"><h3>About</h3><p>Byte-Y-Mice is a fixed-size 15×19 maze-chase state machine: one step(action) advances one tick, crumbs score 10, and clearing every crumb and cheese pickup wins the level. Bite-back cheese scares cats so the mouse can bite them, while shields absorb a hit, speed boosts add an extra step, and jumpy boots leap two cells over an obstacle. Cats, dogs, squirrels, snakes, hawks, and owls each have explicit deterministic rules, including friendly conditions such as a shielded dog or an owl calmed by waiting. The crate is no_std, forbids unsafe, allocates nothing in the engine, and ships with 21 unit tests; rendering and real-time input are left to callers such as the arm-rs game appliance.</p></div>
     <div class="section"><h3>Summary</h3><p>A no_std Rust maze-chase engine with crumbs, cheese power-ups, shields, speed boosts, jumpy boots, and six deterministic creature behaviors.</p></div>
     <div class="section"><h3>Tech</h3><ul class="chips"><li>Rust</li><li>WebAssembly</li></ul></div>

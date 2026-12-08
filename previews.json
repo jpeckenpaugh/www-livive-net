@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:23:36.468Z",
+  "generated_at": "2026-12-08T11:49:23.476Z",
   "previews": {
     "lokarta": {
       "video": "https://raw.githubusercontent.com/jpeckenpaugh/lokarta-v4/main/demos/latest/demo.webm",
@@ -2034,6 +2034,105 @@
       "poster": "previews/llw-livive-net.webp",
       "source": "https://llw.livive.net/",
       "gallery": []
+    },
+    "bym-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 578299,
+      "captured_at": "2026-12-08T11:43:46.639Z",
+      "video": "previews/bym-livive-net.webm",
+      "poster": "previews/bym-livive-net.webp",
+      "source": "https://arm-rs.livive.net/",
+      "gallery": [
+        {
+          "label": "Byte-Y-Mice in the arm-rs game appliance menu",
+          "src": "previews/bym-livive-net/01-menu.png"
+        },
+        {
+          "label": "Choose 1P maze chase or demo auto-play",
+          "src": "previews/bym-livive-net/02-modes.png"
+        },
+        {
+          "label": "Demo auto-play maze chase with score, crumbs and effects",
+          "src": "previews/bym-livive-net/03-maze.png"
+        },
+        {
+          "label": "Maze chase progressing through cats and pickups",
+          "src": "previews/bym-livive-net/04-midgame.png"
+        },
+        {
+          "label": "Score, seed and deterministic state hash",
+          "src": "previews/bym-livive-net/05-score.png"
+        }
+      ]
+    },
+    "arm-rs-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 486766,
+      "captured_at": "2026-12-08T11:49:23.143Z",
+      "video": "previews/arm-rs-livive-net.webm",
+      "poster": "previews/arm-rs-livive-net.webp",
+      "source": "https://arm-rs.livive.net/",
+      "gallery": [
+        {
+          "label": "ARM game appliance menu running on the wasm32 core",
+          "src": "previews/arm-rs-livive-net/01-menu.png"
+        },
+        {
+          "label": "Chess opening board against the computer",
+          "src": "previews/arm-rs-livive-net/02-chess.png"
+        },
+        {
+          "label": "1. e4 played and the computer replies",
+          "src": "previews/arm-rs-livive-net/03-chess-move.png"
+        },
+        {
+          "label": "Minesweeper 8x8 board with cursor and bombs remaining",
+          "src": "previews/arm-rs-livive-net/04-minesweeper.png"
+        },
+        {
+          "label": "Reveal safe cells and read the adjacent-mine counts",
+          "src": "previews/arm-rs-livive-net/05-revealed.png"
+        }
+      ]
+    },
+    "lodalite-sql-livive-net": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 1280,
+      "height": 800,
+      "bytes": 518538,
+      "captured_at": "2026-12-08T11:49:23.459Z",
+      "video": "previews/lodalite-sql-livive-net.webm",
+      "poster": "previews/lodalite-sql-livive-net.webp",
+      "source": "https://lodalite-sql.livive.net/",
+      "gallery": [
+        {
+          "label": "Deterministic read-only SQLite engine self-description",
+          "src": "previews/lodalite-sql-livive-net/01-hello.png"
+        },
+        {
+          "label": "Schema listing for users and posts",
+          "src": "previews/lodalite-sql-livive-net/02-schema.png"
+        },
+        {
+          "label": "Bounded select of the users table with oracle match",
+          "src": "previews/lodalite-sql-livive-net/03-table.png"
+        },
+        {
+          "label": "JSON view of the same deterministic result",
+          "src": "previews/lodalite-sql-livive-net/04-json.png"
+        },
+        {
+          "label": "Engine manual and capability metadata",
+          "src": "previews/lodalite-sql-livive-net/05-manual.png"
+        }
+      ]
     }
   }
 }

@@ -32,7 +32,12 @@
   "description": "Query SQLite files with a zero-dependency, no_std Rust engine — then diff the answers against real SQLite.",
   "url": "https://www.livive.net/p/lodalite-sql-livive-net/",
   "image": [
-    "https://www.livive.net/thumbnails/lodalite-sql-livive-net.webp"
+    "https://www.livive.net/thumbnails/lodalite-sql-livive-net.webp",
+    "https://www.livive.net/previews/lodalite-sql-livive-net/01-hello.png",
+    "https://www.livive.net/previews/lodalite-sql-livive-net/02-schema.png",
+    "https://www.livive.net/previews/lodalite-sql-livive-net/03-table.png",
+    "https://www.livive.net/previews/lodalite-sql-livive-net/04-json.png",
+    "https://www.livive.net/previews/lodalite-sql-livive-net/05-manual.png"
   ],
   "genre": "Dev Tools",
   "keywords": "Rust, WebAssembly, JavaScript, SQLite, sql.js",
@@ -50,7 +55,13 @@
   "sameAs": [
     "https://lodalite-sql.livive.net/",
     "https://github.com/jpeckenpaugh/lodalite-sql-livive-net"
-  ]
+  ],
+  "video": {
+    "@type": "VideoObject",
+    "contentUrl": "https://www.livive.net/previews/lodalite-sql-livive-net.webm",
+    "thumbnailUrl": "https://www.livive.net/previews/lodalite-sql-livive-net.webp",
+    "duration": "PT30S"
+  }
 }
 </script>
 <style>
@@ -137,7 +148,33 @@
   </div></header>
   <main id="main">
     <a class="back" href="/">&larr; Browse all</a>
-    <div class="hero"><div class="media"><img src="/thumbnails/lodalite-sql-livive-net.webp" alt="lodalite-sql — read-only SQLite in WebAssembly — Query SQLite files with a zero-dependency, no_std Rust engine — then diff the answers against real SQLite."></div></div>
+    <div class="hero"><div class="carousel is-video" data-carousel style="aspect-ratio:1280 / 800">
+      <div class="slides"><figure class="slide is-active" data-kind="video">
+      <img src="/previews/lodalite-sql-livive-net.webp" alt="lodalite-sql — read-only SQLite in WebAssembly — Query SQLite files with a zero-dependency, no_std Rust engine — then diff the answers against real SQLite.">
+      <video muted playsinline preload="metadata" aria-hidden="true" tabindex="-1" data-src="/previews/lodalite-sql-livive-net.webm" poster="/previews/lodalite-sql-livive-net.webp"></video>
+      <button class="video-replay" type="button" aria-label="Replay the live-play demo"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></button>
+      <figcaption class="slide-cap"><span class="cap-index">Demo</span><span class="cap-text">Live-play demo · 30s</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/01-hello.png" alt="Deterministic read-only SQLite engine self-description" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">01 / 05</span><span class="cap-text">Deterministic read-only SQLite engine self-description</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/02-schema.png" alt="Schema listing for users and posts" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">02 / 05</span><span class="cap-text">Schema listing for users and posts</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/03-table.png" alt="Bounded select of the users table with oracle match" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">03 / 05</span><span class="cap-text">Bounded select of the users table with oracle match</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/04-json.png" alt="JSON view of the same deterministic result" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">04 / 05</span><span class="cap-text">JSON view of the same deterministic result</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/05-manual.png" alt="Engine manual and capability metadata" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">05 / 05</span><span class="cap-text">Engine manual and capability metadata</span></figcaption>
+    </figure></div>
+      <button class="nav-arrow prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="nav-arrow next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="video-toggle" type="button" aria-label="Pause demo"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></span><span class="lbl">Pause</span></button>
+      <div class="dots" role="group" aria-label="Slide navigation"><button type="button" aria-label="Slide 1 (demo)" class="is-active" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button></div>
+    </div></div>
     <h1 class="title">lodalite-sql — read-only SQLite in WebAssembly</h1>
     <div class="meta">
       <span class="badge new">New this week</span>
@@ -156,7 +193,22 @@
       <span class="ep-body"><strong>Query a SQLite file</strong><span>https://lodalite-sql.livive.net/</span></span>
       <span class="ep-go"><a class="btn btn-ghost" href="https://lodalite-sql.livive.net/" target="_blank" rel="noopener noreferrer">&#9658; Watch<span class="sr-only"> (opens in a new tab)</span></a></span>
     </li></ul></div>
-    
+    <div class="section"><h3>Screenshots</h3><div class="shots"><figure class="shot">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/01-hello.png" alt="Deterministic read-only SQLite engine self-description" width="960" height="720">
+      <figcaption>Deterministic read-only SQLite engine self-description</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/02-schema.png" alt="Schema listing for users and posts" width="960" height="720">
+      <figcaption>Schema listing for users and posts</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/03-table.png" alt="Bounded select of the users table with oracle match" width="960" height="720">
+      <figcaption>Bounded select of the users table with oracle match</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/04-json.png" alt="JSON view of the same deterministic result" width="960" height="720">
+      <figcaption>JSON view of the same deterministic result</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/lodalite-sql-livive-net/05-manual.png" alt="Engine manual and capability metadata" width="960" height="720">
+      <figcaption>Engine manual and capability metadata</figcaption>
+    </figure></div></div>
     <div class="section"><h3>About</h3><p>lodalite-sql treats SQLite file reading and query execution as an explicit state machine: validate the header, scan table B-trees, decode varints and records, and emit deterministic JSON, all with fixed bounds and no third-party runtime crates. The current contract includes schema listing, column descriptions, foreign-key relationships, bounded select with limit/offset, filters, a generic inner join on an unambiguous FK, and plan/validate/manual actions. The wasm build gives Rust ownership of command parsing, resolution, dispatch, tab completion, database reads, and JSON results, while JavaScript only loads bytes, calls exports, and renders table/tree/JSON views. A vendored sql.js oracle compares supported mappings locally and labels the unsupported ones.</p></div>
     <div class="section"><h3>Summary</h3><p>A deterministic, read-only SQLite 3 reader compiled to raw wasm32, exposing a compact t=table,a=action command language with a sql.js oracle for comparison.</p></div>
     <div class="section"><h3>Tech</h3><ul class="chips"><li>Rust</li><li>WebAssembly</li><li>JavaScript</li><li>SQLite</li><li>sql.js</li></ul></div>

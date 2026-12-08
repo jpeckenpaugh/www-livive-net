@@ -32,7 +32,12 @@
   "description": "Eight text games running as a real ARM binary on a Rust A32 core compiled to WebAssembly.",
   "url": "https://www.livive.net/p/arm-rs-livive-net/",
   "image": [
-    "https://www.livive.net/thumbnails/arm-rs-livive-net.webp"
+    "https://www.livive.net/thumbnails/arm-rs-livive-net.webp",
+    "https://www.livive.net/previews/arm-rs-livive-net/01-menu.png",
+    "https://www.livive.net/previews/arm-rs-livive-net/02-chess.png",
+    "https://www.livive.net/previews/arm-rs-livive-net/03-chess-move.png",
+    "https://www.livive.net/previews/arm-rs-livive-net/04-minesweeper.png",
+    "https://www.livive.net/previews/arm-rs-livive-net/05-revealed.png"
   ],
   "genre": "Dev Tools",
   "keywords": "Rust, WebAssembly, JavaScript, C, ARM",
@@ -50,7 +55,13 @@
   "sameAs": [
     "https://arm-rs.livive.net/",
     "https://github.com/jpeckenpaugh/arm-rs-livive-net"
-  ]
+  ],
+  "video": {
+    "@type": "VideoObject",
+    "contentUrl": "https://www.livive.net/previews/arm-rs-livive-net.webm",
+    "thumbnailUrl": "https://www.livive.net/previews/arm-rs-livive-net.webp",
+    "duration": "PT30S"
+  }
 }
 </script>
 <style>
@@ -137,7 +148,33 @@
   </div></header>
   <main id="main">
     <a class="back" href="/">&larr; Browse all</a>
-    <div class="hero"><div class="media"><img src="/thumbnails/arm-rs-livive-net.webp" alt="arm-rs — Game Appliance — Eight text games running as a real ARM binary on a Rust A32 core compiled to WebAssembly."></div></div>
+    <div class="hero"><div class="carousel is-video" data-carousel style="aspect-ratio:1280 / 800">
+      <div class="slides"><figure class="slide is-active" data-kind="video">
+      <img src="/previews/arm-rs-livive-net.webp" alt="arm-rs — Game Appliance — Eight text games running as a real ARM binary on a Rust A32 core compiled to WebAssembly.">
+      <video muted playsinline preload="metadata" aria-hidden="true" tabindex="-1" data-src="/previews/arm-rs-livive-net.webm" poster="/previews/arm-rs-livive-net.webp"></video>
+      <button class="video-replay" type="button" aria-label="Replay the live-play demo"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></button>
+      <figcaption class="slide-cap"><span class="cap-index">Demo</span><span class="cap-text">Live-play demo · 30s</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/01-menu.png" alt="ARM game appliance menu running on the wasm32 core" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">01 / 05</span><span class="cap-text">ARM game appliance menu running on the wasm32 core</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/02-chess.png" alt="Chess opening board against the computer" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">02 / 05</span><span class="cap-text">Chess opening board against the computer</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/03-chess-move.png" alt="1. e4 played and the computer replies" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">03 / 05</span><span class="cap-text">1. e4 played and the computer replies</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/04-minesweeper.png" alt="Minesweeper 8x8 board with cursor and bombs remaining" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">04 / 05</span><span class="cap-text">Minesweeper 8x8 board with cursor and bombs remaining</span></figcaption>
+    </figure><figure class="slide" data-kind="image">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/05-revealed.png" alt="Reveal safe cells and read the adjacent-mine counts" width="960" height="720">
+      <figcaption class="slide-cap"><span class="cap-index">05 / 05</span><span class="cap-text">Reveal safe cells and read the adjacent-mine counts</span></figcaption>
+    </figure></div>
+      <button class="nav-arrow prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="nav-arrow next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="video-toggle" type="button" aria-label="Pause demo"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></span><span class="lbl">Pause</span></button>
+      <div class="dots" role="group" aria-label="Slide navigation"><button type="button" aria-label="Slide 1 (demo)" class="is-active" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button></div>
+    </div></div>
     <h1 class="title">arm-rs — Game Appliance</h1>
     <div class="meta">
       <span class="badge new">New this week</span>
@@ -156,7 +193,22 @@
       <span class="ep-body"><strong>Boot the ARM game appliance</strong><span>https://arm-rs.livive.net/</span></span>
       <span class="ep-go"><a class="btn btn-ghost" href="https://arm-rs.livive.net/" target="_blank" rel="noopener noreferrer">&#9658; Watch<span class="sr-only"> (opens in a new tab)</span></a></span>
     </li></ul></div>
-    
+    <div class="section"><h3>Screenshots</h3><div class="shots"><figure class="shot">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/01-menu.png" alt="ARM game appliance menu running on the wasm32 core" width="960" height="720">
+      <figcaption>ARM game appliance menu running on the wasm32 core</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/02-chess.png" alt="Chess opening board against the computer" width="960" height="720">
+      <figcaption>Chess opening board against the computer</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/03-chess-move.png" alt="1. e4 played and the computer replies" width="960" height="720">
+      <figcaption>1. e4 played and the computer replies</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/04-minesweeper.png" alt="Minesweeper 8x8 board with cursor and bombs remaining" width="960" height="720">
+      <figcaption>Minesweeper 8x8 board with cursor and bombs remaining</figcaption>
+    </figure><figure class="shot">
+      <img loading="lazy" src="/previews/arm-rs-livive-net/05-revealed.png" alt="Reveal safe cells and read the adjacent-mine counts" width="960" height="720">
+      <figcaption>Reveal safe cells and read the adjacent-mine counts</figcaption>
+    </figure></div></div>
     <div class="section"><h3>About</h3><p>arm-rs continues the ozaki-r/arm-js ARMv7-A Versatile Express emulator, preserving the original JavaScript CPU and device reference while adding a Rust no_std port and a deterministic UMPIRE authority. In the browser demo, a wasm32 machine runs the real freestanding ARM game appliance ELF on the Rust A32 core; the JavaScript hypervisor only loads the ELF, moves stdin/stdout, and schedules bounded CPU slices, so the menu and all game rules live in the guest. The guest publishes the actions that are valid right now through a hidden OSC sequence, and the hypervisor rebuilds the action row from it. The wider fork adds a headless terminal harness, a Rust 9P engine with a /v9fs host share, deterministic guest time, a qemu-arm differential CPU corpus, and two-player referee scenarios.</p></div>
     <div class="section"><h3>Summary</h3><p>A browser appliance that boots a freestanding ARM game menu — UMPIRE, Checkers, Theseus, Lokarta, Chess, Minesweeper, Colour Cube, and Byte-Y-Mice — on a no_std Rust CPU.</p></div>
     <div class="section"><h3>Tech</h3><ul class="chips"><li>Rust</li><li>WebAssembly</li><li>JavaScript</li><li>C</li><li>ARM</li></ul></div>
