@@ -1,0 +1,12 @@
+[project]
+name = "www-livive-net"
+version = "0.1.0"
+description = "Public GitHub Pages artifact and validation suite for www.livive.net"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

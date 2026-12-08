@@ -1,0 +1,8 @@
+[site]
+name = "livive.net"
+url = "https://www.livive.net"
+cname = "www.livive.net"
+
+[server]
+host = "0.0.0.0"
+port = 8080
