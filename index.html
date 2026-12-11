@@ -2524,6 +2524,10 @@
       transform: none;
       box-shadow: none;
     }
+      /* Keep INDEX above cards but below Livive modals and toasts. */
+    #idx-agent {
+      z-index: 350 !important;
+    }
   </style>
 </head>
 <body>
@@ -4782,5 +4786,6 @@
       }, 2200);
     }
   </script>
+  <script src="https://idx.getops.net/idx.js?v=44" defer></script>
 </body>
 </html>
