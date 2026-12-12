@@ -3200,7 +3200,7 @@
       ],
       "category": "Dev Tools",
       "live_url": "https://lodalite-sql.livive.net/",
-      "repo_url": "https://github.com/jpeckenpaugh/lodalite-sql-livive-net",
+      "repo_url": "https://github.com/jpeckenpaugh/ldlt-sql",
       "has_live_demo": true,
       "featured": true,
       "listed_at": "2026-12-08",
@@ -3226,7 +3226,7 @@
           "body": "Switch the result between Table, Tree, and JSON. Oracle rerun executes the supported mapping against the vendored sql.js database so you can see where the two engines agree."
         }
       ],
-      "notes": "No license declared. Served at lodalite-sql.livive.net as a static page plus raw wasm32; JavaScript is a thin adapter and Rust owns the command path. The engine is deliberately a constrained, brute-force read-only subset, so unsupported SQL mappings are labeled rather than silently approximated.",
+      "notes": "MIT licensed; engine development moved to ldlt-sql. Served at lodalite-sql.livive.net as a static page plus raw wasm32; JavaScript is a thin adapter and Rust owns the command path. The engine is deliberately a constrained, brute-force read-only subset, so unsupported SQL mappings are labeled rather than silently approximated.",
       "thumb": "thumbnails/lodalite-sql-livive-net.webp",
       "updated_at": "2026-12-09T04:13:25Z",
       "live_ok": true,
@@ -8402,7 +8402,7 @@
           ],
           "category": "Dev Tools",
           "live_url": "https://lodalite-sql.livive.net/",
-          "repo_url": "https://github.com/jpeckenpaugh/lodalite-sql-livive-net",
+          "repo_url": "https://github.com/jpeckenpaugh/ldlt-sql",
           "has_live_demo": true,
           "featured": true,
           "listed_at": "2026-12-08",
@@ -8428,7 +8428,7 @@
               "body": "Switch the result between Table, Tree, and JSON. Oracle rerun executes the supported mapping against the vendored sql.js database so you can see where the two engines agree."
             }
           ],
-          "notes": "No license declared. Served at lodalite-sql.livive.net as a static page plus raw wasm32; JavaScript is a thin adapter and Rust owns the command path. The engine is deliberately a constrained, brute-force read-only subset, so unsupported SQL mappings are labeled rather than silently approximated.",
+          "notes": "MIT licensed; engine development moved to ldlt-sql. Served at lodalite-sql.livive.net as a static page plus raw wasm32; JavaScript is a thin adapter and Rust owns the command path. The engine is deliberately a constrained, brute-force read-only subset, so unsupported SQL mappings are labeled rather than silently approximated.",
           "thumb": "thumbnails/lodalite-sql-livive-net.webp",
           "updated_at": "2026-12-09T04:13:25Z",
           "live_ok": true,
