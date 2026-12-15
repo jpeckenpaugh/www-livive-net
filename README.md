@@ -23,10 +23,15 @@ filter by category or tag, and launch 70 live demos without leaving the page.
 </p>
 <p align="center"><sub>Catalog rails · <a href="https://www.livive.net/">Browse live</a></sub></p>
 
-> **Generated artifact.** Catalogs, media, and `p/` pages come from the private
-> `backend-livive-net` publish pipeline. `README.md`, `docs/`, `CNAME`, `config/`,
-> `docker/`, and `tests/` are maintained here; `publish.mjs` does not overwrite this
-> README.
+> **Generated artifact with hand-maintained edges.** Catalogs, media, and `p/`
+> pages come from the private `backend-livive-net` publish pipeline (`publish.mjs`,
+> `build_site.mjs`, `_bootstrap/render.mjs`), which is not in this repository;
+> generator fixes belong upstream. `README.md`, `docs/`, `CNAME`, `config/`,
+> `docker/`, `tests/`, `scripts/`, `.github/workflows/`, `pyproject.toml`,
+> `uv.lock`, `.python-version`, and `.gitignore` are maintained here, and
+> `publish.mjs` does not overwrite them. The publish pipeline also does not
+> prune stale `p/` pages or media after removals — see
+> [Architecture & operations](docs/architecture.md) for the full ownership table.
 
 ## What it is
 
@@ -41,14 +46,30 @@ filter by category or tag, and launch 70 live demos without leaving the page.
   `projects.json` and `previews.json`; Pages publishes the repo root behind
   `CNAME` → `www.livive.net`.
 - **Verified in CI.** `pytest` checks required files, CNAME, JSON manifests, sitemap
-  XML, and TOML config; `deploy.yml` ships every push to `main`.
+  XML, TOML config, the generated catalog contract (project pages, destinations,
+  inline catalog copies, local preview media), and local Chromium browser flows
+  (search, card modal, deep links) with third-party requests blocked. Remote demo
+  availability is reported separately, not asserted locally; `deploy.yml` ships
+  every push to `main` (independently of `ci.yml`).
 
 ## Quick start
 
 ```sh
 uv sync --locked
-uv run pytest -v        # 5 validation tests
+uv run playwright install chromium   # once per machine
+uv run pytest -v        # 21 tests: 5 static + 12 contract/fixture + 4 local browser
 ```
+
+Optional remote availability report (network-dependent; never part of the local
+test assertions):
+
+```sh
+python3 scripts/report_remote_availability.py --output remote-report.json
+```
+
+See [Architecture & operations](docs/architecture.md) for the generated vs.
+hand-maintained ownership boundary, the known upstream `aom` page-link
+difference, and why generator changes stay in the private backend.
 
 Serve the exact Pages artifact locally with Docker:
 
@@ -78,8 +99,9 @@ audio/               UI and feature audio
 docs/                architecture notes and README assets
 config/              site and local server configuration
 docker/              Dockerfile and compose for local serving
-tests/               pytest validation suite
-.github/workflows/   CI and GitHub Pages deploy
+tests/               pytest suite: static checks, contract validator, fixture, browser tests
+scripts/             optional remote availability report (not a CI assertion)
+.github/workflows/   CI (static + contract + browser) and GitHub Pages deploy
 ```
 
 ## License

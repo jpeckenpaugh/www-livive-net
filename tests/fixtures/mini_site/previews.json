@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-01-01T00:00:00Z",
+  "previews": {
+    "alpha-live": {
+      "mode": "demo",
+      "duration_ms": 30000,
+      "width": 640,
+      "height": 400,
+      "bytes": 3,
+      "captured_at": "2026-01-01T00:00:00Z",
+      "video": "previews/alpha-live.webm",
+      "poster": "previews/alpha-live.webp",
+      "source": "https://alpha.example/",
+      "gallery": [
+        {
+          "label": "Fixture home screen",
+          "src": "previews/alpha-live/01-home.png"
+        },
+        {
+          "label": "Remote gallery image (not checked locally)",
+          "src": "https://cdn.example/alpha-live/remote.png"
+        }
+      ]
+    }
+  }
+}

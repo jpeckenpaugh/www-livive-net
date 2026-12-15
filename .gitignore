@@ -1,0 +1,12 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Browser test output
+test-results/
+playwright-report/
+
+# Remote availability reports (generated, network-dependent)
+remote-report*.json
